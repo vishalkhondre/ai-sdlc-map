@@ -411,3 +411,14 @@ enablement band untrue, so that paragraph is deleted and nothing is added; Lifec
 paragraph is reworded to the new labels. Also in 1.8.0: the sweep removed the planned SDD meeting
 points with the rule registry and the readiness decision, so the SDD frameworks page covers the
 delivery templates and identifiers only. Rules out: keeping a false sentence to honour the plan.
+
+## D-040 · Edition 1.9.0: a shorter chip label and two cuts after the library check
+Proposed 2026-12-01 by the maintainer; the author confirms or overturns it in the 1.9.0 pull request
+(D-029 pre-push read). D-036 approved "Embedded and connected products" for the firmware/device box;
+the full label does not fit the chip at the map's type size, so the chip reads "Embedded and
+connected" and the page title keeps the full name. The library check also removed passages the
+plan expected: Migration and rollback reached a third sweep round (project/plans/assurance.md (e)),
+and its "Gates that move" section keeps parallel change's contract step and rollout halting only,
+with no replacement text (option one of (e), recommended to the author on a card); Bug fix and
+hotfix keeps no list of hotfix gates beyond the release itself moving outside the planned release.
+Rules out: restoring cut passages without a fresh library check.

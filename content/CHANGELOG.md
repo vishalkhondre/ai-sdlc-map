@@ -2,6 +2,17 @@
 
 Content edition history of The AI SDLC Map. Only reader-visible changes to the map, diagrams, catalog, terminology or references bump this version.
 
+## 1.9.0 — 2026-12-01
+
+The Context section: what kind of work a change is, and how that informs its risk tier.
+
+- Fifteen new pages in the context band. Risk tier, a concept page on how impact and likelihood combine into one risk level for a change. Project types: Greenfield, Brownfield, and Modernisation and migration. Product types: Web and cloud apps, Embedded and connected products, Data and ML models, and Platforms and shared libraries. Flows: Full feature flow, Bug fix and hotfix, Migration and rollback, Dependency and CVE fix, Spike and research, Refactor and tech debt, and Trivial and configuration changes. Each variant page says what changes against the full feature flow, which kinds of gate move, what raises or lowers the risk tier, and which workflows it touches.
+- Map: every context chip now opens its page, and "Hotfix" opens the hotfix part of the bug-fix page. "Firmware / device" becomes "Embedded and connected". The band note becomes "Together these inform each change's risk tier", with "risk tier" linking to its page, and the map headline says "Context informs the risk tier". The brownfield note becomes "existing behaviour is pinned by tests before it changes". The map description changes to match.
+- Navigation and search: a Context section in the page menu, the "Understand" route gains Risk tier, and release sections gain 1.9.
+- Lifecycle, Assurance and Enablement pages gain links to the new pages in their Related lists. Change controls and standards now says that the product-type pages describe what changes in delivery and name no standards.
+- Terminology: new entries for the terms these pages introduce, each with its source.
+- References: new entries for the public sources these pages cite, and corrected or added notes on existing entries.
+
 ## 1.8.0 — 2026-12-01
 
 The Enablement section: the tools, people and operating model that agent-assisted delivery relies on.
