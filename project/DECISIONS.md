@@ -389,3 +389,13 @@ of the evidence, controls and policy columns. The Measurement column is re-deriv
 sources (for example DORA, SPACE, ISTQB and FinOps) into a new plan with relabels as open questions,
 which the author approves before any page is written; it ships as a later edition. Rules out:
 publishing the held Measurement drafts, or reusing them as the base for the new pages.
+
+## D-038 · Measurement becomes one framework-led page that hands off to the Metrics & KPIs Map
+Decided 2026-12-01 by the author ("One page, hand off to KPIs map"), after the re-derived four-page
+Measurement plan also failed the library check (its question-led grouping matched the library). The
+Measurement column becomes a single box backed by one short page organised by public framework (DORA,
+Google SRE, FinOps, SPACE), which links to the public AI SDLC Metrics & KPIs Map
+(https://vishalkhondre.github.io/ai-sdlc-kpis-map/) for metric-level detail. The author's choice of
+shape stands in for the plan pull request D-037 required; the page and map change come to the author
+as one edition pull request after the library sweep and reviews. Rules out: a page per question or
+per metric family in this map.
