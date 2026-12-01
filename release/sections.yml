@@ -26,3 +26,7 @@
 "1.7":
   section: "Assurance: the evidence record, check results and decisions, delivery templates, change controls and standards, the AI use policy, agent permissions and measurement"
   pages: [index.html, evidence-record.html, check-results-and-decisions.html, delivery-templates.html, change-controls-and-standards.html, ai-use-policy.html, agent-permissions.html, measurement.html]
+
+"1.8":
+  section: "Enablement: the agent runtime and tools, people and roles, and the operating model"
+  pages: [index.html, coding-agents-and-models.html, tool-access-and-isolation.html, sdd-frameworks.html, ci-runner-and-change-host.html, product-owner-and-manager.html, architect-role.html, qa-role.html, engineer-role.html, platform-team.html, automation-bias-and-deskilling.html, scrum-and-kanban-teams.html, cadence-and-demo.html, work-tracking-and-knowledge-base.html, separation-of-duties-and-approval.html]

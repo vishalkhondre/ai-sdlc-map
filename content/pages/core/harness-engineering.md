@@ -7,7 +7,7 @@ title: Harness engineering
 summary: The discipline of designing and maintaining what a coding agent reads, what it may do, what a machine checks and what a person decides, and of improving those controls each time a failure recurs.
 key_terms: [harness, harness-engineering, guides-and-sensors, two-kinds-of-machinery, steering-loop, feedback-path, harnessability, requisite-variety, harness-template, gate, validator, skill, review-skill, harness-evaluation, rule-registry, engineering-kit, workflow, software-factory, export-example]
 sources: [bockeler-harness, bockeler-harness-memo, bockeler-sensors, bockeler-context, openai-harness, anthropic-context-engineering, tw-radar-feedback-sensors, swe-agent, ashby, fitness-function, fowler-ci, nist-800-53, safe-inspect-and-adapt, scrum-guide-2020]
-related: [engineering-kit, validators, skills-and-evals, rule-registry, workflows, software-factory, inspect-and-adapt, definition-of-ready-and-done, traceability-spine, incident-feedback]
+related: [engineering-kit, validators, skills-and-evals, rule-registry, workflows, software-factory, inspect-and-adapt, definition-of-ready-and-done, traceability-spine, incident-feedback, tool-access-and-isolation]
 review_record: content/reviews/1.4.0-core.md
 ---
 
@@ -278,6 +278,8 @@ this page defines the controls, not what their results mean for that decision. T
 - [Skills with evals](skills-and-evals.html): inferential guides and how they are tested.
 - [Evidence schema](evidence-schema.html): the fixed shape of what each run records.
 - [Adapters](adapters.html): how the kit binds to the tools the harness configures.
+- [Tool access and isolation](tool-access-and-isolation.html): how an agent reaches tools, and the
+  sandbox, permissions and credentials that bound it at run time.
 - [Workflows](workflows.html): the unit of work the harness serves.
 - [Software factory](software-factory.html): the operating state that appears when workflows share
   rules, evidence and feedback.

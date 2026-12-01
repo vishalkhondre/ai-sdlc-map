@@ -50,6 +50,23 @@ incident feedback: "incident-feedback.html"
 Spike / research: "workflow-catalog.html#W07"
 Dependency / CVE fix: "workflow-catalog.html#W15"
 
+# Band 4 · enablement (1.8.0): every bullet opens its page; a bullet that shares a page opens the
+# page itself, and its anchors are reached from the page's contents. Column titles stay plain.
+Coding agents and agentic IDEs; model providers: "coding-agents-and-models.html"
+"Tool access (MCP), sandboxes, permissions, secrets": "tool-access-and-isolation.html"
+Spec-driven development (SDD) frameworks: "sdd-frameworks.html"
+CI runner and change host, bound by thin adapters: "ci-runner-and-change-host.html"
+Product owner and product manager: "product-owner-and-manager.html"
+Architects: "architect-role.html"
+Testers and QA: "qa-role.html"
+Engineers: "engineer-role.html"
+Platform team: "platform-team.html"
+Automation bias and deskilling in review: "automation-bias-and-deskilling.html"
+Scrum / Kanban teams on a train: "scrum-and-kanban-teams.html"
+"Planning-cycle cadence, integrated demo, Inspect & Adapt": "cadence-and-demo.html"
+Work tracking & knowledge base: "work-tracking-and-knowledge-base.html"
+Separation of duties and change approval: "separation-of-duties-and-approval.html"
+
 # Band 5 · assurance (1.7.0): each bullet opens its page; boxes that share a page open their own
 # anchor (D-029).
 Evidence record on every run, fixed schema: "evidence-record.html"

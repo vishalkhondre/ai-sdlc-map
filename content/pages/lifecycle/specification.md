@@ -7,7 +7,7 @@ title: Specification
 summary: Specification turns intent into a specification a team can plan from, with testable acceptance criteria and its open questions recorded; with coding agents, an agent proposes questions, checks settle what a tool can decide, and named owners decide when the specification is ready.
 key_terms: [ai-sdlc, specification-readiness, spec-driven-development, independent-basis, workflow, evidence-record, evidence-handoff, failure-path, harness-evaluation, export-example]
 sources: [scrum-guide-2020, wake-invest, istqb-acceptance-criteria, istqb-testability, fowler-given-when-then, nist-ssdf, safe-team-backlog-refinement, agile-alliance-dor, requirements-ambiguity-llm, spec-kit, bockeler-sdd, spec-kit-sdd, dora-small-batches]
-related: [idea, design, definition-of-ready-and-done, traceability-spine, workflows, evidence-schema, skills-and-evals, rule-registry, spec-readiness]
+related: [idea, design, definition-of-ready-and-done, traceability-spine, workflows, evidence-schema, skills-and-evals, rule-registry, spec-readiness, sdd-frameworks, product-owner-and-manager]
 review_record: content/reviews/1.5.0-lifecycle.md
 ---
 
@@ -201,6 +201,9 @@ roles that take part in the phase are these.
   open question.
 - [Rule registry](rule-registry.html): where rules such as R-042 and their owners are kept.
 - [Specification readiness](spec-readiness.html): whether planning can start from one revision of a specification.
+- [Spec-driven development frameworks](sdd-frameworks.html) and
+  [Product owner and product manager](product-owner-and-manager.html): the toolkits that package
+  specification practice for coding agents, and the roles whose answers enter the specification.
 - Workflow catalog: [Specification readiness](workflow-catalog.html#W04),
   [Design-to-specification handoff](workflow-catalog.html#W03),
   [Brownfield pre-flight analysis](workflow-catalog.html#W05),

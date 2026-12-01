@@ -7,7 +7,7 @@ title: Engineering Kit
 summary: A versioned, installable package of the environment a team's people and coding agents work inside (rule registry, validators, skills with evals, evidence schema and adapters), organised in four layers and run through three commands, init, doctor and verify.
 key_terms: [engineering-kit, technology-profile, project-configuration, harness, harness-template, rule-registry, validator, skill, review-skill, harness-evaluation, evidence-record, adapter, could-not-run, mechanism-vs-meaning, deterministic-gate, gate, guides-and-sensors, workflow, software-factory, golden-path, export-example]
 sources: [bockeler-harness, bockeler-sensors, cncf-platforms, dora-platform-engineering, fowler-ci, fowler-selftesting, dora-test-automation, npm-doctor, homebrew-doctor, flutter-doctor, sarif-2-1-0, python-unittest, github-protected-branches, semver, cockburn-hexagonal, spotify-golden-paths]
-related: [rule-registry, validators, skills-and-evals, evidence-schema, adapters, harness-engineering, workflows, software-factory]
+related: [rule-registry, validators, skills-and-evals, evidence-schema, adapters, harness-engineering, workflows, software-factory, platform-team]
 review_record: content/reviews/1.4.0-core.md
 ---
 
@@ -357,6 +357,8 @@ The adoption path decides when a team installs the kit and which workflow it bui
 - [Workflows](workflows.html): the unit of delivery that runs the kit's checks and leaves its records.
 - [Software factory](software-factory.html): the operating state that shared rules, evidence and
   feedback make possible.
+- [Teams that run shared tooling](platform-team.html): the team type that offers an internal
+  platform to delivery teams, and how it works with them.
 - Terminology: [Engineering Kit](glossary.html#engineering-kit),
   [harness template](glossary.html#harness-template) and
   [could_not_run](glossary.html#could-not-run), with the [workflow catalog](workflow-catalog.html).

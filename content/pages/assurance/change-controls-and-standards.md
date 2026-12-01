@@ -7,7 +7,7 @@ title: Change controls and standards
 summary: How the change requirements of an outside control framework, and the requirements of a domain standard, are met through the rules a team keeps, the checks that enforce them, the records each run leaves and the decisions that stay with named people, including when an agent wrote the change.
 key_terms: [ai-sdlc, change-control, separation-of-duties, trust-services-criteria, rule-registry, validator, evidence-record, three-roles, export-example]
 sources: [nist-800-128, nist-glossary-configuration-control, nist-800-53, nist-glossary-separation-of-duty, nist-oscal, nist-800-53b, nist-oscal-profile, slsa-source-requirements, dora-streamlining-change-approval, dora-2025-announcement, aicpa-soc2, bockeler-sensors]
-related: [rule-registry, evidence-schema, workflows, software-factory, release, release-readiness, pull-request-verification, develop-build-qa, agent-permissions, evidence-record, check-results-and-decisions, ai-use-policy]
+related: [rule-registry, evidence-schema, workflows, software-factory, release, release-readiness, pull-request-verification, develop-build-qa, agent-permissions, evidence-record, check-results-and-decisions, ai-use-policy, separation-of-duties-and-approval]
 review_record: content/reviews/1.7.0-assurance.md
 ---
 
@@ -187,6 +187,8 @@ control ([W32](workflow-catalog.html#W32)) and release readiness
 - Assurance: [Agent permissions](agent-permissions.html),
   [Check results and decisions](check-results-and-decisions.html),
   [Evidence record](evidence-record.html) and [AI use policy](ai-use-policy.html).
+- [Separation of duties and change approval](separation-of-duties-and-approval.html): the control
+  statements on separation of duties and change approval, read item by item.
 - Workflow catalog rows: change control ([W32](workflow-catalog.html#W32)), release readiness
   ([W25](workflow-catalog.html#W25)) and exception handling ([W33](workflow-catalog.html#W33)).
 - Terminology: [change control](glossary.html#change-control),
