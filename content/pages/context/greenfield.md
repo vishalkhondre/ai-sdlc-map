@@ -4,7 +4,7 @@ type: context-variant
 band: context
 map_box: Greenfield
 title: Greenfield
-summary: Starting a new system with no existing code to read, what that removes and what still applies, and how decision records, a deployment pipeline from the first change and rules added as the team learns change delivery against the default flow.
+summary: Starting a new system with no existing code to read, what that removes and what still applies, and how decision records, a deployment pipeline from the first change, and rules added as the team learns alter delivery against the default flow.
 key_terms: [ai-sdlc, architecture-decision-record, walking-skeleton, project-configuration, technology-profile, rule-registry, characterisation-test, risk-tier]
 sources: [humble-farley-cd, fowler-ci, nist-ssdf, nygard-adr, fowler-adr-bliki, twelve-factor-config, shank-walking-skeleton, dora-continuous-integration, fowler-deployment-pipeline, fowler-yagni, fowler-sacrificial-architecture, dora-small-batches, feathers-characterization-testing, istqb-risk-level, team-topologies-key-concepts]
 related: [full-feature-flow, brownfield, modernisation-and-migration, risk-tier, idea, specification, design, design-conformance, engineering-kit, rule-registry, validators, architect-role, platform-team, ci-runner-and-change-host]

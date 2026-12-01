@@ -39,7 +39,7 @@ stored data to see a difference. Getting untested code under test is covered on
 
 ## What changes
 
-The [full-feature flow](full-feature-flow.html) starts from new intended behaviour, written down and
+The [full feature flow](full-feature-flow.html) starts from new intended behaviour, written down and
 then built. Here the intended behaviour is the behaviour the system already has, so the work is
 judged against what existed before rather than against a new specification.
 
@@ -72,7 +72,7 @@ source read for this page names either place for debt.
 
 ## Gates that move
 
-Each item names a kind of gate and where it moves against the full-feature default. None of them is a
+Each item names a kind of gate and where it moves against the full feature flow, the default. None of them is a
 fixed set that every refactoring must pass.
 
 - **Acceptance criteria for new behaviour drop out.** Acceptance criteria are the criteria a work
@@ -142,7 +142,7 @@ tier. For this work, what moves it is the following.
 
 ## Related
 
-- [Full feature](full-feature-flow.html): the default flow this page differs from.
+- [Full feature flow](full-feature-flow.html): the default flow this page differs from.
 - [Brownfield](brownfield.html) and [Modernisation and migration](modernisation-and-migration.html):
   getting existing code under test, and replacing a whole system.
 - [Risk tier](risk-tier.html): likelihood and impact of a change.

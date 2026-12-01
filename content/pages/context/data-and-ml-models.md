@@ -36,8 +36,8 @@ real-world ML system is ML code[^sculley-hidden-debt].
 The phases of the [full feature flow](full-feature-flow.html) stay in place; what they carry and what
 they can see changes.
 
-**A revision names data and model too.** Sato and colleagues say model artefacts "must be versioned
-and managed accordingly" and that release should be reliable and
+**A revision names data and model too.** Sato and colleagues say ML artefacts, models among them,
+"must be versioned and managed accordingly" and that release should be reliable and
 reproducible[^sato-wider-windheuser-cd4ml]; Eric Breck and colleagues list "Training is reproducible"
 among their tests for ML infrastructure[^breck-ml-test-score]. Recording the code, training data and
 model versions together in the release record is this site's recommended practice.

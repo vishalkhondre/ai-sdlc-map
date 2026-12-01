@@ -5,8 +5,8 @@ band: context
 map_box: "Brownfield"
 title: Brownfield
 summary: Changing a system that already has code and users and whose behaviour is only partly specified or tested, how characterisation tests and seams let a team pin down what the code does before changing it, and which kinds of gate move as a result.
-key_terms: [ai-sdlc, characterisation-test, seam, regression-testing, independent-basis, specification-readiness, rule-registry, risk-tier]
-sources: [dora-test-automation, feathers-characterization-testing, swe-book-hyrums-law, feathers-wewlc-book, fowler-legacy-seam, fowler-selftesting, jimenez-swe-bench, tw-radar-genai-legacy, ferri-legacy-modernization-genai, bockeler-legacy-onboarding, panda-regression-tests-nobody-writes, istqb-rbt, incident-istqb-regression-testing, istqb-maintenance-testing, istqb-test-basis]
+key_terms: [ai-sdlc, characterisation-test, seam, regression-testing, independent-basis, specification-readiness, rule-registry, risk-tier, hyrums-law]
+sources: [dora-test-automation, feathers-characterization-testing, swe-book-hyrums-law, feathers-wewlc-book, fowler-legacy-seam, fowler-selftesting, jimenez-swe-bench, tw-radar-genai-legacy, ferri-legacy-modernization-genai, bockeler-legacy-onboarding, panda-regression-tests-nobody-writes, incident-istqb-regression-testing, istqb-maintenance-testing, istqb-test-basis]
 related: [full-feature-flow, greenfield, modernisation-and-migration, refactor-and-tech-debt, migration-and-rollback, risk-tier, specification, spec-readiness, design, design-conformance, develop-build-qa, pull-request-verification, rule-registry, engineer-role]
 review_record: content/reviews/1.9.0-context.md
 ---
@@ -17,15 +17,15 @@ A brownfield project changes a system that already exists. The system has code i
 other systems that rely on it, and behaviour that is only partly written down or covered by tests.
 That definition is this site's framing: no public source read for this page defines the term for
 software, although DORA's guidance on test automation speaks of "a brownfield system" as one a team is
-already working on[^dora-test-automation]. Three signs identify the situation: the code is running and
-in use, nobody can point to a complete statement of what it does, and the existing tests do not cover
-the parts a change will touch.
+already working on[^dora-test-automation]. A team is in this situation when the code is running and in
+use, nobody can point to a complete statement of what it does, and the existing tests do not cover the
+parts a change will touch.
 
 What sets this work apart is that the change has to respect behaviour nobody has stated. Michael
 Feathers puts it this way: "When a system goes into production, in a way, it becomes its own
 specification."[^feathers-characterization-testing] Users also come to rely on behaviour that was never
-promised. Hyrum's Law, which Titus Winters names after Hyrum Wright in *Software Engineering at Google*,
-holds that with enough users of an interface, every observable behaviour of a system will be depended
+promised. Hyrum's law, as Titus Winters states it in *Software Engineering at Google* and named after
+Hyrum Wright, one of the book's curators, holds that with enough users of an interface, every observable behaviour of a system will be depended
 on by somebody, whatever its contract says[^swe-book-hyrums-law]. Feathers' book *Working Effectively
 with Legacy Code* is about this situation: its publisher describes it as handling legacy code without
 rewriting it all, with tests that keep developers from changing the application
@@ -40,7 +40,7 @@ and moving data or schema under a running system on
 
 ## What changes
 
-The [full-feature flow](full-feature-flow.html) starts from intended behaviour: a specification says
+The [full feature flow](full-feature-flow.html) starts from intended behaviour: a specification says
 what the product should do, and tests check the code against it. For the parts of a brownfield system
 that a change touches, that order does not hold, because what the code does today counts as a
 requirement until someone decides otherwise.
@@ -50,7 +50,7 @@ requirement until someone decides otherwise.
 A characterisation test records what the code does, not what it should do. Feathers calls such tests
 "descriptions of what we have rather than statements of correctness", and says they are particularly
 useful before refactoring or rewriting, because running them shows at once whether behaviour has
-changed[^feathers-characterization-testing]. He writes one in four steps: break the dependencies around
+changed[^feathers-characterization-testing]. He describes the process: break the dependencies around
 the code so that it runs under test, which he calls the hardest part; write a test with a dummy
 expected value; run it and read the actual value from the failure; then put that value in the test and
 name the test for what the code does. Where a test exposes behaviour that looks wrong, he advises
@@ -108,7 +108,7 @@ relied on, is this site's recommended practice; no study read for this page test
 
 ## Gates that move
 
-Each item names a kind of gate and where it moves against the full-feature default. None of them is a
+Each item names a kind of gate and where it moves against the full feature flow, the default. None of them is a
 fixed set that every brownfield change must pass.
 
 - **A record of current behaviour moves ahead of the change.** For the code a change will touch,
@@ -159,14 +159,12 @@ Changes that move data or schema follow their own flow, on
   does not restate it.
 - [Specification readiness](spec-readiness.html): behaviour found by characterisation tests and not
   yet settled is among the open questions the decision records.
-- [Design conformance](design-conformance.html): the workflow checks a plan against the decisions,
-  principles and constraints on record.
 - [Pull-request verification](pull-request-verification.html): characterisation and existing tests run
   on the revision as the regression evidence for unchanged behaviour.
 
 ## Related
 
-- [Full feature](full-feature-flow.html): the default flow.
+- [Full feature flow](full-feature-flow.html): the default flow.
 - [Greenfield](greenfield.html): a system with no existing code.
 - [Modernisation and migration](modernisation-and-migration.html),
   [Refactor and tech debt](refactor-and-tech-debt.html) and
@@ -186,12 +184,12 @@ Changes that move data or schema follow their own flow, on
   Feathers, "Characterization Testing"[^feathers-characterization-testing]; the book *Working
   Effectively with Legacy Code*, from its publisher's description only[^feathers-wewlc-book].
 - Seams and their enabling points: Martin Fowler, "Legacy Seam"[^fowler-legacy-seam].
-- Hyrum's Law and change breaking users: *Software Engineering at Google*,
+- Hyrum's law and change breaking users: *Software Engineering at Google*,
   chapter 1[^swe-book-hyrums-law].
 - Test automation on brownfield systems and a test for each bug: DORA's test automation
   capability[^dora-test-automation]; Martin Fowler, "Self Testing Code"[^fowler-selftesting].
-- Test terms: the ISTQB glossary on risk-based testing, regression testing, maintenance testing and the
-  test basis[^istqb-rbt][^incident-istqb-regression-testing][^istqb-maintenance-testing][^istqb-test-basis].
+- Test terms: the ISTQB glossary on regression testing, maintenance testing and the test
+  basis[^incident-istqb-regression-testing][^istqb-maintenance-testing][^istqb-test-basis].
 - Agents and generative AI in existing code: Jimenez et al., SWE-bench (ICLR 2024)[^jimenez-swe-bench];
   the Thoughtworks Technology Radar[^tw-radar-genai-legacy]; Ferri, Coggrave and Sheth on
   martinfowler.com[^ferri-legacy-modernization-genai]; Birgitta Böckeler's 2024

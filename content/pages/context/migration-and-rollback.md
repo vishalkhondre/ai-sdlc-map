@@ -51,8 +51,8 @@ schema change can reach production before the code that uses it[^fowler-evodb].
 with code, and their integration build runs the migration scripts on the mainline copy of the database
 before all the application tests[^fowler-evodb] (see [Develop, Build and QA](develop-build-qa.html)).
 
-**Going back means something else.** Google's Customer Reliability Engineering team treats rollbacks
-as normal[^google-cre-releases-rollbacks]. A schema change released with the code breaks that: after a
+**Going back means something else.** Google, in a post by its Customer Reliability Engineering team,
+treats rollbacks as normal[^google-cre-releases-rollbacks]. A schema change released with the code breaks that: after a
 rollback it can leave "a binary that doesn't expect the new schema, and hasn't been tested with it".
 The same article orders the work as three steps: release v+1, identical to v except that it can safely
 handle the new schema; upgrade the schema; release v+2 with the features that use it. Either new binary
@@ -107,7 +107,7 @@ data or schema change, these factors move likelihood or impact.
   refactoring harder[^ambler-database-refactoring].
 - **State that is hard to rehearse raises likelihood.** Synthetic load covers state
   poorly[^sre-workbook-canarying], so a rehearsal says less about a mutable store than about code alone.
-- **Data volume.** No public source read for this page names volume as a factor. As recommended
+- **Data volume raises impact.** No public source found names volume as a factor. As recommended
   practice, a change that rewrites much existing data is graded higher, because more data is exposed if
   the change is wrong.
 - **An open way back lowers impact.** Parallel change keeps old clients working while the new version

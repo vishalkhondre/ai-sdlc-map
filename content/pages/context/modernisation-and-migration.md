@@ -117,7 +117,7 @@ project type, these factors move likelihood or impact:
   often needed to fully understand what a system does"; workarounds for past bugs have become "must have" requirements, and people greatly
   underestimate the effort[^cartwright-feature-parity]. Recording current behaviour first is covered
   on [Brownfield](brownfield.html).
-- **A long overlap raises it.** Replacement takes a long time[^fowler-strangler-fig] and needs
+- **A long overlap raises likelihood.** Replacement takes a long time[^fowler-strangler-fig] and needs
   transitional software that must later be removed[^cartwright-transitional-architecture]; the
   Feature Parity page describes an effort that, several years later, was still doing the "as is"
   requirements process[^cartwright-feature-parity]. That a longer overlap leaves more to keep
@@ -127,7 +127,7 @@ project type, these factors move likelihood or impact:
   source of data[^cartwright-legacy-displacement]. No source read names data movement as a risk
   factor; grading such a part higher is recommended practice, and each data change follows
   [Migration and rollback](migration-and-rollback.html).
-- **Smaller parts lower it.** Smaller pieces carry less risk[^fowler-strangler-fig]. The opposite is
+- **Smaller parts lower impact.** Smaller pieces carry less risk[^fowler-strangler-fig]. The opposite is
   the pattern the authors call Stop the World cutover: "Suspend normal business activities while
   cutting over to new system"[^cartwright-legacy-displacement].
 - **A route back lowers impact.** While the old system runs, a canary's rollback is to reroute users

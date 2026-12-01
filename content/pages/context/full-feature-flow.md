@@ -26,7 +26,7 @@ change are each described by how they differ from it.
 
 The nearest public definition comes from the Scaled Agile Framework (SAFe), published by Scaled
 Agile, Inc., which defines a feature as "solution functionality that delivers business value,
-fulfills a stakeholder need", sized for one team of agile teams to deliver within one planning
+fulfills a stakeholder need", sized for one train to deliver within one planning
 cycle. In SAFe, teams then split features into stories that are implemented, integrated, tested and
 demonstrated[^safe-features], and a feature sits between larger items (epics and capabilities) and
 smaller ones (stories)[^safe-story]. The flow is not limited to behaviour users see. SAFe has
@@ -49,8 +49,8 @@ walk from requirement to incident is on
 Against itself, nothing changes: this page is the reference. Each other flow on the map is set out
 by the kind of change it makes to this default.
 
-- [Bug fix and hotfix](bug-fix-and-hotfix.html): a fault is reproduced first and a regression test
-  becomes the basis for the fix; the [hotfix](bug-fix-and-hotfix.html#hotfix) is the same change on
+- [Bug fix and hotfix](bug-fix-and-hotfix.html): a fault is reproduced first and the reproducing test
+  becomes the independent basis for the fix; the [hotfix](bug-fix-and-hotfix.html#hotfix) is the same change on
   the expedited path.
 - [Trivial and configuration changes](trivial-and-config-changes.html): how much a change needs is
   decided by analysing its impact.
@@ -108,7 +108,7 @@ its pull requests run the required access check for R-042 and the 50k-row load s
 ([traceability spine](traceability-spine.html), [evidence schema](evidence-schema.html)). What
 lowers it is the absence of those things: a change to the export button's label touches no customer
 data, no rule and no load, and runs only the checks every change runs
-([Workflows](workflows.html#risk-tiers-same-definition-different-cost)). That check earns its
+([Workflows](workflows.html#risk-tiers-same-definition-different-cost)). The R-042 access check earns its
 place on the export's first pull request, where a background worker with a broader query than the
 request path fails it before a reviewer has to spot it
 ([how a recurring review finding became a check](harness-engineering.html)).

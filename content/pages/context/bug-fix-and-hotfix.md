@@ -47,7 +47,7 @@ volume it needs may not exist in test. How that reproduction is recorded, as
 
 The ISTQB glossary defines a hotfix as "a software release to fix critical defects without waiting
 for a planned release"[^istqb-hotfix]. Two marks recognise one: the defect is critical, and the fix
-ships outside the planned schedule, which the map's footnote calls the expedited path.
+ships outside the planned schedule, which this site calls the expedited path.
 
 The pressure behind a hotfix is that users are affected now. The site reliability engineering (SRE)
 book gives as incident practice "Stop the bleeding, restore service, and preserve the evidence for
@@ -55,8 +55,7 @@ root-causing"[^sre-book-managing-incidents], and says of emergencies that "The h
 resolve the issue at hand quickly"[^sre-book-emergency-response]. Restoring service itself is
 incident remediation, [W27](workflow-catalog.html#W27), described on
 [Operate](operate.html#managing-incidents). A fix made on the spot is the kind of change that takes
-the expedited path; the site's account of the export incident does not say which remediation was
-taken.
+the expedited path.
 
 ## What changes
 
@@ -79,6 +78,9 @@ changes that are implemented outside of the change control process"[^nist-800-12
 
 The default flow's gates are named by kind on
 [Full feature flow](full-feature-flow.html#gates-that-move); these are the ones that move here.
+
+**For a hotfix, the release itself moves**: it ships outside the planned release[^istqb-hotfix], by
+the path described under What changes.
 
 **A reproducing test moves to the front**, written before the fix[^fowler-selftesting].
 

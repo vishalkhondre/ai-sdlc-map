@@ -385,7 +385,7 @@
   also: [istqb-rbt, iso-29119-1, istqb-risk-level]
   definition: >-
     The level of risk recorded for a change, judged from the impact and likelihood of getting it wrong,
-    which decides which checks a workflow run selects and who is asked to decide, while the workflow's
+    which informs which checks a workflow run selects and who is asked to decide, while the workflow's
     definition stays the same. It applies risk-based testing to delivery. The agent may propose a tier,
     a person confirms it at specification readiness, and it is revisited when what is known about the
     change moves.
@@ -1151,7 +1151,8 @@
     The CVE Program's system for identifying publicly disclosed cybersecurity vulnerabilities. Each
     vulnerability receives its own CVE ID, assigned by a CVE Numbering Authority (CNA), an organisation
     the Program authorises to assign IDs and publish CVE Records. A CVE Record is the descriptive data
-    about the vulnerability: at least one affected product and its versions, the type or cause of the
+    about the vulnerability: at least one affected product, typically named by supplier, product name and
+    versions, the type or cause of the
     weakness, a description and a public reference. The Program's rules for CNAs do not require a severity score.
   match: ["Common Vulnerabilities and Exposures", "CVE Record", "CVE Records"]
 
@@ -1274,8 +1275,10 @@
   term: Hyrum's law
   attribution: adopted
   source: swe-book-hyrums-law
+  also: [swe-google-deprecation]
   definition: >-
-    The observation, named after Hyrum Wright and stated in Software Engineering at Google, that with
+    The observation, stated in Software Engineering at Google and named after Hyrum Wright, author of
+    that book's chapter on deprecation, that with
     a sufficient number of users of an interface, every observable behaviour of a system is depended on
     by somebody, whatever its contract promises. It explains why a change that keeps every documented
     promise can still break a consumer.

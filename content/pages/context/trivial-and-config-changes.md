@@ -13,8 +13,9 @@ review_record: content/reviews/1.9.0-context.md
 
 ## What it is
 
-A trivial or configuration change is a small change to a running system that adds no new
-functionality. In an AI SDLC (the software development lifecycle with AI agents doing part of the work), this
+A trivial or configuration change is a small change to a running system that builds no new
+functionality, although it may expose functionality already deployed, as when a release toggle is
+switched on. In an AI SDLC (the software development lifecycle with AI agents doing part of the work), this
 flow sets out how such a change relates to the [full feature flow](full-feature-flow.html): what it
 needs is judged by its impact rather than its size, because a small change still reaches production
 and can still break it[^sre-workbook-configuration-design].
@@ -182,4 +183,5 @@ configuration changes.
 - Impact analysis and change control: NIST SP 800-53[^nist-800-53] and NIST SP 800-128[^nist-800-128].
 - Risk level: the ISTQB glossary[^istqb-risk-level]; release toggles: Pete
   Hodgson[^fowler-feature-toggles].
-- This site's recommended practice, which no public source states: the agent's part.
+- This site's recommended practice, which no public source states: the definition of a trivial change
+  as one whose analysed impact is small, not one whose diff is short; and the agent's part.

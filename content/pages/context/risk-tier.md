@@ -19,8 +19,8 @@ risk defined by risk impact and risk likelihood"[^istqb-risk-level]. ISTQB defin
 damage caused if a risk becomes an actual outcome or event, and risk likelihood as the probability
 that it will[^istqb-risk-impact][^istqb-risk-likelihood]. For a change, the relevant risks include
 product risks, which ISTQB defines as risks that impact the quality of a
-product[^istqb-product-risk]. No standard read for this page uses "risk tier" for a change. The term is
-this site's name for one risk level summarised for one change, and how many classes an organisation
+product[^istqb-product-risk]. No standard read for this page defines "risk tier" for a change; the site
+uses the common term for one risk level summarised for one change. How many classes an organisation
 keeps, what it calls them and what each one means are its own choice. In an AI SDLC (the software
 development lifecycle with AI agents doing part of the work), the classification applies to a change
 whether a person or an agent wrote it. NIST SP 800-30 uses "tier" in another sense, for the
@@ -147,7 +147,7 @@ SP 800-30 describes risk assessments as used on an ongoing basis throughout the 
 life cycle and performable at any phase, and says the validity and usefulness of any risk assessment
 is bounded in time[^nist-800-30r1]. As recommended practice, a tier is reopened whenever new
 information changes the expected impact or likelihood of the change. The running example's later
-hypothetical incident, in which a scheduled full export within R-017's limit but far larger than the
+hypothetical incident, in which a scheduled full export within the limit set by the volume-limit rule R-017 but far larger than the
 50k-row load scenario times out in production ([Operate](operate.html)), illustrates the general point:
 an assessment reflects what was known when it was made.
 

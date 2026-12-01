@@ -24,7 +24,8 @@ resources, and treats firmware, software and image as interchangeable terms[^iet
 800-193 adds the firmware a device needs to start at all, describing the platform as "a collection of
 fundamental hardware and firmware components needed to boot and operate a system"[^nist-800-193].
 The product type is recognised by two facts: some checks need the hardware or a model of it, and a
-change reaches users only when units in the field accept an update.
+change reaches users only when units in the field accept an update, such as one sent over the network,
+known as an over-the-air (OTA) update.
 
 This page describes how delivery in an AI SDLC (the software development lifecycle with AI agents
 doing part of the work) changes for that product type. The term does not mean here the lifecycle for

@@ -62,7 +62,8 @@ forget' can cost you reputation"[^swe-google-dependency-management].
 ### Behaviour nobody promised
 
 A declared interface is not the whole of what consumers rely on. The book's first chapter states
-[Hyrum's law](glossary.html#hyrums-law), named after Hyrum Wright: "With a sufficient number of users
+[Hyrum's law](glossary.html#hyrums-law), named after Hyrum Wright, author of the book's chapter on
+deprecation[^swe-google-deprecation]: "With a sufficient number of users
 of an API, it does not matter what you promise in the contract: all observable behaviors of your system
 will be depended on by somebody."[^swe-book-hyrums-law] A change that keeps every documented promise can
 therefore still break a consumer that relied on something observable but undocumented.
@@ -125,28 +126,29 @@ that every change to a library or platform passes, and which checks run still fo
 A [risk tier](glossary.html#risk-tier) is an organisation's own classification of a change. ISTQB
 defines a risk level as the measure of a risk defined by risk impact and risk
 likelihood[^istqb-risk-level]; [Risk tier](risk-tier.html) explains how a team sets its tiers, and this
-page names none. For a library or platform, several things move likelihood or impact.
+page names none. For a library or platform, several things move likelihood or impact. The sources
+below describe each factor; tying it to likelihood, impact and the tier is this site's reading.
 
-The number of consumers raises both. The deprecation chapter says that "the more users of a system, the
+The number of consumers raises both likelihood and impact. The deprecation chapter says that "the more users of a system, the
 higher the probability that users are using it in unexpected and unforeseen ways"[^swe-google-deprecation].
 
-How far a change travels through the dependency graph raises it. The dependency chapter describes the
+How far a change travels through the dependency graph raises impact. The dependency chapter describes the
 diamond dependency, in which a low-level library used by two intermediate libraries changes
 incompatibly, and software that uses both intermediates can no longer satisfy both at
 once[^swe-google-dependency-management].
 
-Time and scale raise it as well: "Dependency management adds additional complexity in both time and
+Time and scale raise likelihood as well: "Dependency management adds additional complexity in both time and
 scale"[^swe-google-dependency-management].
 
-Seeing the consumers lowers it. The same chapter says that "Most problems in dependency management stop
+Seeing the consumers lowers likelihood. The same chapter says that "Most problems in dependency management stop
 being problems when you can see exactly how your code is being used"[^swe-google-dependency-management].
 
-Consumers outside the provider's organisation raise it. The chapter places dependency management where
+Consumers outside the provider's organisation raise impact. The chapter places dependency management where
 changes are made outside one's organisation, and says that "Source control problems are a lot easier to
 think about and a lot cheaper to deal with than dependency-management
 ones"[^swe-google-dependency-management].
 
-Consumer contracts in the provider's build lower the chance that a breaking change goes unnoticed,
+Consumer contracts in the provider's build lower likelihood: the chance that a breaking change goes unnoticed,
 because each consumer's expectations are enforced with each build[^robinson-cdc].
 
 No source read for this page says whether changes to libraries or platforms are usually of lower or
@@ -210,4 +212,5 @@ restates none of them.
 - Risk level: the ISTQB glossary[^istqb-risk-level].
 - This site's recommended practice, which no public source states: the declared interface, version
   and consumer expectations carrying the weight of user testing; the agent's part in this work; where
-  the compatibility check and consumer expectations sit among the default's gates.
+  the compatibility check and consumer expectations sit among the default's gates; tying the risk
+  factors to likelihood, impact and the tier.

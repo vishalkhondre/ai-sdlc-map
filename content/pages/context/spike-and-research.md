@@ -72,8 +72,8 @@ managers using generative AI to "generate interactive, user-testable prototypes 
 prompts", calls them "'throwaway' prototypes" that "trade polish for rapid learning", and warns that
 "teams should take care not to let these tools replace the research process
 itself"[^tw-radar-genai-ui-prototyping]. That entry concerns interface prototypes, not technical spikes,
-and no public source found describes coding agents running them. This site recommends that an agent
-may build the throwaway program while a person records the decision.
+and no public source found describes coding agents running them. This site's recommended practice is
+that an agent builds the throwaway program and a person records the decision.
 
 ## Gates that move
 
@@ -147,8 +147,8 @@ code is promoted into a real change. How any workflow is defined is on [Workflow
   agent runs.
 - [How SAFe's levels and events map onto this site](safe-reference-model.html), including continuous
   exploration.
-- Terminology: [architecture decision record](glossary.html#architecture-decision-record),
-  [risk tier](glossary.html#risk-tier) and [sandbox](glossary.html#sandbox).
+- Terminology: [spike](glossary.html#spike),
+  [architecture decision record](glossary.html#architecture-decision-record), [risk tier](glossary.html#risk-tier) and [sandbox](glossary.html#sandbox).
 
 ## Sources
 

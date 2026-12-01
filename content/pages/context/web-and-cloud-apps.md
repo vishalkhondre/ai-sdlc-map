@@ -36,7 +36,7 @@ differs from it.
 
 ## What changes
 
-The [full-feature flow](full-feature-flow.html) is the default sequence of work; this is the default
+The [full feature flow](full-feature-flow.html) is the default sequence of work; this is the default
 kind of product it delivers. What follows is what this product type makes possible and the other
 product types lose or constrain.
 
@@ -58,32 +58,33 @@ brief, and [Release](release.html) holds the decision to expose a change.
 
 **Exposing a change a part at a time.** A 2018 RedMonk analyst post put forward "progressive
 delivery" as a name for "a new basket of skills and technologies concerned with modern software
-development, testing and deployment", grouping canarying, feature flags and staged rollouts among
-them[^governor-progressive-delivery]. The grouping is the post's own, not a fixed definition. Public
-sources describe five such techniques:
+development, testing and deployment", grouping canarying, feature flags and A/B testing at scale
+under it, with observability alongside[^governor-progressive-delivery]. The grouping is the post's own,
+not a fixed definition. Public sources describe these ways of exposing a change to users in parts:
 
 - *Canary release*: a technique "to reduce the risk of introducing a new software version in
   production", rolled out to a small subset of users first[^fowler-canary-release].
-- *Staged rollout*: Google's SRE book says almost all updates at Google "proceed gradually, according to
-  a defined process", the share of upgraded instances rising "until it reaches 100%", and that "The
-  first stages of a rollout are usually called 'canaries'"[^sre-book-reliable-launches].
+- *Staged rollout*: Google's SRE book says almost all updates to Google's services "proceed gradually,
+  according to a defined process", and that "The first stages of a rollout are usually called
+  'canaries'"[^sre-book-reliable-launches]. In a separate example in the same chapter, the upgraded share
+  rises in stages "until it reaches 100%"[^sre-book-reliable-launches].
 - *Feature toggles*: the same chapter describes frameworks built to "roll out new features gradually
   from 0% to 100% of users" and to revert each change on its own, immediately[^sre-book-reliable-launches];
   Hodgson's operations toggles, kill switches among them, let operators "gracefully degrade non-vital
   system functionality"[^fowler-feature-toggles].
-- *Dark launching*: calling new or changed back-end behaviour from existing users "without the users
-  being able to tell", to "assess the additional load and performance impacts"[^fowler-dark-launching].
-- *Blue-green deployment*: "two production environments, as identical as possible", which gives "a
-  rapid way to rollback"[^fowler-blue-green].
 
-How each is run and judged in this lifecycle is on [Deploy verification](deploy-verification.html)
+Dark launching tests a change before any user is exposed to it: existing users' actions call the new
+or changed back-end behaviour "without the users being able to tell", so the team can "assess the
+additional load and performance impacts"[^fowler-dark-launching]. How each is run and judged in this lifecycle is on [Deploy verification](deploy-verification.html)
 and [Release](release.html).
 
 **Going back as an ordinary step.** The Twelve-Factor App keeps build, release and run as separate
 stages and treats releases as "an append-only ledger": a release "cannot be mutated once it is
 created", any change creates a new one, and deployment tools offer a way "to quickly roll back to a
-previous release"[^twelve-factor-build-release-run]. In blue-green deployment the team can "switch the
-router back"[^fowler-blue-green]; in a canary release the rollback strategy "is simply to reroute
+previous release"[^twelve-factor-build-release-run]. Blue-green deployment keeps "two production
+environments, as identical as possible", and moves all traffic at once by switching the router to the
+new one; this gives "a rapid way to rollback", since the team can "switch the router
+back"[^fowler-blue-green]. In a canary release the rollback strategy "is simply to reroute
 users back to the old version until you have fixed the problem"[^fowler-canary-release]. The SRE book
 describes a change that does not pass its validation period being "automatically rolled
 back"[^sre-book-reliable-launches], and the SRE workbook says smaller releases make it "cheaper and
@@ -108,7 +109,7 @@ Because the software keeps running under the team's eye after deployment, some c
 as well as before it. Each move below rests on a public source or a published page; which checks a
 team runs is its own choice.
 
-**Verification moves into production, after deployment.** The SRE workbook advises using "absolute
+**Verification after deployment carries more weight.** The SRE workbook advises using "absolute
 measures, such as defined SLOs" alongside the comparison of canary with
 control[^sre-workbook-canarying], where a service level objective is a target value or range for a
 measured level of service[^deployverif-sre-book-slo]. The check therefore runs on live traffic once

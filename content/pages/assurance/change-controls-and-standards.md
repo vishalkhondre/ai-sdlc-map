@@ -135,8 +135,10 @@ environments of operation.[^nist-800-53b] An OSCAL profile is the data form of s
 baseline of controls chosen from one or more catalogues, stating whether and where each is
 configured or modified, which a system owner can tailor to one system.[^nist-oscal-profile] Reading
 an overlay or a profile as the model for a domain-specific selection of rules is this site's
-analogy, not something any domain standard states. Which kinds of product bring which standards is a
-matter for the map's context band.
+analogy, not something any domain standard states. The context band's product-type pages,
+[Embedded and connected products](embedded-and-connected-products.html) and
+[Data and ML models](data-and-ml-models.html), describe what changes in delivery for those products;
+neither names the standards that apply.
 
 ### The customer-record export
 
@@ -182,7 +184,7 @@ control ([W32](workflow-catalog.html#W32)) and release readiness
 - Lifecycle: [Release](release.html), [Release readiness](release-readiness.html),
   [Pull-request verification](pull-request-verification.html) and
   [Develop, Build and QA](develop-build-qa.html#roles).
-- [Embedded and connected products](embedded-and-connected-products.html) and
+- Context: [Embedded and connected products](embedded-and-connected-products.html) and
   [Data and ML models](data-and-ml-models.html): product types whose delivery changes, from
   updates that must be verified and recoverable on units already in the field to data and model
   versions released beside code, with evaluation against agreed data deciding release.

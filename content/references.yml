@@ -2039,7 +2039,7 @@ nist-800-128:
   date: "2011-08 (includes updates as of 2019-10-10)"
   url: "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
   accessed: "2026-12-01"
-  note: "Defines configuration change control as the documented process for managing and controlling changes to the configuration, involving the systematic proposal, justification, implementation, test/evaluation, review and disposition of changes (§2.3.8). Says changes are analysed for security impact, tested and approved before implementation (§2.2.3), lists documentation of approved and implemented changes among its activities (§2.1.3), and places approval with a body that has the collective responsibility and authority to review and approve changes (§2.3.3). Read pp. i–17 only; §3.3 not read. §2.3.9: analysis of a change's security impact occurs preferably before approval and implementation, but also for emergency/unscheduled changes. §3.1.1 (p. 18): configuration change control procedures include requirements for managing unscheduled changes (e.g. critical flaw remediation) tailored to support expedited reviews and approvals, and for retroactive analysis, testing and approval of changes implemented outside the change control process. Read in the nvlpubs PDF 2026-12-01."
+  note: "Defines configuration change control as the documented process for managing and controlling changes to the configuration, involving the systematic proposal, justification, implementation, test/evaluation, review and disposition of changes (§2.3.8). Says changes are analysed for security impact, tested and approved before implementation (§2.2.3), lists documentation of approved and implemented changes among its activities (§2.1.3), and places approval with a body that has the collective responsibility and authority to review and approve changes (§2.3.3). Read pp. i–17 only; §3.3 not read. §2.3.9: analysis of a change's security impact occurs preferably before approval and implementation, but also for emergency/unscheduled changes. §3.1.1 (p. 18): configuration change control procedures include requirements for managing unscheduled changes (e.g. critical flaw remediation) tailored to support expedited reviews and approvals, and for retroactive analysis, testing and approval of changes implemented outside the change control process. Read in the nvlpubs PDF 2026-12-01. The CSRC landing page prints the first author as \"L. Johnson\"; the PDF title page prints \"Arnold Johnson\"."
 
 nist-glossary-configuration-control:
   title: "configuration control - Glossary"
@@ -2945,7 +2945,7 @@ governor-progressive-delivery:
   date: "2018-08-06"
   url: "https://redmonk.com/jgovernor/towards-progressive-delivery/"
   accessed: "2026-12-01"
-  note: "Introduces the term progressive delivery for a basket of skills and technologies concerned with modern software development, testing and deployment, and groups under it canarying, feature flags, A/B testing at scale, observability, routing new functions to particular user groups and staged rollouts by region or customer group; presents blue-green deployment as related earlier continuous-delivery thinking; speaks of canaries starting with a subset of users before gradually widening the blast radius. The fetched text prints no byline; the author name is from the blog's listing."
+  note: "Introduces the term progressive delivery for a basket of skills and technologies concerned with modern software development, testing and deployment, and groups under it canarying, feature flags and A/B testing at scale, with observability alongside; does not attribute staged or regional rollouts to the grouping; presents blue-green deployment as related earlier continuous-delivery thinking; speaks of canaries starting with a subset of users before gradually widening the blast radius. The fetched text prints no byline; the author name is from the blog's listing."
 
 twelve-factor-build-release-run:
   title: "V. Build, release, run"
@@ -2996,7 +2996,7 @@ sre-book-introduction:
   title: "Introduction"
   author: "Benjamin Treynor Sloss (edited by Betsy Beyer)"
   org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 1; sre.google"
-  date: "not re-confirmed on this read (sibling chapters print Copyright 2017 Google, Inc.)"
+  date: "2017 (chapter footer)"
   url: "https://sre.google/sre-book/introduction/"
   accessed: "2026-12-01"
   note: "Under change management, says best practices use automation to implement progressive rollouts, quickly and accurately detect problems, and roll back changes safely when problems arise."
@@ -3077,7 +3077,7 @@ cisa-bod-22-01:
   title: "BOD 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities"
   author: "Cybersecurity and Infrastructure Security Agency (CISA)"
   org: "CISA, U.S. Department of Homeland Security"
-  date: "issued 2021-11-03 (date from CISA's press release in search results; the directive page prints no issue date)"
+  date: "2021-11-03 (as printed on the directive page)"
   url: "https://www.cisa.gov/binding-operational-directive-22-01"
   accessed: "2026-12-01"
   note: "Binding operational directive for US federal civilian executive branch agencies (national security systems excluded). Defines Known Exploited Vulnerabilities as a subset of CVEs used to compromise systems in the real world, listed when there is a CVE ID, clear remediation guidance and reliable evidence of exploitation in the wild. Requires agencies to remediate within two weeks, or within six months for CVE IDs assigned before 2021, with timelines adjustable for grave risk. Recommends that organizations use the KEV catalog together with a vulnerability scoring framework."
@@ -3089,7 +3089,7 @@ owasp-vulnerable-dependency-cs:
   date: "not printed"
   url: "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html"
   accessed: "2026-12-01"
-  note: "Says a dependency puts the application's security posture partly in the dependency's hands and recommends automated dependency analysis from the start of a project. For a transitive dependency, action is taken on the direct dependency, because acting on a transitive dependency can affect the application's stability. Five cases: patched version released (update and run automated tests in a test environment before production); fix delayed (apply a workaround, or disable or isolate the function, and identify reachable calls to affected functions and the conditions required to exploit the vulnerability); no fix coming (own patch, last resort); provider unaware (case 2 or 3); fix cannot be adopted (backport). Describes risk acceptance as a decision for a senior risk owner."
+  note: "Says a dependency puts the application's security posture partly in the dependency's hands and recommends automated dependency analysis from the start of a project. For a transitive dependency, action is taken on the direct dependency, because acting on a transitive dependency can affect the application's stability. Five cases: patched version released (update and run automated tests in a test environment before production); fix delayed (apply a workaround, or disable or isolate the function, and identify reachable calls to affected functions and the conditions required to exploit the vulnerability); no fix coming (own patch, last resort); provider unaware (case 2 or 3); fix cannot be adopted (backport). Gives risk acceptance to the organisation's chief risk officer, with its chief information security officer as fallback."
 
 owasp-top10-2025-a03:
   title: "A03:2025 Software Supply Chain Failures"
