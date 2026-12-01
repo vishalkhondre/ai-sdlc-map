@@ -380,3 +380,12 @@ each open question's recommendation is taken as the answer, including the band 1
 "Embedded and connected products" for the firmware/device box, and the full re-derivation of the
 adoption path (whose plan addendum still needs the author's approval before any adoption brief).
 Order: 1.6.2, then Assurance 1.7.0, Enablement 1.8.0, Context 1.9.0, Adoption 2.0.0.
+
+## D-037 · Edition 1.7.0 ships six Assurance pages; Measurement is re-planned
+Decided 2026-12-01 by the author ("Ship 6 pages, re-plan Measurement"), after the Measurement
+column's five pages reached the three-round library sweep cap because the column's set of measure
+families on the published map is itself close to the library. Edition 1.7.0 carries the six pages
+of the evidence, controls and policy columns. The Measurement column is re-derived from public
+sources (for example DORA, SPACE, ISTQB and FinOps) into a new plan with relabels as open questions,
+which the author approves before any page is written; it ships as a later edition. Rules out:
+publishing the held Measurement drafts, or reusing them as the base for the new pages.

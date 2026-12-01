@@ -53,8 +53,10 @@ Update at the end of every session (see `CLAUDE.md`).
    stacked on 1.6.2. Merge 1.6.2 first, then retarget 1.7.0 to `main`. The Measurement column's five
    pages (measurement, delivery metrics, escaped defects, cost per change, review time) reached the
    three-round sweep cap (plan (e)): the column's set of measure families on the published map, and
-   the "load and concentration" pairing, are close to the library. They are held back, unpublished,
-   until the author decides how to re-plan that column (ship later, cut, or merge into one page).
+   the "load and concentration" pairing, are close to the library. They are held back, unpublished.
+   The author chose (D-037) to ship the six pages and re-plan Measurement as a later edition: the
+   architect re-derives the column from public sources and the plan comes to the author as a pull
+   request before any page is written. The held drafts are not reused as a base.
    Findings for a later fix edition (D-030 pattern, from 1.7.0 sweeps): the Measurement column's
    bullets on the published map; Core `engineering-kit` (the could_not_run result passage and line 35
    on copied files drifting) and `rule-registry` ("Deciding how each rule is enforced") may be near
