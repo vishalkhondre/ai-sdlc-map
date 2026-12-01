@@ -46,9 +46,25 @@ deploy verification: "deploy-verification.html"
 release readiness: "release-readiness.html"
 incident feedback: "incident-feedback.html"
 
-# Band 1 · context: flows that have a workflow of their own
-Spike / research: "workflow-catalog.html#W07"
-Dependency / CVE fix: "workflow-catalog.html#W15"
+# Band 1 · context (1.9.0): every chip opens its page, and each page links its catalog rows. "Bug fix"
+# and "Hotfix *" share a page; the hotfix opens its anchor. "risk tier" is the linked part of the band
+# note. Column titles and the italic notes stay plain.
+risk tier: "risk-tier.html"
+Greenfield: "greenfield.html"
+Brownfield: "brownfield.html"
+Modernisation / migration: "modernisation-and-migration.html"
+Web / cloud app: "web-and-cloud-apps.html"
+Embedded and connected: "embedded-and-connected-products.html"
+Data & ML models: "data-and-ml-models.html"
+Platform / shared lib: "platforms-and-shared-libraries.html"
+Full feature: "full-feature-flow.html"
+Bug fix: "bug-fix-and-hotfix.html"
+Hotfix *: "bug-fix-and-hotfix.html#hotfix"
+Trivial / config: "trivial-and-config-changes.html"
+Spike / research: "spike-and-research.html"
+Refactor / tech debt: "refactor-and-tech-debt.html"
+Dependency / CVE fix: "dependency-and-cve-fix.html"
+Migration · rollback: "migration-and-rollback.html"
 
 # Band 4 · enablement (1.8.0): every bullet opens its page; a bullet that shares a page opens the
 # page itself, and its anchors are reached from the page's contents. Column titles stay plain.

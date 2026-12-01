@@ -185,7 +185,7 @@ ENABLEMENT: dict[str, list[str]] = {
 
 MAP_DESC = (
     "A one-page map of the AI-assisted software lifecycle in five bands. "
-    "1 Context: project, product and flow type set the risk tier (HIL is hardware-in-the-loop testing, "
+    "1 Context: project, product and flow type together inform each change's risk tier (HIL is hardware-in-the-loop testing, "
     "OTA over-the-air updates, CVE a published vulnerability). "
     "2 Lifecycle: portfolio, train and team levels, phases from idea to operate with the workflow in each, "
     "Definition of Ready (DoR) "
@@ -221,17 +221,24 @@ def page_map(links: dict[str, str] | None = None) -> str:
 
     # ---------------- band 1: context
     y0, h = 110, 150
-    s.append(band_label(y0, h, "1", "CONTEXT", "what kind of work", ["Project, product and flow together set the risk tier a change carries."], "amber"))
+    s.append(band_label(y0, h, "1", "CONTEXT", "what kind of work", [], "amber"))
+    # The band note, split so "risk tier" is its own linked label (1.9.0, D-036): a plain lead-in,
+    # the label with a 24 px hit area, and the full stop as plain text after it.
+    s.append(t(78, y0 + 76, "Together these inform", 12, MUTE))
+    s.append(t(78, y0 + 92, "each change's", 12, MUTE))
+    s.append(linked("risk tier", hit(74, y0 + 96, 56, 24) + t(78, y0 + 108, "risk tier", 12, MUTE)))
+    s.append(t(117, y0 + 108, ".", 12, MUTE))
     s.append(group(250, y0, 300, h, "Project type", "amber"))
     s.append(chip(264, y0 + 38, 132, "Greenfield", "amber"))
     s.append(chip(404, y0 + 38, 132, "Brownfield", "amber"))
     s.append(chip(264, y0 + 76, 272, "Modernisation / migration", "amber"))
-    s.append(t(264, y0 + 132, "brownfield starts with pre-flight analysis", 12, MUTE, italic=True))
+    s.append(t(264, y0 + 126, "existing behaviour is pinned by tests", 12, MUTE, italic=True))
+    s.append(t(264, y0 + 141, "before it changes", 12, MUTE, italic=True))
     s.append(group(566, y0, 330, h, "Product type", "amber"))
-    s.append(chip(580, y0 + 38, 150, "Web / cloud app", "amber"))
-    s.append(chip(738, y0 + 38, 144, "Firmware / device", "amber"))
-    s.append(chip(580, y0 + 76, 150, "Data & ML models", "amber"))
-    s.append(chip(738, y0 + 76, 144, "Platform / shared lib", "amber", size=12))
+    s.append(chip(580, y0 + 38, 128, "Web / cloud app", "amber"))
+    s.append(chip(716, y0 + 38, 166, "Embedded and connected", "amber", size=12))
+    s.append(chip(580, y0 + 76, 128, "Data & ML models", "amber"))
+    s.append(chip(716, y0 + 76, 166, "Platform / shared lib", "amber", size=12))
     s.append(t(580, y0 + 132, "changes which gates make sense (HIL, OTA, drift)", 12, MUTE, italic=True))
     s.append(group(912, y0, 628, h, "Flow", "amber"))
     flows = ["Full feature", "Bug fix", "Hotfix *", "Trivial / config", "Spike / research", "Refactor / tech debt", "Dependency / CVE fix", "Migration · rollback"]

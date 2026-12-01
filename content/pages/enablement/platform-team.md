@@ -7,7 +7,7 @@ title: Platform team
 summary: The Team Topologies team type that offers an internal platform as a product to the teams that deliver software, so that they carry less cognitive load, how it works with those teams, and what DORA's research reports about platforms, with its caveats.
 key_terms: [ai-sdlc, platform-team, interaction-mode, engineering-kit]
 sources: [team-topologies-key-concepts, team-topologies-platform-engineering, fowler-team-topologies, cncf-platforms, dora-platform-engineering, team-topologies-tvp, tw-incremental-developer-platform, bockeler-harness]
-related: [engineering-kit, software-factory, adapters, harness-engineering, workflows, coding-agents-and-models, ci-runner-and-change-host]
+related: [engineering-kit, software-factory, adapters, harness-engineering, workflows, coding-agents-and-models, ci-runner-and-change-host, platforms-and-shared-libraries]
 review_record: content/reviews/1.8.0-enablement.md
 ---
 
@@ -162,6 +162,9 @@ the [bindings from the kit to each team's tools](adapters.html) and the
 - [Coding agents and model providers](coding-agents-and-models.html) and
   [CI runner and change host](ci-runner-and-change-host.html): the agent, build and change tools in
   the same band of the map.
+- [Platforms and shared libraries](platforms-and-shared-libraries.html): software whose users are
+  other teams' code, where the declared interface, its version number and orderly deprecation
+  carry the weight that user testing carries elsewhere.
 - Terminology: [Platform team](glossary.html#platform-team),
   [Interaction mode](glossary.html#interaction-mode) and
   [Engineering Kit](glossary.html#engineering-kit).

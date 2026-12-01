@@ -1074,3 +1074,209 @@
     service that works through a task and returns a pull request. Practitioner writing on
     martinfowler.com and the Thoughtworks Technology Radar uses the term in this sense; the Radar notes
     that the industry has no shared definition of "agent".
+
+- id: characterisation-test
+  term: Characterisation test
+  attribution: adopted
+  source: feathers-characterization-testing
+  also: [fowler-legacy-seam, feathers-wewlc-book, panda-regression-tests-nobody-writes]
+  definition: >-
+    A test that records what existing code actually does, rather than what it should do, so that a
+    later change in that behaviour shows up when the test runs. Michael Feathers, who named the
+    technique in Working Effectively with Legacy Code, calls such tests descriptions of what we have
+    rather than statements of correctness. Spelled "characterization" in his writing.
+  match: ["characterisation test", "characterisation tests", "characterization test", "characterization tests"]
+
+- id: seam
+  term: Seam
+  attribution: adopted
+  source: fowler-legacy-seam
+  also: [feathers-wewlc-book]
+  definition: >-
+    In Michael Feathers' words, as quoted by Martin Fowler, a place where you can alter behaviour in a
+    program without editing in that place. Each seam has an enabling point, where the choice between
+    one behaviour or another is made. Feathers coined the term for getting legacy code under test.
+  match: ["seam", "seams"]
+
+- id: risk-level
+  term: Risk level
+  attribution: adopted
+  source: istqb-risk-level
+  also: [istqb-risk-impact, istqb-risk-likelihood]
+  definition: >-
+    In the ISTQB glossary, the measure of a risk defined by its impact (the damage done if the risk
+    becomes an actual outcome) and its likelihood (the probability that it does); also called risk
+    exposure. This site's risk tier summarises risk levels for one change.
+  match: ["risk level"]
+
+- id: risk-based-testing
+  term: Risk-based testing
+  attribution: adopted
+  source: istqb-rbt
+  also: [iso-29119-1]
+  definition: >-
+    In the ISTQB glossary, a test approach in which the management, selection, prioritisation and use
+    of test activities and resources are based on the kinds and levels of risk involved. ISO/IEC/IEEE
+    29119-1 describes it as the recommended approach and the basis for test prioritisation and focus.
+  match: ["risk-based testing"]
+
+- id: hotfix
+  term: Hotfix (unplanned fix release)
+  attribution: adopted
+  source: istqb-hotfix
+  definition: >-
+    In the ISTQB glossary, a software release to fix critical defects without waiting for a planned
+    release. The change is a bug fix; what sets it apart is the expedited path it takes to production.
+  match: ["hotfix release", "hotfix releases"]
+
+- id: parallel-change
+  term: Parallel change (expand and contract)
+  attribution: adopted
+  source: fowler-parallel-change
+  definition: >-
+    Danilo Sato's description on martinfowler.com: a pattern for making a backward-incompatible change
+    to an interface safely in three phases. Expand adds support for the new version beside the old;
+    migrate moves every client to the new version; contract removes the old version once no client
+    uses it. Sato notes that most database refactorings follow the pattern, and that the technique was
+    first documented as a refactoring strategy by Joshua Kerievsky in 2006; he does not say who coined
+    the name.
+  match: ["parallel change"]
+
+- id: cve
+  term: CVE (Common Vulnerabilities and Exposures)
+  attribution: adopted
+  source: cve-cna-rules
+  also: [cve-terminology-archive]
+  definition: >-
+    The CVE Program's system for identifying publicly disclosed cybersecurity vulnerabilities. Each
+    vulnerability receives its own CVE ID, assigned by a CVE Numbering Authority (CNA), an organisation
+    the Program authorises to assign IDs and publish CVE Records. A CVE Record is the descriptive data
+    about the vulnerability: at least one affected product and its versions, the type or cause of the
+    weakness, a description and a public reference. The Program's rules for CNAs do not require a severity score.
+  match: ["Common Vulnerabilities and Exposures", "CVE Record", "CVE Records"]
+
+- id: spike
+  term: Spike (spike solution)
+  attribution: adopted
+  source: xp-rules-spike
+  also: [xp-rules, fowler-xp-bliki, safe-spikes, safe-glossary]
+  definition: >-
+    In Extreme Programming, the methodology developed primarily by Kent Beck, a spike solution is a
+    very simple program written to explore potential solutions to one problem, ignoring all other
+    concerns, to reduce the risk of a technical problem or make a user story's estimate more reliable;
+    the XP rules site by Don Wells expects most spikes to be thrown away. SAFe uses the word in its own
+    sense, for a type of exploration enabler story that gains the knowledge needed to reduce the risk of
+    a technical approach and is estimated, implemented and demonstrated like other stories.
+  match: ["spike solution", "spike solutions"]
+
+- id: model-card
+  term: Model card
+  attribution: adopted
+  source: mitchell-model-cards
+  definition: >-
+    A short record, which Margaret Mitchell and colleagues describe as one to two pages, that
+    accompanies a released machine-learning model and reports how it was evaluated, including across
+    the groups relevant to its use, and the context it is intended for. The authors present it as a
+    complement to datasheets for datasets.
+  match: ["model card", "model cards"]
+
+- id: concept-drift
+  term: Concept drift
+  attribution: common
+  also: [lu-concept-drift-review, nist-ai-rmf]
+  definition: >-
+    An unforeseeable change over time in the distribution of the data a deployed model receives, as
+    Jie Lu and colleagues define it in their review. When the relationship between inputs and outcomes
+    changes, the model's decision boundary no longer fits and its accuracy falls. NIST's AI Risk
+    Management Framework names data, model and concept drift as reasons an AI system may need more
+    frequent maintenance.
+  match: ["concept drift"]
+
+- id: walking-skeleton
+  term: Walking skeleton
+  attribution: adopted
+  source: shank-walking-skeleton
+  also: [humble-farley-cd]
+  definition: >-
+    A minimal, end-to-end implementation of a new system that links its main architectural
+    components, built before feature work so that the build, deployment and test stages exist from
+    the start. Credited to Alistair Cockburn, as Clint Shank reports; Jez Humble and David Farley make
+    it the first step of building a deployment pipeline on a new project.
+  match: ["walking skeleton", "walking skeletons"]
+
+- id: strangler-fig-application
+  term: Strangler fig application
+  attribution: adopted
+  source: fowler-strangler-fig
+  also: [cartwright-legacy-displacement]
+  definition: >-
+    Martin Fowler's name for replacing a legacy system gradually: a new application grows alongside
+    the old one, starting with small additions, and gradually draws behaviour out of its host legacy
+    application. Fowler first called it a strangler application and later renamed
+    it to stress the metaphor. Ian Cartwright, Rob Horn and James Lewis set out the patterns for doing
+    this in Patterns of Legacy Displacement.
+  match: ["strangler fig application", "strangler fig applications"]
+
+- id: technical-debt
+  term: Technical debt (debt metaphor)
+  attribution: adopted
+  source: cunningham-wycash-1992
+  also: [fowler-technical-debt, fowler-technical-debt-quadrant]
+  definition: >-
+    Deficiencies in a system's internal quality that make it harder to modify and extend, treated like
+    a financial debt: the extra effort they add to later changes is the interest, and cleaning them up
+    pays off the principal. Ward Cunningham introduced the debt metaphor in a 1992 OOPSLA experience
+    report, without the phrase "technical debt"; the description in these terms is Martin Fowler's,
+    whose technical debt quadrant separates prudent from reckless and deliberate from inadvertent debt.
+  match: ["debt metaphor"]
+
+- id: configuration-as-code
+  term: Configuration as code
+  attribution: common
+  also: [sre-workbook-configuration-specifics, fowler-infrastructure-as-code, twelve-factor-config]
+  definition: >-
+    Holding the definitions and settings that configure systems and environments as code in version
+    control, and changing them through the same review, test and delivery practices as application
+    code. The Google SRE workbook uses the term and recommends following the discipline and processes
+    that aid software engineering generally; it extends infrastructure as code, which Martin Fowler
+    describes as defining computing and network infrastructure through source code. Not the same as
+    keeping per-deploy values out of an application's code, which the Twelve-Factor App calls config;
+    the two are complementary.
+  match: ["Configuration as code"]
+
+- id: hardware-in-the-loop-testing
+  term: Hardware-in-the-loop testing
+  attribution: common
+  also: [ieee-hil-simulation]
+  definition: >-
+    Testing in which the real hardware a product's software runs on is connected to a computer that
+    simulates, in real time, the physical surroundings the hardware acts on: the simulation supplies the
+    inputs the hardware would receive and responds to its outputs. It lets conditions that are
+    dangerous or impractical to produce for real, and injected faults, be tried on a bench. Often
+    abbreviated HIL.
+  match: ["hardware-in-the-loop testing"]
+
+- id: firmware-update-manifest
+  term: Firmware update manifest
+  attribution: adopted
+  source: ietf-rfc-9019
+  also: [ietf-rfc-9124]
+  definition: >-
+    In the IETF's SUIT work on firmware updates for Internet of Things devices, the metadata document
+    that travels with an update: concise and machine-processable, it describes the firmware image or
+    images and protects them, and is itself protected against modification and identifies its author.
+    Its elements include a monotonic sequence number, which lets a device refuse an older manifest,
+    payload digests and a signature. RFC 9019 sets out the architecture and RFC 9124 the manifest's
+    information model; both are Informational RFCs.
+  match: ["firmware update manifest"]
+
+- id: hyrums-law
+  term: Hyrum's law
+  attribution: adopted
+  source: swe-book-hyrums-law
+  definition: >-
+    The observation, named after Hyrum Wright and stated in Software Engineering at Google, that with
+    a sufficient number of users of an interface, every observable behaviour of a system is depended on
+    by somebody, whatever its contract promises. It explains why a change that keeps every documented
+    promise can still break a consumer.
+  match: ["Hyrum's law"]

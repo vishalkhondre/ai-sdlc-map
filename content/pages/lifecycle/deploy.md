@@ -6,8 +6,8 @@ map_box: Deploy
 title: Deploy
 summary: The phase that places a verified revision in an environment, confirms that it behaves there as intended and keeps a way back open, kept apart from the decision to release its behaviour to users.
 key_terms: [workflow, three-roles, gate, could-not-run, evidence-record, evidence-handoff, adapter, feedback-path, deploy-versus-release, export-example]
-sources: [fowler-deployment-pipeline, fowler-ci, twelve-factor-parity, safe-cdp, safe-continuous-deployment, fowler-blue-green, fowler-canary-release, sre-workbook-canarying, sre-book-release-engineering, twelve-factor-config, owasp-secrets-management, fowler-evodb, safe-release-on-demand, tw-radar-decoupling, fowler-feature-toggles, google-agentic-sre, nist-800-53, github-status-checks, bockeler-harness, bockeler-sensors, cockburn-hexagonal]
-related: [release, design, develop-build-qa, operate, workflows, evidence-schema, validators, adapters, software-factory, deploy-verification, release-readiness]
+sources: [fowler-deployment-pipeline, fowler-ci, twelve-factor-parity, safe-cdp, safe-continuous-deployment, fowler-blue-green, fowler-canary-release, sre-workbook-canarying, sre-book-release-engineering, twelve-factor-config, owasp-secrets-management, fowler-evodb, safe-release-on-demand, tw-radar-decoupling, fowler-feature-toggles, google-agentic-sre, nist-800-53, github-status-checks, bockeler-harness, bockeler-sensors, cockburn-hexagonal, istqb-hotfix]
+related: [release, design, develop-build-qa, operate, workflows, evidence-schema, validators, adapters, software-factory, deploy-verification, release-readiness, bug-fix-and-hotfix, migration-and-rollback]
 review_record: content/reviews/1.5.0-lifecycle.md
 ---
 
@@ -218,6 +218,11 @@ the rollout and rollback work described above[^sre-book-release-engineering].
   Alistair Cockburn's ports-and-adapters pattern[^cockburn-hexagonal].
 - [Deploy verification](deploy-verification.html): whether a running revision stays or the way back is taken.
 - [Release readiness](release-readiness.html): whether a release candidate is fit to go out.
+- [Bug fix and hotfix](bug-fix-and-hotfix.html) and [Migration and rollback](migration-and-rollback.html):
+  the flow that corrects a defect, with its expedited form, the hotfix (in the ISTQB glossary, a
+  release that fixes critical defects without waiting for a planned one[^istqb-hotfix]); and the flow
+  that moves data or a schema under a running system, whose reversal is not the same as
+  redeploying the previous code.
 - Workflow catalog: deployment and post-deploy verification ([W26](workflow-catalog.html#W26)),
   release readiness ([W25](workflow-catalog.html#W25)), data change execution
   ([W16](workflow-catalog.html#W16)) and incident remediation ([W27](workflow-catalog.html#W27)).

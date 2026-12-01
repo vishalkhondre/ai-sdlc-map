@@ -45,7 +45,7 @@ fowler-ci:
   date: "18 January 2024 (revised version)"
   url: "https://martinfowler.com/articles/continuousIntegration.html"
   accessed: "2026-11-28"
-  note: "The classic statement of most of the deterministic floor this site takes for granted: a build that runs the same way everywhere and fails fast. Practice headings include Automate the Build; Make the Build Self-Testing; Everyone Pushes Commits To the Mainline Every Day; Fix Broken Builds Immediately; Keep the Build Fast; Test in a Clone of the Production Environment; Everyone can see what's happening; Automate Deployment. Says any test failing is enough to fail the build ('99.9% green is still red'), and that a failed integration build is fixed right away, usually by reverting the faulty commit. Read 2026-11-28. Read 2026-12-01: on every push the CI service checks out the head of the mainline into an integration environment and performs a full build, so a failure points to the latest push; the separate integration build is needed because there may be environmental differences between developer workspaces."
+  note: "The classic statement of most of the deterministic floor this site takes for granted: a build that runs the same way everywhere and fails fast. Practice headings include Automate the Build; Make the Build Self-Testing; Everyone Pushes Commits To the Mainline Every Day; Fix Broken Builds Immediately; Keep the Build Fast; Test in a Clone of the Production Environment; Everyone can see what's happening; Automate Deployment. Says any test failing is enough to fail the build ('99.9% green is still red'), and that a failed integration build is fixed right away, usually by reverting the faulty commit. Read 2026-11-28. Read 2026-12-01: on every push the CI service checks out the head of the mainline into an integration environment and performs a full build, so a failure points to the latest push; the separate integration build is needed because there may be environmental differences between developer workspaces. Read 2026-12-01: 'If you are starting a new project, we can begin with Continuous Integration from the beginning', while for existing work 'the path depends very much on where you're starting'; advises keeping an eye on build times and making 'the necessary restructurings before the code base gets so big that it becomes a major pain'."
 
 fitness-function:
   title: "Fitness function-driven development"
@@ -196,8 +196,8 @@ dora-test-automation:
   org: "Google, published on dora.dev"
   date: "2025-07-17"
   url: "https://dora.dev/capabilities/test-automation/"
-  accessed: "2026-11-20"
-  note: "Recommends that developers get feedback from automated tests in less than ten minutes, both on local workstations and from the continuous integration system."
+  accessed: "2026-12-01"
+  note: "Recommends that developers get feedback from automated tests in less than ten minutes, both on local workstations and from the continuous integration system. Read 2026-12-01: says a team already working on a brownfield system should not stop to retrofit a comprehensive suite of automated tests, but write a small number of acceptance tests for the high-value functionality, then incrementally increase test coverage and extend the deployment pipeline as the product evolves; when a bug is found, add a unit test so the error is caught faster, earlier and cheaper next time."
 
 fowler-selftesting:
   title: "Self Testing Code"
@@ -205,7 +205,7 @@ fowler-selftesting:
   org: "martinfowler.com (bliki)"
   date: "2014-05-01"
   url: "https://martinfowler.com/bliki/SelfTestingCode.html"
-  accessed: "2026-11-27"
+  accessed: "2026-12-01"
   note: "Self-testing code: comprehensive automated tests written with the code, so that a single command runs them and a pass gives confidence that they would expose the bugs in the code. Also describes the response to a production bug: write a test that exposes the bug, and only then try to fix it, so that once the bug is fixed it stays fixed. Printed date 1 May 2014; originally published 5 May 2005."
 
 npm-doctor:
@@ -275,7 +275,7 @@ nist-800-53:
   date: "2020-09 (updated 2020-12-10; Release 5.2.0, 2025-08-27)"
   url: "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
   accessed: "2026-12-01"
-  note: "The NIST control catalog, in which each control has a family-based identifier (for example AC-2) and withdrawn controls remain listed under their identifiers with their disposition (incorporated into or moved to another control). AC-5 (Separation of Duties) divides mission and support functions among different individuals or roles, so misuse of privilege needs collusion, and AC-6 (Least Privilege) limits access to what users, and processes acting on behalf of users, need for their tasks. AU family (read 2026-11-28 through fedramp.gov's rendering of the NIST OSCAL catalog 5.2.0, because the PDF text could not be extracted): AU-6 requires reviewing and analysing audit records at an organization-defined frequency for organization-defined inappropriate or unusual activity and reporting findings to organization-defined personnel or roles; AU-9 requires protecting audit information and audit logging tools from unauthorized access, modification and deletion, and alerting organization-defined personnel or roles on detection; AU-11 requires retaining audit records for an organization-defined time period to support after-the-fact investigations of incidents and to meet regulatory and organizational information retention requirements. AC-2 (Account Management): define and document account types allowed and prohibited (a); assign account managers (b); specify authorized users, group and role membership, and access authorizations for each account (d); require approvals for requests to create accounts (e); create, enable, modify, disable and remove accounts per organization-defined policy (f); monitor the use of accounts (g); notify account managers when accounts are no longer required, users are terminated or transferred, or need-to-know changes (h); review accounts at an organization-defined frequency (j). The discussion lists service among account types and calls for additional scrutiny of accounts with administrative privileges. AC-2(3) disables accounts that have expired, are no longer associated with a user or individual, violate policy, or have been inactive for a defined period; AC-2(4) automatically audits account creation, modification, enabling, disabling and removal; AC-2(9) permits shared and group accounts only under defined conditions, citing the lack of accountability. AC-5 identifies duties requiring separation and defines access authorizations to support it. AC-6(5) restricts privileged accounts to defined personnel or roles; AC-6(7) reviews privileges at a defined frequency to validate the need for them and reassigns or removes them; AC-6(9) logs the execution of privileged functions. Frequencies, periods and approvers are organization-defined. Control text read in NIST's v5.1 XML and the AC-2 base text in the nvlpubs PDF; not yet confirmed against Release 5.2.0. SA-9a and SA-9c (require providers of external system services to comply with organisational security and privacy requirements, and monitor their control compliance on an ongoing basis). Read in FedRAMP's vendored copy of the NIST SP 800-53 Rev. 5 OSCAL catalog (release 5.2.0). Control text read 2026-11-28 in FedRAMP's vendored copy of the NIST SP 800-53 Rev. 5 OSCAL catalog (release 5.2.0), because the NIST PDF was truncated by the fetch tool: AU-5 (alert organisation-defined personnel or roles within an organisation-defined period in the event of an audit logging process failure, and take organisation-defined additional actions); CM-3c (document configuration change decisions) and CM-3e (retain records of configuration-controlled changes for an organisation-defined period); CM-6c (identify, document and approve deviations from established configuration settings). Control statements read 2026-12-01 in fedramp.gov's Full Rev5 Control Reference (vendored NIST SP 800-53 Rev. 5 OSCAL catalog 5.2.0, catalog last modified 2026-05-11, no FedRAMP guidance or parameter values on these controls): AC-5a identify and document organization-defined duties of individuals, AC-5b define system access authorizations to support separation of duties; CM-3a determine and document the types of changes that are configuration-controlled, CM-3b review proposed configuration-controlled changes and approve or disapprove them with explicit consideration for security and privacy impact analyses, CM-3d implement approved changes, CM-3f monitor and review activities associated with configuration-controlled changes, CM-3g coordinate and provide oversight through an organization-defined configuration change control element; CM-3(4) require organization-defined security and privacy representatives to be members of that element; CM-5 define, document, approve and enforce physical and logical access restrictions associated with changes to the system; CM-5(4) enforce dual authorization for implementing changes to organization-defined system components and system-level information. Discussion text for CM-3 and CM-5 not read. Control statements read 2026-12-01 in fedramp.gov's Full Rev5 Control Reference (vendored catalog 5.2.0, last modified 2026-05-11): AC-3 enforce approved authorizations for logical access to information and system resources per applicable access control policies; SC-39 maintain a separate execution domain for each executing system process (discussion not read; the page does not claim SC-39 names sandboxes or containers); IA-5 g protect authenticator content from unauthorized disclosure and modification, IA-5 f change or refresh authenticators at an organization-defined period; IA-5(7) no unencrypted static authenticators embedded in applications or static storage."
+  note: "The NIST control catalog, in which each control has a family-based identifier (for example AC-2) and withdrawn controls remain listed under their identifiers with their disposition (incorporated into or moved to another control). AC-5 (Separation of Duties) divides mission and support functions among different individuals or roles, so misuse of privilege needs collusion, and AC-6 (Least Privilege) limits access to what users, and processes acting on behalf of users, need for their tasks. AU family (read 2026-11-28 through fedramp.gov's rendering of the NIST OSCAL catalog 5.2.0, because the PDF text could not be extracted): AU-6 requires reviewing and analysing audit records at an organization-defined frequency for organization-defined inappropriate or unusual activity and reporting findings to organization-defined personnel or roles; AU-9 requires protecting audit information and audit logging tools from unauthorized access, modification and deletion, and alerting organization-defined personnel or roles on detection; AU-11 requires retaining audit records for an organization-defined time period to support after-the-fact investigations of incidents and to meet regulatory and organizational information retention requirements. AC-2 (Account Management): define and document account types allowed and prohibited (a); assign account managers (b); specify authorized users, group and role membership, and access authorizations for each account (d); require approvals for requests to create accounts (e); create, enable, modify, disable and remove accounts per organization-defined policy (f); monitor the use of accounts (g); notify account managers when accounts are no longer required, users are terminated or transferred, or need-to-know changes (h); review accounts at an organization-defined frequency (j). The discussion lists service among account types and calls for additional scrutiny of accounts with administrative privileges. AC-2(3) disables accounts that have expired, are no longer associated with a user or individual, violate policy, or have been inactive for a defined period; AC-2(4) automatically audits account creation, modification, enabling, disabling and removal; AC-2(9) permits shared and group accounts only under defined conditions, citing the lack of accountability. AC-5 identifies duties requiring separation and defines access authorizations to support it. AC-6(5) restricts privileged accounts to defined personnel or roles; AC-6(7) reviews privileges at a defined frequency to validate the need for them and reassigns or removes them; AC-6(9) logs the execution of privileged functions. Frequencies, periods and approvers are organization-defined. Control text read in NIST's v5.1 XML and the AC-2 base text in the nvlpubs PDF; not yet confirmed against Release 5.2.0. SA-9a and SA-9c (require providers of external system services to comply with organisational security and privacy requirements, and monitor their control compliance on an ongoing basis). Read in FedRAMP's vendored copy of the NIST SP 800-53 Rev. 5 OSCAL catalog (release 5.2.0). Control text read 2026-11-28 in FedRAMP's vendored copy of the NIST SP 800-53 Rev. 5 OSCAL catalog (release 5.2.0), because the NIST PDF was truncated by the fetch tool: AU-5 (alert organisation-defined personnel or roles within an organisation-defined period in the event of an audit logging process failure, and take organisation-defined additional actions); CM-3c (document configuration change decisions) and CM-3e (retain records of configuration-controlled changes for an organisation-defined period); CM-6c (identify, document and approve deviations from established configuration settings). Control statements read 2026-12-01 in fedramp.gov's Full Rev5 Control Reference (vendored NIST SP 800-53 Rev. 5 OSCAL catalog 5.2.0, catalog last modified 2026-05-11, no FedRAMP guidance or parameter values on these controls): AC-5a identify and document organization-defined duties of individuals, AC-5b define system access authorizations to support separation of duties; CM-3a determine and document the types of changes that are configuration-controlled, CM-3b review proposed configuration-controlled changes and approve or disapprove them with explicit consideration for security and privacy impact analyses, CM-3d implement approved changes, CM-3f monitor and review activities associated with configuration-controlled changes, CM-3g coordinate and provide oversight through an organization-defined configuration change control element; CM-3(4) require organization-defined security and privacy representatives to be members of that element; CM-5 define, document, approve and enforce physical and logical access restrictions associated with changes to the system; CM-5(4) enforce dual authorization for implementing changes to organization-defined system components and system-level information. Discussion text for CM-3 and CM-5 not read. Control statements read 2026-12-01 in fedramp.gov's Full Rev5 Control Reference (vendored catalog 5.2.0, last modified 2026-05-11): AC-3 enforce approved authorizations for logical access to information and system resources per applicable access control policies; SC-39 maintain a separate execution domain for each executing system process (discussion not read; the page does not claim SC-39 names sandboxes or containers); IA-5 g protect authenticator content from unauthorized disclosure and modification, IA-5 f change or refresh authenticators at an organization-defined period; IA-5(7) no unencrypted static authenticators embedded in applications or static storage. Control statements read 2026-12-01 in fedramp.gov's Full Rev5 Control Reference (vendored NIST SP 800-53 Rev. 5 OSCAL catalog 5.2.0, last modified 2026-05-11): SI-2a identify, report and correct system flaws; SI-2b test software and firmware updates related to flaw remediation for effectiveness and potential side effects before installation; SI-2c install security-relevant software and firmware updates within an organization-defined time period of the release of the updates; SI-2d incorporate flaw remediation into configuration management. RA-5a monitor and scan for vulnerabilities at an organization-defined frequency and when new vulnerabilities potentially affecting the system are identified and reported; RA-5d remediate legitimate vulnerabilities within organization-defined response times in accordance with an organizational assessment of risk. SA-3(2), Use of Live or Operational Data: approve, document and control the use of live data in preproduction environments, and protect preproduction environments at the same impact or classification level as any live data in use. Control statements read 2026-12-01 in fedramp.gov's Full Rev5 Control Reference (vendored NIST SP 800-53 Rev. 5 OSCAL catalog 5.2.0, catalog last modified 2026-05-11): CM-4 analyze changes to the system to determine potential security and privacy impacts prior to change implementation; CM-4(1) analyze changes in a separate test environment before implementation in an operational environment; CM-4(2) after system changes, verify that the impacted controls are implemented correctly and operating as intended. CM-4 discussion text not read. SI-7 (Software, Firmware, and Information Integrity), same rendering: SI-7a employ integrity verification tools to detect unauthorized changes to organization-defined software, firmware and information; SI-7(6) implement cryptographic mechanisms to detect unauthorized changes; SI-7(15) implement cryptographic mechanisms to authenticate organization-defined software or firmware components prior to installation."
 
 nist-oscal:
   title: "OSCAL: the Open Security Controls Assessment Language"
@@ -300,7 +300,7 @@ nygard-adr:
   date: "2011-11-15"
   url: "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
   accessed: "2026-09-25"
-  note: "Proposes architecture decision records: short, sequentially numbered records (title, context, decision, status, consequences) whose numbers are not reused; a reversed decision is kept and marked superseded."
+  note: "Proposes architecture decision records: short, sequentially numbered records (title, context, decision, status, consequences) whose numbers are not reused; a reversed decision is kept and marked superseded. Read 2026-12-01: 'One of the hardest things to track during the life of a project is the motivation behind certain decisions'; 'A new person coming on to a project may be perplexed, baffled, delighted, or infuriated by some past decision.'"
 
 tw-radar-adr:
   title: "Lightweight Architecture Decision Records"
@@ -553,7 +553,7 @@ slsa-verifying:
   org: "OpenSSF, published on slsa.dev"
   date: "2025-11 (SLSA v1.2)"
   url: "https://slsa.dev/spec/v1.2/verifying-artifacts"
-  accessed: "2026-11-27"
+  accessed: "2026-12-01"
   note: "Describes checking provenance against expectations (known values set by trust on first use, by the producer or by the source repository), comparing at least builder identity, canonical source repository, buildType and externalParameters. Says provenance does nothing unless somebody inspects it, which SLSA calls verification; places verification at upload (package ecosystem), download (consumers) or continuous monitoring; orders the steps as check the SLSA Build level (signature, subject digest, predicateType, builder level), check expectations, and optionally check dependencies recursively; says unrecognized externalParameters should cause verification to fail, and that detection has limited value unless a human or automated system acts on a failed verification. Status: Approved."
 
 slsa-vsa:
@@ -607,8 +607,8 @@ nist-ssdf:
   org: "NIST Special Publication 800-218"
   date: "2022-02"
   url: "https://csrc.nist.gov/pubs/sp/800/218/final"
-  accessed: "2026-11-28"
-  note: "NIST SP 800-218 version 1.1, final (3 February 2022); practice and task identifiers checked in the PDF (https://doi.org/10.6028/NIST.SP.800-218). Tasks relied on: PO.1.2 (identify and document all security requirements for organization-developed software to meet, and maintain the requirements over time); PO.3.3 (configure tools to generate artifacts of their support of secure development practices); PS.1.1 (store all forms of code according to least privilege); PS.3.1 (securely archive the files of each release); PS.3.2 (collect, safeguard, maintain and share provenance data); PW.1.1 (use forms of risk modeling, such as threat modeling, attack modeling or attack surface mapping); PW.2.1 (have a qualified person or people who were not involved with the design review the software design); PW.6.1 (use compilers, interpreters and build tools with security features); PW.7.1 and PW.7.2 (decide which code review or analysis to use, perform it in line with secure coding standards, and record and triage the issues found). Also the vulnerability-response practices RV.1 'Identify and Confirm Vulnerabilities on an Ongoing Basis', RV.2 'Assess, Prioritize, and Remediate Vulnerabilities' and RV.3 'Analyze Vulnerabilities to Identify Their Root Causes'. Version 1.2 (SP 800-218 Rev. 1) exists only as an initial public draft (published 2025-12-17, comments closed 2026-01-30); no final Rev. 1 was found on 2026-11-20, so version 1.1 is cited as the final. Practice PO.1: ensure that security requirements for software development are known at all times so that they can be taken into account throughout the SDLC and duplication of effort can be minimized because the requirements information can be collected once and shared. PS.3.2 examples include making provenance data available to the organization's operations and response teams to aid them in mitigating software vulnerabilities. RV.1.1: gather information from software acquirers, users and public sources on potential vulnerabilities, and investigate all credible reports. RV.3.1: analyze identified vulnerabilities to determine their root causes; RV.3.2: analyze the root causes over time to identify patterns; RV.3.4: review the SDLC process and update it if appropriate to prevent (or reduce the likelihood of) the root cause recurring. PO.4 'Define and Use Criteria for Software Security Checks': PO.4.1 (define criteria for software security checks and track throughout the SDLC; examples include reviewing artifacts against the criteria and recording security check approvals, rejections and exception requests as part of the workflow and tracking system); PO.4.2 (implement processes and mechanisms to gather and safeguard the information supporting the criteria; examples include allowing only authorized personnel to access the gathered information and preventing any alteration or deletion of it). Read 2026-11-28. PW.4.1: acquire and maintain well-secured third-party components (examples include obtaining and analysing provenance data such as SBOMs); PW.4.4: verify that acquired components comply with requirements throughout their life cycles. PS.3: archive and protect each software release, and collect, safeguard, maintain and share provenance data for its components. Read 2026-11-28 (fetch tool paraphrase of Table 1). Read 2026-12-01 in the PDF: PO.5 'Implement and Maintain Secure Environments for Software Development': ensure that all components of the environments for software development are strongly protected from internal and external threats to prevent compromises of the environments or the software being developed or maintained within them (examples of environments: development, build, test, distribution). PO.5.1: separate and protect each environment involved in software development; notional implementation examples include multi-factor, risk-based authentication and conditional access for each environment, network segmentation and access controls separating environments from each other and from production, restricting connections into and out of each environment including minimising internet access, and minimising direct human access to toolchain systems such as build services, with monitoring and auditing. PO.5.2: secure and harden development endpoints using a risk-based approach."
+  accessed: "2026-12-01"
+  note: "NIST SP 800-218 version 1.1, final (3 February 2022); practice and task identifiers checked in the PDF (https://doi.org/10.6028/NIST.SP.800-218). Tasks relied on: PO.1.2 (identify and document all security requirements for organization-developed software to meet, and maintain the requirements over time); PO.3.3 (configure tools to generate artifacts of their support of secure development practices); PS.1.1 (store all forms of code according to least privilege); PS.3.1 (securely archive the files of each release); PS.3.2 (collect, safeguard, maintain and share provenance data); PW.1.1 (use forms of risk modeling, such as threat modeling, attack modeling or attack surface mapping); PW.2.1 (have a qualified person or people who were not involved with the design review the software design); PW.6.1 (use compilers, interpreters and build tools with security features); PW.7.1 and PW.7.2 (decide which code review or analysis to use, perform it in line with secure coding standards, and record and triage the issues found). Also the vulnerability-response practices RV.1 'Identify and Confirm Vulnerabilities on an Ongoing Basis', RV.2 'Assess, Prioritize, and Remediate Vulnerabilities' and RV.3 'Analyze Vulnerabilities to Identify Their Root Causes'. Version 1.2 (SP 800-218 Rev. 1) exists only as an initial public draft (published 2025-12-17, comments closed 2026-01-30); no final Rev. 1 was found on 2026-11-20, so version 1.1 is cited as the final. Practice PO.1: ensure that security requirements for software development are known at all times so that they can be taken into account throughout the SDLC and duplication of effort can be minimized because the requirements information can be collected once and shared. PS.3.2 examples include making provenance data available to the organization's operations and response teams to aid them in mitigating software vulnerabilities. RV.1.1: gather information from software acquirers, users and public sources on potential vulnerabilities, and investigate all credible reports. RV.3.1: analyze identified vulnerabilities to determine their root causes; RV.3.2: analyze the root causes over time to identify patterns; RV.3.4: review the SDLC process and update it if appropriate to prevent (or reduce the likelihood of) the root cause recurring. PO.4 'Define and Use Criteria for Software Security Checks': PO.4.1 (define criteria for software security checks and track throughout the SDLC; examples include reviewing artifacts against the criteria and recording security check approvals, rejections and exception requests as part of the workflow and tracking system); PO.4.2 (implement processes and mechanisms to gather and safeguard the information supporting the criteria; examples include allowing only authorized personnel to access the gathered information and preventing any alteration or deletion of it). Read 2026-11-28. PW.4.1: acquire and maintain well-secured third-party components (examples include obtaining and analysing provenance data such as SBOMs); PW.4.4: verify that acquired components comply with requirements throughout their life cycles. PS.3: archive and protect each software release, and collect, safeguard, maintain and share provenance data for its components. Read 2026-11-28 (fetch tool paraphrase of Table 1). Read 2026-12-01 in the PDF: PO.5 'Implement and Maintain Secure Environments for Software Development': ensure that all components of the environments for software development are strongly protected from internal and external threats to prevent compromises of the environments or the software being developed or maintained within them (examples of environments: development, build, test, distribution). PO.5.1: separate and protect each environment involved in software development; notional implementation examples include multi-factor, risk-based authentication and conditional access for each environment, network segmentation and access controls separating environments from each other and from production, restricting connections into and out of each environment including minimising internet access, and minimising direct human access to toolchain systems such as build services, with monitoring and auditing. PO.5.2: secure and harden development endpoints using a risk-based approach. Read 2026-12-01 in the PDF: the Executive Summary says 'Not all practices are applicable to all use cases; organizations should adopt a risk-based approach to determine what practices are relevant, appropriate, and effective to mitigate the threats to their software development practices', and that the SSDF does not prescribe how to implement each practice. Section 1 says 'The intention of the SSDF is not to create a checklist to follow, but to provide a basis for planning and implementing a risk-based approach to adopting secure software development practices', and that factors such as risk, cost, feasibility and applicability should be considered when deciding which practices to use and how much time and resources to devote to each practice; it also expects the degree to which each practice is implemented and the formality of the implementation to vary. The SP 800-218 page showed no final Rev. 1 on 2026-12-01; version 1.1 remains the final. Read 2026-12-01 in the PDF: RV.1.2 example: automated analysis on a regular or continuous basis for all supported releases; RV.2.1: analyze each vulnerability to gather sufficient information about risk to plan its remediation or other risk response (example: risk calculations based on estimates of exploitability, potential impact if exploited and other relevant characteristics); RV.2.2: plan and implement risk responses for vulnerabilities (examples: a risk-based decision to remediate or to address the risk otherwise, such as acceptance or transference; temporary mitigation until a permanent fix is available); RV.3.3: review the software for similar vulnerabilities to eradicate a class of vulnerabilities."
 
 json-schema-core:
   title: "JSON Schema: A Media Type for Describing JSON Documents"
@@ -624,8 +624,8 @@ semver:
   author: "Tom Preston-Werner"
   org: "semver.org"
   url: "https://semver.org/spec/v2.0.0.html"
-  accessed: "2026-11-27"
-  note: "Versioning scheme in which MAJOR marks incompatible changes, MINOR backward-compatible additions and PATCH backward-compatible fixes, against a declared public API. The page says it was originally authored by Tom Preston-Werner and prints no date. Item 3: once a versioned package has been released, the contents of that version must not be modified, and any modifications must be released as a new version. The FAQ, on a release that broke the specification, says to fix the problem in a new release and that modifying versioned releases is unacceptable."
+  accessed: "2026-12-01"
+  note: "Versioning scheme in which MAJOR marks incompatible changes, MINOR backward-compatible additions and PATCH backward-compatible fixes, against a declared public API. The page says it was originally authored by Tom Preston-Werner and prints no date. Item 3: once a versioned package has been released, the contents of that version must not be modified, and any modifications must be released as a new version. The FAQ, on a release that broke the specification, says to fix the problem in a new release and that modifying versioned releases is unacceptable. Read 2026-12-01: to work, the system first needs a declared public API; item 4: major version zero (0.y.z) is for initial development and anything may change at any time; item 6: the PATCH version must be incremented if only backward compatible bug fixes are introduced. Items and FAQ re-read 2026-12-01. Item 1: software must declare a public API, which could be declared in the code itself or exist strictly in documentation. Item 4: major version zero (0.y.z) is for initial development; anything may change at any time. Item 5: version 1.0.0 defines the public API. Item 7: the minor version must be incremented if any public API functionality is marked as deprecated. Item 8: the major version must be incremented if any backward incompatible changes are introduced to the public API. The FAQ says that before functionality is completely removed in a new major release there should be at least one minor release that contains the deprecation, and that if an incompatible change is released as a minor version by mistake, a new minor version should correct the problem and restore backward compatibility."
 
 fowler-tolerant-reader:
   title: "TolerantReader"
@@ -801,8 +801,8 @@ nist-ai-rmf:
   org: "NIST, NIST AI 100-1"
   date: "2023-01"
   url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
-  accessed: "2026-11-28"
-  note: "GOVERN 3.2 calls for defining and differentiating roles and responsibilities for human-AI configurations and oversight of AI systems; MAP 3.5 for defined, assessed and documented human oversight processes. GOVERN 1 (policies, processes, procedures and practices for mapping, measuring and managing AI risks in place, transparent and implemented effectively); GOVERN 1.1 (legal and regulatory requirements involving AI understood, managed and documented); GOVERN 2.1 (roles, responsibilities and lines of communication documented and clear); GOVERN 6 and 6.1 (policies and procedures for AI risks from third-party software, data and entities, including infringement of third-party IP or other rights); MAP 4.1 (approaches for mapping technology and legal risks of components, including IP infringement, in place and documented)."
+  accessed: "2026-12-01"
+  note: "GOVERN 3.2 calls for defining and differentiating roles and responsibilities for human-AI configurations and oversight of AI systems; MAP 3.5 for defined, assessed and documented human oversight processes. GOVERN 1 (policies, processes, procedures and practices for mapping, measuring and managing AI risks in place, transparent and implemented effectively); GOVERN 1.1 (legal and regulatory requirements involving AI understood, managed and documented); GOVERN 2.1 (roles, responsibilities and lines of communication documented and clear); GOVERN 6 and 6.1 (policies and procedures for AI risks from third-party software, data and entities, including infringement of third-party IP or other rights); MAP 4.1 (approaches for mapping technology and legal risks of components, including IP infringement, in place and documented). Also read 2026-12-01: p. 4 defines risk as the composite measure of an event's probability of occurring and the magnitude or degree of the consequences; p. 21 says the Core is composed of four functions (GOVERN, MAP, MEASURE, MANAGE), GOVERN is cross-cutting and, assuming a governance structure is in place, functions may be performed in any order across the AI lifecycle; MAP 5.1 (likelihood and magnitude of each identified impact based on expected use); MEASURE 2.1 (test sets, metrics and details about the tools used during TEVV documented); MEASURE 2.4 (functionality and behaviour monitored when in production); MANAGE 2.4 (mechanisms to supersede, disengage or deactivate AI systems with performance or outcomes inconsistent with intended use); MANAGE 4.1 (post-deployment AI system monitoring plans implemented). Appendix B (p. 38): AI systems may require more frequent maintenance and triggers for corrective maintenance due to data, model or concept drift; training data may not be a true or appropriate representation of the context; datasets may become stale relative to deployment context; maintaining provenance of training data supports attributing decisions to subsets of training data; use of pre-trained models named as a source of added risk alongside benefit."
 
 nist-ai-600-1:
   title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
@@ -1062,8 +1062,8 @@ safe-features:
   org: "Scaled Agile, Inc."
   date: "last updated 2025-02-24 (as printed)"
   url: "https://framework.scaledagile.com/features-and-capabilities"
-  accessed: "2026-11-20"
-  note: "Defines a Feature as solution functionality that delivers business value, fulfills a stakeholder need, and is sized to be delivered by an Agile Release Train within a PI; defines a Capability as large solution functionality whose implementation often spans multiple ARTs and is sized to be delivered within a PI."
+  accessed: "2026-12-01"
+  note: "Defines a Feature as solution functionality that delivers business value, fulfills a stakeholder need, and is sized to be delivered by an Agile Release Train within a PI; defines a Capability as large solution functionality whose implementation often spans multiple ARTs and is sized to be delivered within a PI. Read 2026-12-01: says 'Product Management and the System Architect define features and enablers, respectively', and that teams then split features into stories to be implemented, integrated, tested and demonstrated. Page partly behind a login."
 
 safe-pi-planning:
   title: "PI Planning"
@@ -1081,7 +1081,7 @@ safe-glossary:
   date: "not printed"
   url: "https://framework.scaledagile.com/glossary/"
   accessed: "2026-12-01"
-  note: "Glossary of SAFe terms; prints no date. Entries relied on: System Demo ('provides stakeholders an integrated view of new features for the most recent iteration delivered by all the teams on the ART'), Iteration Goals ('a high-level summary of the business and technical goals that an Agile Team agrees to accomplish in an Iteration'), Definition of Done ('specifies the requirements for completeness of a work product or increment of value'), ART Planning Board and Lean Budgets. The glossary has no entry for 'Definition of Ready' or 'Program Board'. Flow entry: 'a smooth, linear, and fast movement of work product from step to step' within a value stream. Flow entries: Flow Distribution ('a measure of the proportion of work items by type in a system'), Flow Velocity ('measures the number of completed work items over a time period'), Flow Time ('a measure of the time elapsed from start to completion for a given work item'), Flow Load ('a measure of the number of work items currently in progress (active or waiting)'), Flow Efficiency ('the ratio of the total time spent in value-added work activities divided by the total flow time'), Flow Predictability (how consistently teams, ARTs and portfolios meet their commitments). No entry for 'Flow Metrics'; no units or originator credit given. SAFe Scrum: 'an Agile method used by teams within an ART to deliver customer value in a short time box'; its teams 'use iterations, Kanban systems, and Scrum events to plan, execute, demonstrate, and retrospect their work'. SAFe Team Kanban: same wording as the SAFe Team Kanban page. Iteration Review entry: 'a regular SAFe Scrum event where the team inspects the iteration increment, assesses progress, and adjusts the team backlog'."
+  note: "Glossary of SAFe terms; prints no date. Entries relied on: System Demo ('provides stakeholders an integrated view of new features for the most recent iteration delivered by all the teams on the ART'), Iteration Goals ('a high-level summary of the business and technical goals that an Agile Team agrees to accomplish in an Iteration'), Definition of Done ('specifies the requirements for completeness of a work product or increment of value'), ART Planning Board and Lean Budgets. The glossary has no entry for 'Definition of Ready' or 'Program Board'. Flow entry: 'a smooth, linear, and fast movement of work product from step to step' within a value stream. Flow entries: Flow Distribution ('a measure of the proportion of work items by type in a system'), Flow Velocity ('measures the number of completed work items over a time period'), Flow Time ('a measure of the time elapsed from start to completion for a given work item'), Flow Load ('a measure of the number of work items currently in progress (active or waiting)'), Flow Efficiency ('the ratio of the total time spent in value-added work activities divided by the total flow time'), Flow Predictability (how consistently teams, ARTs and portfolios meet their commitments). No entry for 'Flow Metrics'; no units or originator credit given. SAFe Scrum: 'an Agile method used by teams within an ART to deliver customer value in a short time box'; its teams 'use iterations, Kanban systems, and Scrum events to plan, execute, demonstrate, and retrospect their work'. SAFe Team Kanban: same wording as the SAFe Team Kanban page. Iteration Review entry: 'a regular SAFe Scrum event where the team inspects the iteration increment, assesses progress, and adjusts the team backlog'. The Spike entry calls a spike a type of exploration Enabler Story that gains the knowledge necessary to reduce the risk of a technical approach, better understand a requirement, or increase the reliability of a story estimate; the Enablers entry defines enablers as backlog items that extend the architectural runway of the solution under development or improve the performance of the development value stream (read 2026-12-01)."
 
 safe-inspect-and-adapt:
   title: "Inspect and Adapt"
@@ -1098,8 +1098,8 @@ safe-story:
   org: "Scaled Agile, Inc."
   date: "last updated 2025-01-27 (as printed)"
   url: "https://framework.scaledagile.com/story"
-  accessed: "2026-11-20"
-  note: "Describes stories as short descriptions of a small piece of desired functionality written from the user's perspective; says each story focuses on a specific behavior that can be developed in incremental steps and that keeping stories small ensures they can be completed in a single iteration. States that SAFe describes four tiers of work items: Epic, Capability, Feature, and Story."
+  accessed: "2026-12-01"
+  note: "Describes stories as short descriptions of a small piece of desired functionality written from the user's perspective; says each story focuses on a specific behavior that can be developed in incremental steps and that keeping stories small ensures they can be completed in a single iteration. States that SAFe describes four tiers of work items: Epic, Capability, Feature, and Story. Read 2026-12-01: the page reads 'A story describes a small piece of functionality that an Agile Team can finish in a few days or less.'"
 
 safe-iteration-planning:
   title: "Iteration Planning"
@@ -1134,8 +1134,8 @@ dora-small-batches:
   org: "Google, published on dora.dev"
   date: "last updated 2025-12-08 (as printed)"
   url: "https://dora.dev/capabilities/working-in-small-batches/"
-  accessed: "2026-11-27"
-  note: "Capability page (tab title 'DORA | Capabilities: Working in small batches'; tagged core and AI). Advises breaking work into units that can be completed independently and in short timeframes, says working in small batches amplifies the positive impact of AI adoption on product performance, and says large changes are difficult to review, test and integrate safely."
+  accessed: "2026-12-01"
+  note: "Capability page (tab title 'DORA | Capabilities: Working in small batches'; tagged core and AI). Advises breaking work into units that can be completed independently and in short timeframes, says working in small batches amplifies the positive impact of AI adoption on product performance, and says large changes are difficult to review, test and integrate safely. Read 2026-12-01: also advises to 'decompose the work into small features that allow for rapid development, rather than developing complex features on branches and releasing them infrequently', and says 'This discipline is especially important when using AI coding assistants.' Read 2026-12-01: small batches 'allow you to rapidly test hypotheses'; the approach applies 'at the feature and the product level'; describes an MVP as 'a prototype of a product with just enough features to enable validated learning'."
 
 dora-wip-limits:
   title: "Work in process limits"
@@ -1224,7 +1224,7 @@ safe-team-backlog:
   org: "Scaled Agile, Inc."
   date: "last updated 2025-02-12 (as printed)"
   url: "https://framework.scaledagile.com/team-backlog/"
-  accessed: "2026-11-20"
+  accessed: "2026-12-01"
   note: "Defines the Team Backlog as a Kanban system used to capture and manage the user stories and enablers intended to enhance the solution."
 
 safe-pi-objectives:
@@ -1449,8 +1449,8 @@ fowler-evodb:
   org: "martinfowler.com"
   date: "May 2016 (complete rewrite; original publication January 2003)"
   url: "https://martinfowler.com/articles/evodb.html"
-  accessed: "2026-11-20"
-  note: "Describes representing every change to the database as a database migration script that is version controlled together with application code changes, with tools that automate applying them. The page's revisions list records 'May 2016: Complete rewrite' and 'January 2003: Original publication'."
+  accessed: "2026-12-01"
+  note: "Describes representing every change to the database as a database migration script that is version controlled together with application code changes, with tools that automate applying them. The page's revisions list records 'May 2016: Complete rewrite' and 'January 2003: Original publication'. Read 2026-12-01: lists migration scripts for schema changes, database code changes, reference data updates, transaction data updates and data fixes for production bugs; describes a transition phase in which the database supports both the old and new access patterns, which adds complexity and is removed once downstream systems have migrated, its length depending on them; says chaining together a sequence of very small changes is much the same for databases as for code; prefers migrations that let database access code work with both versions so the schema change can reach production first; the integration build runs migration scripts on the mainline copy of the database, then all application tests; uses sample data to test migrations and advises introducing real data from the very first iteration; calls changes that do not keep existing data and code working destructive changes, needing care in proportion to the degree of destruction; has not found automating reverse changes cost-effective enough to do all the time; says a change made for one application to a shared database is quite likely to break other applications."
 
 fowler-blue-green:
   title: "Blue Green Deployment"
@@ -1458,8 +1458,8 @@ fowler-blue-green:
   org: "martinfowler.com (bliki)"
   date: "1 March 2010 (page also records an update on 2015-06-05 adding the database paragraph)"
   url: "https://martinfowler.com/bliki/BlueGreenDeployment.html"
-  accessed: "2026-11-20"
-  note: "Describes two production environments kept as identical as possible, one of them live at any time; the switch is made at the router, and rollback is switching it back. On databases, says the trick is to separate the deployment of schema changes from application upgrades."
+  accessed: "2026-12-01"
+  note: "Describes two production environments kept as identical as possible, one of them live at any time; the switch is made at the router, and rollback is switching it back. On databases, says the trick is to separate the deployment of schema changes from application upgrades. Read 2026-12-01: says blue-green deployment gives a rapid way to roll back: if anything goes wrong, switch the router back. Also says databases can often be a challenge with this technique, particularly when the schema changes; gives the sequence: refactor the database to support both versions, deploy that, check everything is working fine so you have a rollback point, deploy the new application version, then remove the old support once the upgrade has bedded down; notes that rollback still leaves the issue of missed transactions while the green environment was live."
 
 safe-system-architect:
   title: "System Architect"
@@ -1503,8 +1503,8 @@ humble-farley-cd:
   org: "Addison-Wesley Professional (Addison-Wesley Signature Series (Fowler))"
   date: "Published Jul 27, 2010 (InformIT); 'Copyright 2011' also printed; 1st edition; ISBN-13 978-0-321-60191-9"
   url: "https://www.informit.com/store/continuous-delivery-reliable-software-releases-through-9780321601919"
-  accessed: "2026-11-20"
-  note: "Only the catalogue page, the table of contents and the free sample chapter 5, 'Continuous Delivery: Anatomy of the Deployment Pipeline' (https://www.informit.com/articles/article.aspx?p=1621865, 7 September 2010), were readable. The table of contents titles chapter 7 'Commit Testing Stage', chapter 8 'Automated Acceptance Testing' and chapter 10 'Deploying and Releasing Applications'. The sample chapter has a section 'Only Build Your Binaries Once' and says a pipeline instance is created upon every check-in and that the commit stage should ideally take less than five minutes. Nothing is stated about what chapters 7, 8 and 10 say; their text was not readable."
+  accessed: "2026-12-01"
+  note: "Only the catalogue page, the table of contents and the free sample chapter 5, 'Continuous Delivery: Anatomy of the Deployment Pipeline' (https://www.informit.com/articles/article.aspx?p=1621865, 7 September 2010), were readable. The table of contents titles chapter 7 'Commit Testing Stage', chapter 8 'Automated Acceptance Testing' and chapter 10 'Deploying and Releasing Applications'. The sample chapter has a section 'Only Build Your Binaries Once' and says a pipeline instance is created upon every check-in and that the commit stage should ideally take less than five minutes. Nothing is stated about what chapters 7, 8 and 10 say; their text was not readable. Section 8 of sample chapter 5, 'Implementing a Deployment Pipeline' (https://www.informit.com/articles/article.aspx?p=1621865&seqNum=8), read 2026-12-01: sets 'starting a new project from scratch' beside 'trying to create an automated pipeline for an existing system' and says a team should generally take an incremental approach, with steps in this order: model the value stream and create a walking skeleton; automate the build and deployment process; automate unit tests and code analysis; automate acceptance tests; automate releases. Describes the walking skeleton as doing the smallest possible amount of work to get all the key elements in place; says that on a new project this should be done before work starts on development, as part of iteration zero if the process is iterative; stages start with the simplest possible 'Hello world' example. Calls automating the build and deployment the first step in implementing a pipeline and says the whole pipeline does not need to be implemented at once."
 
 slsa-build-track-basics:
   title: "Build: Track Basics"
@@ -1513,7 +1513,7 @@ slsa-build-track-basics:
   date: "SLSA v1.2, status Approved (no release date printed)"
   url: "https://slsa.dev/spec/v1.2/build-track-basics"
   accessed: "2026-12-01"
-  note: "Tab title 'SLSA - Build: Track Basics'. Table of levels: Build L1 provenance showing how the package was built; L2 signed provenance, generated by a hosted build platform; L3 hardened build platform. Read 2026-12-01: the levels table gives each level's focus: L1 mistakes, documentation; L2 tampering after the build; L3 tampering during the build. L3 prevents tampering during the build by insider threats, compromised credentials or other tenants, and usually requires significant changes to existing build platforms."
+  note: "Tab title 'SLSA - Build: Track Basics'. Table of levels: Build L1 provenance showing how the package was built; L2 signed provenance, generated by a hosted build platform; L3 hardened build platform. Read 2026-12-01: the levels table gives each level's focus: L1 mistakes, documentation; L2 tampering after the build; L3 tampering during the build. L3 prevents tampering during the build by insider threats, compromised credentials or other tenants, and usually requires significant changes to existing build platforms. The page says 'The SLSA build track is organized into a series of levels that provide increasing supply chain security guarantees.'"
 
 istqb-ctfl-4:
   title: "Certified Tester Foundation Level Syllabus v4.0.1"
@@ -1522,7 +1522,7 @@ istqb-ctfl-4:
   date: "2024-09-15 (v4.0.1, errata release of v4.0 of 2023-04-21)"
   url: "https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf"
   accessed: "2026-12-01"
-  note: "Section 2.2.1 describes five test levels: component (unit), component integration, system, system integration and acceptance; section 2.2.3 says confirmation testing confirms that an original defect has been successfully fixed and regression testing confirms that no adverse consequences have been caused by a change. Section 1.5.3 (read 2026-11-28) says work products can be tested by their author (no independence) and that for most projects it is usually best to carry out testing with multiple levels of independence; chapter 5 was not read and is not relied on. The certification overview page is https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/ ('Certified Tester Foundation Level (CTFL) v4.0'); the claims rest on the syllabus, not on the overview page. Section 1.3, principle 3 (read 2026-11-28): early testing saves time and money; defects removed early will not cause subsequent defects in derived work products, and the cost of quality is reduced since fewer failures occur later in the SDLC (the syllabus cites Boehm 1981). Read 2026-12-01: section 1.4.1, test analysis identifies testable features, defines and prioritises test conditions with their risks and risk levels, evaluates the test basis and test object for defects ('what to test?'); test design elaborates test conditions into test cases and other testware ('how to test?'). Section 1.4.5, two roles rather than job titles: the test management role (test process, test team, leadership of test activities; mainly planning, monitoring and control, completion) and the testing role (engineering aspect; mainly analysis, design, implementation, execution); one person can hold both, and people take different roles at different times. Section 1.5.2, whole-team approach: any team member with the necessary knowledge and skills can perform any task and everyone is responsible for quality; testers work with business representatives on acceptance tests and with developers on test strategy and automation, transferring testing knowledge; the approach may not always fit, and safety-critical work may need a high level of test independence. Section 1.5.3: independent testers likely recognise different failures and defects than developers and can challenge stakeholders' assumptions; drawbacks are isolation from developers, developers losing a sense of responsibility for quality, and testers seen as a bottleneck. Section 2.1.5: shift left, after the early-testing principle; testing earlier without waiting for code or integration, later testing not neglected; good practices include reviewing the specification from testers' perspective and writing test cases before the code is written; may cost more early and is expected to save effort later; stakeholders need to buy in. Section 4.1: experience-based techniques depend heavily on the tester's skills. Section 4.4.2: in exploratory testing tests are simultaneously designed, executed and evaluated while the tester learns about the test object, sometimes in time-boxed sessions guided by a test charter."
+  note: "Section 2.2.1 describes five test levels: component (unit), component integration, system, system integration and acceptance; section 2.2.3 says confirmation testing confirms that an original defect has been successfully fixed and regression testing confirms that no adverse consequences have been caused by a change. Section 1.5.3 (read 2026-11-28) says work products can be tested by their author (no independence) and that for most projects it is usually best to carry out testing with multiple levels of independence; chapter 5 was not read and is not relied on. The certification overview page is https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/ ('Certified Tester Foundation Level (CTFL) v4.0'); the claims rest on the syllabus, not on the overview page. Section 1.3, principle 3 (read 2026-11-28): early testing saves time and money; defects removed early will not cause subsequent defects in derived work products, and the cost of quality is reduced since fewer failures occur later in the SDLC (the syllabus cites Boehm 1981). Read 2026-12-01: section 1.4.1, test analysis identifies testable features, defines and prioritises test conditions with their risks and risk levels, evaluates the test basis and test object for defects ('what to test?'); test design elaborates test conditions into test cases and other testware ('how to test?'). Section 1.4.5, two roles rather than job titles: the test management role (test process, test team, leadership of test activities; mainly planning, monitoring and control, completion) and the testing role (engineering aspect; mainly analysis, design, implementation, execution); one person can hold both, and people take different roles at different times. Section 1.5.2, whole-team approach: any team member with the necessary knowledge and skills can perform any task and everyone is responsible for quality; testers work with business representatives on acceptance tests and with developers on test strategy and automation, transferring testing knowledge; the approach may not always fit, and safety-critical work may need a high level of test independence. Section 1.5.3: independent testers likely recognise different failures and defects than developers and can challenge stakeholders' assumptions; drawbacks are isolation from developers, developers losing a sense of responsibility for quality, and testers seen as a bottleneck. Section 2.1.5: shift left, after the early-testing principle; testing earlier without waiting for code or integration, later testing not neglected; good practices include reviewing the specification from testers' perspective and writing test cases before the code is written; may cost more early and is expected to save effort later; stakeholders need to buy in. Section 4.1: experience-based techniques depend heavily on the tester's skills. Section 4.4.2: in exploratory testing tests are simultaneously designed, executed and evaluated while the tester learns about the test object, sometimes in time-boxed sessions guided by a test charter. Read 2026-12-01: section 1.3, testing principle 2, exhaustive testing is impossible, and risk-based testing should be used to focus test efforts."
 
 fowler-test-pyramid:
   title: "Test Pyramid"
@@ -1611,8 +1611,8 @@ fowler-canary-release:
   org: "martinfowler.com (bliki)"
   date: "2014-06-25"
   url: "https://martinfowler.com/bliki/CanaryRelease.html"
-  accessed: "2026-11-20"
-  note: "Slowly rolling out a change to a small subset of users before the entire infrastructure; the rollback strategy is to reroute users back to the old version."
+  accessed: "2026-12-01"
+  note: "Slowly rolling out a change to a small subset of users before the entire infrastructure; the rollback strategy is to reroute users back to the old version. Read 2026-12-01: describes canary release as a technique to reduce the risk of introducing a new software version in production; says the rollback strategy is simply to reroute users back to the old version until the problem is fixed; says managing database changes also requires attention when doing canary releases and recommends parallel change so the database supports both versions; says canary releases are harder when software is distributed to users' devices, where there is less control over when the upgrade to the new version happens. Read 2026-12-01: says teams monitor and capture metrics about how the new version impacts the production environment while it is rolled out to a subset of users."
 
 sre-workbook-canarying:
   title: "Canarying Releases"
@@ -1620,8 +1620,8 @@ sre-workbook-canarying:
   org: "Google, The Site Reliability Workbook (O'Reilly Media, 2018), chapter 16; sre.google"
   date: "2018 (chapter footer: Copyright 2018 Google, Inc.)"
   url: "https://sre.google/workbook/canarying-releases/"
-  accessed: "2026-11-20"
-  note: "Defines canarying as a partial and time-limited deployment of a change in a service and its evaluation; the part of the service that receives the change is 'the canary' and the remainder is 'the control'."
+  accessed: "2026-12-01"
+  note: "Defines canarying as a partial and time-limited deployment of a change in a service and its evaluation; the part of the service that receives the change is 'the canary' and the remainder is 'the control'. Read 2026-12-01: advises also using absolute measures, such as defined SLOs, alongside the canary-control comparison; says impact on the error budget is directly proportional to the amount of traffic exposed to defects, that canarying exposes just some of the production traffic, and that a canary risks only a small fragment of the error budget; says smaller releases make it cheaper and easier to roll back any given release artifact. Also says synthetic load does not provide good state coverage and that it can be especially hard to artificially simulate load in mutable systems."
 
 twelve-factor-config:
   title: "III. Config"
@@ -1647,8 +1647,8 @@ fowler-feature-toggles:
   org: "martinfowler.com"
   date: "2017-10-09 (printed date; series first published 2016-01-19, complete article 2016-02-08)"
   url: "https://martinfowler.com/articles/feature-toggles.html"
-  accessed: "2026-11-20"
-  note: "Article by Pete Hodgson hosted on martinfowler.com (printed date 9 October 2017; first instalment 19 January 2016, complete article 8 February 2016). Distinguishes release, experiment, ops and permissioning toggles by lifespan. Says release toggles allow incomplete and untested code paths to ship to production as latent code that may never be turned on, and calls them the most common way to implement 'the Continuous Delivery principle of separating [feature] release from [code] deployment'. Says teams should view toggles as inventory with a carrying cost and be proactive in removing flags that are no longer needed, that release toggles should generally not stick around much longer than a week or two, and that a small number of long-lived kill switches may remain."
+  accessed: "2026-12-01"
+  note: "Article by Pete Hodgson hosted on martinfowler.com (printed date 9 October 2017; first instalment 19 January 2016, complete article 8 February 2016). Distinguishes release, experiment, ops and permissioning toggles by lifespan. Says release toggles allow incomplete and untested code paths to ship to production as latent code that may never be turned on, and calls them the most common way to implement 'the Continuous Delivery principle of separating [feature] release from [code] deployment'. Says teams should view toggles as inventory with a carrying cost and be proactive in removing flags that are no longer needed, that release toggles should generally not stick around much longer than a week or two, and that a small number of long-lived kill switches may remain. Read 2026-12-01: says release toggles 'enable trunk-based development for teams practicing Continuous Delivery'; describes ops toggles, including long-lived kill switches, that let operators gracefully degrade non-vital system functionality. Says ops toggles let system operators disable or degrade a feature quickly in production if needed. The article does not discuss schema changes, data migrations or rollback."
 
 google-agentic-sre:
   title: "AI in SRE: Where and how Google is deploying agentic AI to improve operations"
@@ -1665,8 +1665,8 @@ dora-streamlining-change-approval:
   org: "Google, published on dora.dev (capability page; tab title 'DORA | Capabilities: Streamlining change approval')"
   date: "2025-10-30 (last updated, as printed)"
   url: "https://dora.dev/capabilities/streamlining-change-approval/"
-  accessed: "2026-11-28"
-  note: "Says change approvals are best implemented through peer review during the development process, supplemented by automation to detect, prevent and correct bad changes early, and that heavyweight external approval processes have a negative impact on software delivery performance. Treats segregation of duties, a common regulatory requirement, as satisfiable by peer review and gives the change advisory board a strategic role. Does not discuss an external control that mandates approval by an outside party. Carries the 'core' tag; cites the 2019 State of DevOps Report. Quotes segregation of duties as 'changes must be approved by someone other than the author'. Names as a pitfall responding to problems by adding more process, which drives up lead times and batch sizes, and advises investing in making it quicker and safer to make changes. Suggests measures including the percentage of changes that do (or do not) require a manual change to be promoted to production (also by risk profile), and the time changes spend waiting for approval from external bodies, then from local approval bodies or reviewers as approvals move closer to the work. Also says compliance and security managers rely on change management to validate compliance requirements, which typically require evidence that all changes are appropriately authorised, and that DORA found no evidence that a more formal, external review process lowers failures (read 2026-11-28)."
+  accessed: "2026-12-01"
+  note: "Says change approvals are best implemented through peer review during the development process, supplemented by automation to detect, prevent and correct bad changes early, and that heavyweight external approval processes have a negative impact on software delivery performance. Treats segregation of duties, a common regulatory requirement, as satisfiable by peer review and gives the change advisory board a strategic role. Does not discuss an external control that mandates approval by an outside party. Carries the 'core' tag; cites the 2019 State of DevOps Report. Quotes segregation of duties as 'changes must be approved by someone other than the author'. Names as a pitfall responding to problems by adding more process, which drives up lead times and batch sizes, and advises investing in making it quicker and safer to make changes. Suggests measures including the percentage of changes that do (or do not) require a manual change to be promoted to production (also by risk profile), and the time changes spend waiting for approval from external bodies, then from local approval bodies or reviewers as approvals move closer to the work. Also says compliance and security managers rely on change management to validate compliance requirements, which typically require evidence that all changes are appropriately authorised, and that DORA found no evidence that a more formal, external review process lowers failures (read 2026-11-28). Advises making the regular change management process fast and reliable enough to use for emergency changes too; names 'Treating all changes equally' as a pitfall, saying change review is then inefficient (read 2026-12-01)."
 
 keep-a-changelog:
   title: "Keep a Changelog 1.1.0"
@@ -1693,7 +1693,7 @@ fowler-dark-launching:
   date: "2020-04-29"
   url: "https://martinfowler.com/bliki/DarkLaunching.html"
   accessed: "2026-11-20"
-  note: "Defines dark launching as taking a new or changed back-end behavior and calling it from existing users without their being able to tell; says it assesses load and performance impact before a public announcement of the new capability; notes the term has been subject to semantic diffusion."
+  note: "Defines dark launching as taking a new or changed back-end behavior and calling it from existing users without their being able to tell; says it assesses load and performance impact before a public announcement of the new capability; notes the term has been subject to semantic diffusion. Read 2026-12-01: describes a re-implemented feature where the old and new code can both be called and their results checked, with only one answer shown to the user."
 
 dora-continuous-delivery:
   title: "Continuous delivery"
@@ -1701,8 +1701,8 @@ dora-continuous-delivery:
   org: "Google, published on dora.dev (capability page; tab title 'DORA | Capabilities: Continuous delivery')"
   date: "not printed"
   url: "https://dora.dev/capabilities/continuous-delivery/"
-  accessed: "2026-11-20"
-  note: "Defines continuous delivery as the ability to release changes of all kinds on demand quickly, safely and sustainably, including releasing software and making changes to production in a low-risk way at any time, including during normal business hours, without impacting users. Carries the 'core' tag; no date printed."
+  accessed: "2026-12-01"
+  note: "Defines continuous delivery as the ability to release changes of all kinds on demand quickly, safely and sustainably, including releasing software and making changes to production in a low-risk way at any time, including during normal business hours, without impacting users. Carries the 'core' tag; no date printed. Read 2026-12-01: says continuous delivery is commonly conflated with continuous deployment, but they are separate practices; teams practising it can release at any time, including during normal business hours."
 
 istqb-test-completion:
   title: "test completion"
@@ -1737,8 +1737,8 @@ sre-book-managing-incidents:
   org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 14; sre.google"
   date: "chapter page footer: Copyright 2017 Google, Inc. (the book's preface prints 2016 in its citation example)"
   url: "https://sre.google/sre-book/managing-incidents/"
-  accessed: "2026-11-20"
-  note: "Google's incident management system is based on the Incident Command System. Lists four roles (incident command, operational work, communication, planning) and says the operations team should be the only group modifying the system during an incident. The chapter does not use the title 'communications lead'."
+  accessed: "2026-12-01"
+  note: "Google's incident management system is based on the Incident Command System. Lists four roles (incident command, operational work, communication, planning) and says the operations team should be the only group modifying the system during an incident. The chapter does not use the title 'communications lead'. Names as a best practice: stop the bleeding, restore service, and preserve the evidence for root-causing; advises declaring an incident early (read 2026-12-01)."
 
 nist-800-61r3:
   title: "Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile"
@@ -1928,7 +1928,7 @@ incident-istqb-failure:
   org: "ISTQB Glossary"
   date: "term version 3 (no page date printed)"
   url: "https://glossary.istqb.org/en_US/term/failure"
-  accessed: "2026-11-27"
+  accessed: "2026-12-01"
   note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/failure) because the term page is JavaScript-rendered. Defines failure as an event in which a component or system does not meet its requirements within specified limits during its execution; synonym malfunction. The record cites ISO/IEC/IEEE 24765 (2017); the site does not rely on that standard."
 
 incident-istqb-defect:
@@ -1937,7 +1937,7 @@ incident-istqb-defect:
   org: "ISTQB Glossary"
   date: "term version 3 (no page date printed)"
   url: "https://glossary.istqb.org/en_US/term/defect"
-  accessed: "2026-11-27"
+  accessed: "2026-12-01"
   note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/defect). Defines defect as an imperfection or deficiency in a work product where it does not meet its requirements or specifications or impairs its intended use; synonyms bug, fault, flaw. The record cites ISO/IEC/IEEE 24765 (2017); the site does not rely on that standard."
 
 incident-istqb-confirmation-testing:
@@ -1946,7 +1946,7 @@ incident-istqb-confirmation-testing:
   org: "ISTQB Glossary"
   date: "term version 3 (no page date printed)"
   url: "https://glossary.istqb.org/en_US/term/confirmation-testing"
-  accessed: "2026-11-27"
+  accessed: "2026-12-01"
   note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/confirmation-testing). Defines confirmation testing as a type of change-related testing performed after fixing a defect to confirm that a failure caused by that defect does not reoccur; synonym retesting."
 
 incident-istqb-regression-testing:
@@ -1955,7 +1955,7 @@ incident-istqb-regression-testing:
   org: "ISTQB Glossary"
   date: "term version 3 (no page date printed)"
   url: "https://glossary.istqb.org/en_US/term/regression-testing"
-  accessed: "2026-11-27"
+  accessed: "2026-12-01"
   note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/regression-testing). Defines regression testing as a type of change-related testing to detect whether defects have been introduced or uncovered in unchanged areas of the software."
 
 incident-owasp-logging:
@@ -2034,12 +2034,12 @@ lf-generative-ai:
 
 nist-800-128:
   title: "Guide for Security-Focused Configuration Management of Information Systems"
-  author: "L. Johnson; Kelley Dempsey; Ron Ross; Sarbari Gupta; Dennis Bailey"
+  author: "Arnold Johnson; Kelley Dempsey; Ron Ross; Sarbari Gupta; Dennis Bailey"
   org: "National Institute of Standards and Technology (NIST), Special Publication 800-128"
   date: "2011-08 (includes updates as of 2019-10-10)"
   url: "https://csrc.nist.gov/pubs/sp/800/128/upd1/final"
-  accessed: "2026-11-28"
-  note: "Defines configuration change control as the documented process for managing and controlling changes to the configuration, involving the systematic proposal, justification, implementation, test/evaluation, review and disposition of changes (§2.3.8). Says changes are analysed for security impact, tested and approved before implementation (§2.2.3), lists documentation of approved and implemented changes among its activities (§2.1.3), and places approval with a body that has the collective responsibility and authority to review and approve changes (§2.3.3). Read pp. i–17 only; §3.3 not read."
+  accessed: "2026-12-01"
+  note: "Defines configuration change control as the documented process for managing and controlling changes to the configuration, involving the systematic proposal, justification, implementation, test/evaluation, review and disposition of changes (§2.3.8). Says changes are analysed for security impact, tested and approved before implementation (§2.2.3), lists documentation of approved and implemented changes among its activities (§2.1.3), and places approval with a body that has the collective responsibility and authority to review and approve changes (§2.3.3). Read pp. i–17 only; §3.3 not read. §2.3.9: analysis of a change's security impact occurs preferably before approval and implementation, but also for emergency/unscheduled changes. §3.1.1 (p. 18): configuration change control procedures include requirements for managing unscheduled changes (e.g. critical flaw remediation) tailored to support expedited reviews and approvals, and for retroactive analysis, testing and approval of changes implemented outside the change control process. Read in the nvlpubs PDF 2026-12-01."
 
 nist-glossary-configuration-control:
   title: "configuration control - Glossary"
@@ -2225,7 +2225,7 @@ fowler-adr-bliki:
   date: "2026-03-24"
   url: "https://www.martinfowler.com/bliki/ArchitectureDecisionRecord.html"
   accessed: "2026-12-01"
-  note: "Defines an ADR as a short document that captures and explains a single decision, with its context and significant ramifications; recommends keeping records in the source repository they apply to; an accepted record is not modified but linked to a superseding decision; writing records clarifies thinking, especially in groups, and surfaces different points of view; records play a central role in the Advice Process. Does not mention AI or agents."
+  note: "Defines an ADR as a short document that captures and explains a single decision, with its context and significant ramifications; recommends keeping records in the source repository they apply to; an accepted record is not modified but linked to a superseding decision; writing records clarifies thinking, especially in groups, and surfaces different points of view; records play a central role in the Advice Process. Does not mention AI or agents. Says a record should explicitly list all the serious alternatives that were considered, with their pros and cons (read 2026-12-01)."
 
 harmel-law-advice-process:
   title: "Scaling the Practice of Architecture, Conversationally"
@@ -2702,7 +2702,7 @@ jimenez-swe-bench:
   date: "v1 2023-10-10; v3 2024-11-11"
   url: "https://arxiv.org/abs/2310.06770"
   accessed: "2026-12-01"
-  note: "Abstract and HTML full text (v3) read. Benchmark of software engineering problems drawn from real GitHub issues and pull requests in popular Python repositories: a model is given an issue description and a complete codebase and must edit the codebase to resolve the issue; the patch is evaluated with the unit and system tests associated with the task, including at least one fail-to-pass test. Section 7 says all task instances are in Python and that relying solely on test-based evaluation is insufficient to guarantee reliable performance of model generations. The site uses no score from it."
+  note: "Abstract and HTML full text (v3) read. Benchmark of software engineering problems drawn from real GitHub issues and pull requests in popular Python repositories: a model is given an issue description and a complete codebase and must edit the codebase to resolve the issue; the patch is evaluated with the unit and system tests associated with the task, including at least one fail-to-pass test. Section 7 says all task instances are in Python and that relying solely on test-based evaluation is insufficient to guarantee reliable performance of model generations. The site uses no score from it. The abstract says resolving the issues frequently requires understanding and coordinating changes across multiple functions, classes and even files simultaneously."
 
 jain-harness-cost:
   title: "Are Harnesses Worth the Cost?"
@@ -2729,7 +2729,7 @@ dora-continuous-integration:
   date: "not printed in the text read"
   url: "https://dora.dev/capabilities/continuous-integration/"
   accessed: "2026-12-01"
-  note: "Capability page. Lists as key elements of CI an automated build process, a suite of automated tests, and a CI system that runs the build and automated tests on every check-in and makes the status visible to the team; says each commit should trigger a build and a series of automated tests that give feedback in a few minutes. Says rapid feedback loops and small batches let teams produce high quality software, reduce the cost of ongoing development and maintenance, and increase productivity, and that teams perform better when developers merge into trunk at least daily. Common pitfalls include not putting everything into the code repository ('Everything that's needed to build and configure the application and the system should be in your repository'), not automating the build process ('Manual steps create opportunities for mistakes and leave steps undocumented'), not triggering quick tests on every change, not fixing broken builds right away, tests that take too long (upper limit of about 10 minutes) and not merging into trunk often enough. Tab title 'DORA | Capabilities: Continuous integration'."
+  note: "Capability page. Lists as key elements of CI an automated build process, a suite of automated tests, and a CI system that runs the build and automated tests on every check-in and makes the status visible to the team; says each commit should trigger a build and a series of automated tests that give feedback in a few minutes. Says rapid feedback loops and small batches let teams produce high quality software, reduce the cost of ongoing development and maintenance, and increase productivity, and that teams perform better when developers merge into trunk at least daily. Common pitfalls include not putting everything into the code repository ('Everything that's needed to build and configure the application and the system should be in your repository'), not automating the build process ('Manual steps create opportunities for mistakes and leave steps undocumented'), not triggering quick tests on every change, not fixing broken builds right away, tests that take too long (upper limit of about 10 minutes) and not merging into trunk often enough. Tab title 'DORA | Capabilities: Continuous integration'. Read 2026-12-01: 'The first step in CI is having an automated script that creates packages that can be deployed to any environment'; a team with no tests should 'start by writing a handful of unit and acceptance tests'."
 
 slsa-terminology:
   title: "Terminology"
@@ -2775,3 +2775,705 @@ nist-rmf-assess-step:
   url: "https://csrc.nist.gov/Projects/risk-management/about-rmf/assess-step"
   accessed: "2026-12-01"
   note: "Page on the RMF Assess step (the tab title is the generic project title, recorded as published). States its purpose: determine if the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the security and privacy requirements for the system and the organization."
+
+feathers-characterization-testing:
+  title: "Characterization Testing"
+  author: "Michael Feathers"
+  org: "Michael Feathers' blog (michaelfeathers.silvrback.com)"
+  date: "2016-08-08"
+  url: "https://michaelfeathers.silvrback.com/characterization-testing"
+  accessed: "2026-12-01"
+  note: "Subtitled 'Writing tests to describe and fix existing code'. Says the purpose of characterization testing is to document a system's actual behaviour; such tests are descriptions of what we have rather than statements of correctness; when a system goes into production it in a way becomes its own specification. Says they are particularly useful before refactoring or rewriting, because running them shows immediately whether behaviour changed. Describes writing one: break dependencies so the code runs in a test harness (the hardest part), supply a dummy expected value, run, and record the actual value; advises leaving a test in place unless the behaviour it shows is confirmed to be a bug. Recounts users depending on behaviour removed in a bug fix. Does not mention the book Working Effectively with Legacy Code."
+
+fowler-legacy-seam:
+  title: "Legacy Seam"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2024-01-04"
+  url: "https://martinfowler.com/bliki/LegacySeam.html"
+  accessed: "2026-12-01"
+  note: "Quotes Michael Feathers' definition of a seam as a place where you can alter behaviour in a program without editing in that place, and says Feathers coined the term in the context of legacy systems in Working Effectively with Legacy Code. Each seam has an enabling point, where the decision to use one behaviour or another is made. Seams break dependencies to simplify testing (the book's main focus is getting a legacy system under test) and redirect program flow to new modules in legacy displacement."
+
+feathers-wewlc-book:
+  title: "Working Effectively with Legacy Code"
+  author: "Michael Feathers"
+  org: "Pearson (catalog page on O'Reilly Learning)"
+  date: "2004-09"
+  url: "https://www.oreilly.com/library/view/-/0131177052"
+  accessed: "2026-12-01"
+  note: "Publisher's description: practical strategies for handling common legacy code problems without rewriting all existing code, and for writing tests that ensure developers are not unintentionally changing the application. The table of contents lists chapter 4, 'The Seam Model'. The book's text was not read (login wall); cite only for these bibliographic facts."
+
+swe-book-hyrums-law:
+  title: "What Is Software Engineering?"
+  author: "Titus Winters; edited by Tom Manshreck"
+  org: "Software Engineering at Google (Titus Winters, Tom Manshreck and Hyrum Wright, curators), chapter 1; free online edition on abseil.io, CC BY-NC-ND 4.0"
+  date: "2020-03 (book publication, as printed on the book's landing page)"
+  url: "https://abseil.io/resources/swe-book/html/ch01.html"
+  accessed: "2026-12-01"
+  note: "States Hyrum's Law, named after Hyrum Wright: with a sufficient number of users of an API, it does not matter what you promise in the contract; all observable behaviours of the system will be depended on by somebody. Says this is a dominant factor in any discussion of changing software over time, and that given enough time and enough users even the most innocuous change will break something."
+
+istqb-maintenance-testing:
+  title: "maintenance testing"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 1 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/maintenance-testing"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/maintenance-testing). Defines maintenance testing as a test type that evaluates the effect of changes made to an operational system or its environment. No source cited in the record."
+
+tw-radar-genai-legacy:
+  title: "Using GenAI to understand legacy codebases"
+  author: "Thoughtworks"
+  org: "Thoughtworks Technology Radar (Techniques)"
+  date: "2025-11 (Adopt; Trial in 2024-10 and 2025-04; Assess in 2024-04; not on the current Radar)"
+  url: "https://www.thoughtworks.com/radar/techniques/using-genai-to-understand-legacy-codebases"
+  accessed: "2026-12-01"
+  note: "Says GenAI can significantly accelerate comprehension of large and complex systems and help developers surface business rules, summarise logic and identify dependencies; earlier editions say it is especially useful for legacy codebases with poor, out-of-date or misleading documentation, and advised trying it on a project that can handle the risk. Notes setup effort scales with codebase size and complexity. Names products, which the site does not repeat."
+
+ferri-legacy-modernization-genai:
+  title: "Legacy Modernization meets GenAI"
+  author: "Alessio Ferri, Tom Coggrave, Shodhan Sheth"
+  org: "Thoughtworks, published on martinfowler.com"
+  date: "2024-09-24"
+  url: "https://martinfowler.com/articles/legacy-modernization-gen-ai.html"
+  accessed: "2026-12-01"
+  note: "Practitioner account from the authors' modernisation work. Says there is as much value in understanding existing code as in writing new code; describes extracting business rules and descriptions from a legacy codebase to complement or fill gaps in existing documentation; recommends using GenAI in the role of an assistant with the human in full control of its outputs; doubts that end-to-end tools reach human quality and autonomy. Does not claim GenAI generates the tests it calls a safety net."
+
+bockeler-legacy-onboarding:
+  title: "Onboarding to a 'legacy' codebase with the help of AI"
+  author: "Birgitta Böckeler"
+  org: "Thoughtworks, published on martinfowler.com (Exploring Generative AI)"
+  date: "2024-08-15"
+  url: "https://martinfowler.com/articles/exploring-gen-ai/09-ai-help-onboarding-codebase.html"
+  accessed: "2026-12-01"
+  note: "One practitioner's experiment on an issue in an open-source codebase. Reports that AI tools pointed in a generally useful direction when locating code but were not fully accurate, could not replace a documented and automated setup, and gave test suggestions that were not viable. Says a lack of unit tests often correlates with low modularity and cohesion in her experience, and suspects that in most cases using AI to add unit tests to a codebase without them will remain a pipe dream. Names products, which the site does not repeat."
+
+panda-regression-tests-nobody-writes:
+  title: "The Regression Tests Nobody Writes: Capturing How Software Actually Behaves"
+  author: "Sancharini Panda"
+  org: "Stack Overflow Blog"
+  date: "2026-10-22"
+  url: "https://stackoverflow.blog/2026/10/22/the-regression-tests-nobody-writes-capturing-how-software-actually-behaves/"
+  accessed: "2026-12-01"
+  note: "Practitioner article. Credits Michael Feathers with naming characterization tests in Working Effectively with Legacy Code; describes writing tests that capture what code does now before touching code you do not fully understand, with correctness not the goal. Says that when an assistant drafts a big refactor and updates the tests at the same time, a baseline captured beforehand is one of the few checks that does not share the change's assumptions. One link points to a vendor's site; no sponsorship disclosed."
+
+istqb-risk-impact:
+  title: "risk impact"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 1 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/risk-impact"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/risk-impact) because the term page is JavaScript-rendered. Defines risk impact as the damage that will be caused if a risk becomes an actual outcome or event; synonym impact. The record names no source standard."
+
+istqb-risk-likelihood:
+  title: "risk likelihood"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 1 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/risk-likelihood"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/risk-likelihood) because the term page is JavaScript-rendered. Defines risk likelihood as the probability that a risk will become an actual outcome or event; synonym likelihood. The record names no source standard."
+
+istqb-product-risk:
+  title: "product risk"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 2 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/product-risk"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/product-risk) because the term page is JavaScript-rendered. Defines product risk as a risk that impacts the quality of a product. The record names no source standard."
+
+istqb-risk-analysis:
+  title: "risk analysis"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 2 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/risk-analysis"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/risk-analysis) because the term page is JavaScript-rendered. Defines risk analysis as the overall process of risk identification and risk assessment. The record names no source standard."
+
+istqb-risk-assessment:
+  title: "risk assessment"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 2 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/risk-assessment"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/risk-assessment) because the term page is JavaScript-rendered. Defines risk assessment as the process to examine identified risks and determine the risk level. The record names no source standard."
+
+nist-fips-199:
+  title: "Standards for Security Categorization of Federal Information and Information Systems (FIPS 199)"
+  author: "National Institute of Standards and Technology"
+  org: "National Institute of Standards and Technology (NIST), Federal Information Processing Standards Publication 199"
+  date: "2004-02"
+  url: "https://csrc.nist.gov/pubs/fips/199/final"
+  accessed: "2026-12-01"
+  note: "Abstract read on the CSRC page; levels and objectives read in the PDF (https://doi.org/10.6028/NIST.FIPS.199). A standard for categorising federal information and information systems by the potential impact on an organisation should confidentiality, integrity or availability be compromised. Defines three potential impact levels: low (a limited adverse effect), moderate (a serious adverse effect) and high (a severe or catastrophic adverse effect) on organisational operations, assets or individuals. Says security categories are to be used in conjunction with vulnerability and threat information in assessing risk. Applies to federal information systems other than national security systems."
+
+nist-800-30r1:
+  title: "Guide for Conducting Risk Assessments (NIST SP 800-30 Rev. 1)"
+  author: "Joint Task Force Transformation Initiative"
+  org: "National Institute of Standards and Technology (NIST)"
+  date: "2012-09-17"
+  url: "https://csrc.nist.gov/pubs/sp/800/30/r1/final"
+  accessed: "2026-12-01"
+  note: "Read in the PDF (https://doi.org/10.6028/NIST.SP.800-30r1), sections 1 to 3.1; section 3.4 and the glossary not read. Says risk is typically a function of the adverse impacts that would arise if a circumstance or event occurs and the likelihood of occurrence (2.3); lists typical risk factors as threat, vulnerability, impact, likelihood and predisposing condition (2.3.1); says risk can be assessed quantitatively, qualitatively or semi-quantitatively (2.3.2); says each organisation or community will define a risk model appropriate to its view of risk and that organisations have maximum flexibility in how assessments are conducted (2.3.4, cautionary notes). Names four steps: prepare, conduct, communicate and maintain the assessment. Says assessments are used on an ongoing basis throughout the system development life cycle, can be performed at any phase, support decisions including the selection of security controls, and that the validity and usefulness of any risk assessment is bounded in time (2.2, 2.4.3). Uses 'tier' for its risk management hierarchy (Tier 1 organization, Tier 2 mission/business process, Tier 3 information system), a different sense from a change's risk tier."
+
+fowler-continuous-delivery:
+  title: "Continuous Delivery"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2013-05-30"
+  url: "https://martinfowler.com/bliki/ContinuousDelivery.html"
+  accessed: "2026-12-01"
+  note: "Describes continuous delivery as a discipline where the software can be released to production at any time; gives as the key test whether the current development version can be deployed into production at a moment's notice. Distinguishes continuous deployment, where every change goes through the pipeline and automatically gets put into production, from continuous delivery, where a team is able to do frequent deployments but may choose not to."
+
+nist-800-145:
+  title: "The NIST Definition of Cloud Computing"
+  author: "Peter Mell, Tim Grance"
+  org: "National Institute of Standards and Technology (NIST), Special Publication 800-145"
+  date: "2011-09"
+  url: "https://csrc.nist.gov/pubs/sp/800/145/final"
+  accessed: "2026-12-01"
+  note: "Defines cloud computing as a model for on-demand network access to a shared pool of configurable computing resources that can be quickly provisioned and released with minimal management effort, with five essential characteristics, three service models and four deployment models. Describes broad network access as capabilities available over the network and accessed through standard mechanisms."
+
+governor-progressive-delivery:
+  title: "Towards Progressive Delivery"
+  author: "James Governor"
+  org: "RedMonk (redmonk.com)"
+  date: "2018-08-06"
+  url: "https://redmonk.com/jgovernor/towards-progressive-delivery/"
+  accessed: "2026-12-01"
+  note: "Introduces the term progressive delivery for a basket of skills and technologies concerned with modern software development, testing and deployment, and groups under it canarying, feature flags, A/B testing at scale, observability, routing new functions to particular user groups and staged rollouts by region or customer group; presents blue-green deployment as related earlier continuous-delivery thinking; speaks of canaries starting with a subset of users before gradually widening the blast radius. The fetched text prints no byline; the author name is from the blog's listing."
+
+twelve-factor-build-release-run:
+  title: "V. Build, release, run"
+  author: "Adam Wiggins"
+  org: "The Twelve-Factor App (12factor.net)"
+  date: "last updated 2017 (as printed)"
+  url: "https://12factor.net/build-release-run"
+  accessed: "2026-12-01"
+  note: "Requires strict separation of the build, release and run stages; a release combines a build with the deploy's current config; releases are an append-only ledger and a release cannot be mutated once created, so any change must create a new release; says deployment tools offer a way to quickly roll back to a previous release."
+
+sre-book-reliable-launches:
+  title: "Reliable Product Launches at Scale"
+  author: "Rhandeev Singh and Sebastian Kirsch with Vivek Rau (edited by Betsy Beyer)"
+  org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 27; sre.google"
+  date: "chapter page footer: Copyright © 2017 Google, Inc."
+  url: "https://sre.google/sre-book/reliable-product-launches/"
+  accessed: "2026-12-01"
+  note: "Says very few launches at Google are push-button; almost all updates proceed gradually according to a defined process, the percentage of upgraded instances increasing over time until it reaches 100%, with the first stages usually called canaries; a change that does not pass the validation period is automatically rolled back. Describes feature flag frameworks built to roll out new features gradually from 0% to 100% of users and to revert each change independently and immediately, and dormant functionality that makes aborting launches easier. Read 2026-12-01: says feature flag frameworks should independently revert each change immediately in the event of serious bugs or side effects. Does not discuss schema or data changes."
+
+fowler-parallel-change:
+  title: "Parallel Change"
+  author: "Danilo Sato"
+  org: "martinfowler.com (bliki)"
+  date: "2014-05-13"
+  url: "https://martinfowler.com/bliki/ParallelChange.html"
+  accessed: "2026-12-01"
+  note: "Describes parallel change as a pattern for implementing backward-incompatible changes to an interface safely in three phases: expand (support both old and new versions), migrate (move all clients to the new version) and contract (remove the old version). Says most database refactorings follow the pattern, the migrate phase being the transition between the original and new schema. Does not discuss rollback. Read 2026-12-01: says parallel change is also known as expand and contract; existing clients continue to consume the old version while the supplier supports two versions; with external clients the migrate phase is the longest; if the contract phase is not executed you might end up in a worse state than you started; the technique was first documented as a refactoring strategy by Joshua Kerievsky in 2006."
+
+istqb-hotfix:
+  title: "hotfix"
+  author: "International Software Testing Qualifications Board (ISTQB)"
+  org: "ISTQB Glossary"
+  date: "term version 1 (no page date printed)"
+  url: "https://glossary.istqb.org/en_US/term/hotfix"
+  accessed: "2026-12-01"
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/hotfix) because the term page is JavaScript-rendered. Defines a hotfix as a software release to fix critical defects without waiting for a planned release. The record lists no synonyms, see-also terms or source standard, and links the term to the Quality in DevOps v1.0, Expert Test Management v2.0 and Game Testing v2.0 syllabi. The record carries a top-level current: false with the en_US entry current."
+
+sre-book-emergency-response:
+  title: "Emergency Response"
+  author: "Corey Adam Baye (edited by Diane Bates)"
+  org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 13; sre.google"
+  date: "chapter page footer: Copyright © 2017 Google, Inc."
+  url: "https://sre.google/sre-book/emergency-response/"
+  accessed: "2026-12-01"
+  note: "Says the highest priority when systems break is to resolve the issue at hand quickly, and to pull in more people if overwhelmed. Describes test-induced, change-induced and process-induced emergencies: in the change-induced case a configuration change followed a less stringent canary process, and the lesson drawn was the need for thorough canarying regardless of the perceived risk; in the test-induced case rollback procedures had not been tested in a test environment; in the process-induced case automation lacked sanity checks on the commands it sent. Advises, once the emergency has been mitigated, setting aside time to clean up and write up the incident, publishing postmortems and following up on their actions. Does not use the term fix forward or the term hotfix."
+
+sre-book-introduction:
+  title: "Introduction"
+  author: "Benjamin Treynor Sloss (edited by Betsy Beyer)"
+  org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 1; sre.google"
+  date: "not re-confirmed on this read (sibling chapters print Copyright 2017 Google, Inc.)"
+  url: "https://sre.google/sre-book/introduction/"
+  accessed: "2026-12-01"
+  note: "Under change management, says best practices use automation to implement progressive rollouts, quickly and accurately detect problems, and roll back changes safely when problems arise."
+
+google-cre-releases-rollbacks:
+  title: "SRE at Google: Reliable releases and rollbacks (CRE life lessons)"
+  author: "Adrian Hilton"
+  org: "Google Cloud Blog"
+  date: "2017-03-24 (byline; page metadata lists 2018-06-28)"
+  url: "https://cloud.google.com/blog/products/gcp/reliable-releases-and-rollbacks-cre-life-lessons/"
+  accessed: "2026-12-01"
+  note: "Says rollbacks are normal and should be easy to perform and trusted to be low-risk; that a schema change can leave a rolled-back binary that does not expect the new schema and has not been tested with it; recommends a feature-free release v+1 that can safely handle the new schema, then the schema upgrade, then v+2 with the features, so either binary can be rolled back without rolling back the schema; and advises rolling back periodically to check that rollback still works. Does not use the word 'irreversible'."
+
+sre-book-data-integrity:
+  title: "Data Integrity: What You Read Is What You Wrote"
+  author: "Raymond Blum and Rhandeev Singh (edited by Betsy Beyer)"
+  org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 26; sre.google"
+  date: "not re-confirmed on this read (sibling chapters print Copyright 2017 Google, Inc.)"
+  url: "https://sre.google/sre-book/data-integrity/"
+  accessed: "2026-12-01"
+  note: "Says bugs in applications account for the vast majority of data loss and corruption events; replication pushes a corrupt row or errant delete to all copies; changes to code and schema may render older backups expensive or impossible to use; no one really wants backups, people want restores; and recovery is known to work only by actually doing it. Describes defence in depth as soft deletion, backups and recovery, and early detection. Does not state that rolling back code fails to restore data."
+
+ambler-database-refactoring:
+  title: "Database Refactoring: Fix Production Data Quality Problems at the Source"
+  author: "Scott W. Ambler"
+  org: "Agile Data (agiledata.org)"
+  date: "2023-03-20 (published; last modified 2026-01-26)"
+  url: "https://agiledata.org/essays/databaserefactoring.html"
+  accessed: "2026-12-01"
+  note: "Defines a database refactoring as a simple change to a database schema that improves its design; says a wide variety of software systems are coupled to a database schema and that coupling makes refactoring harder; mentions removing refactoring scaffolding once systems that access the data are updated; calls for an automated regression test suite. Recommends the book Refactoring Databases without naming its co-author or year. Does not mention rollback. On-page heading used; the HTML title differs."
+
+cve-cna-rules:
+  title: "CVE Numbering Authority (CNA) Operational Rules"
+  author: "CVE Program"
+  org: "CVE Program (cve.org)"
+  date: "Version 4.2.1, effective 2026-10-20"
+  url: "https://www.cve.org/Resources/Roles/Cnas/CNA_Rules_v4.2.1.pdf"
+  accessed: "2026-12-01"
+  note: "Describes the CVE Program as a voluntary, international, community-driven effort to identify, define, catalog and share information about publicly disclosed cybersecurity vulnerabilities, and a CNA as an organization authorized to assign CVE IDs and publish CVE Records. Requires different CVE IDs for different vulnerabilities. A published record must identify at least one affected product, mark at least one product affected or unknown, specify the type or cause of the vulnerability, contain a prose description and at least one public reference. Defines vulnerability as an instance of one or more weaknesses in a product that can be exploited, causing a negative impact to confidentiality, integrity or availability. Does not mention CVSS or severity scores."
+
+cve-terminology-archive:
+  title: "CVE Terminology (archive of the old CVE website)"
+  author: "CVE Program"
+  org: "CVE Program (cve.org)"
+  date: "page last updated or reviewed 2021-03-29 (archived)"
+  url: "https://www.cve.org/Resources/Media/Archives/OldWebsite/about/terminology.html"
+  accessed: "2026-12-01"
+  note: "Archived page, marked as available for historical purposes only. Defines a CVE Record as the descriptive data about a vulnerability associated with a CVE ID, provided by a CNA and enriched by ADPs; a CVE ID as a unique, alphanumeric identifier assigned by the CVE Program; a CNA as an organization responsible for the regular assignment of CVE IDs to vulnerabilities; the CVE List as the catalog of all CVE Records; and the record states Reserved, Published and Rejected."
+
+first-cvss-v4:
+  title: "Common Vulnerability Scoring System version 4.0: Specification Document"
+  author: "FIRST CVSS Special Interest Group"
+  org: "FIRST.Org, Inc."
+  date: "2023-11-01 (initial publication; document version 1.2, 2024-06-18)"
+  url: "https://www.first.org/cvss/v4.0/specification-document"
+  accessed: "2026-12-01"
+  note: "Describes CVSS as an open framework for communicating the characteristics and severity of software vulnerabilities, owned and managed by FIRST. Four metric groups: Base (intrinsic qualities constant over time and across user environments), Threat (characteristics related to threat that may change over time), Environmental (characteristics unique to a user's environment) and Supplemental (additional extrinsic attributes). Base metrics are generally specified by bulletin analysts or vendors; Threat and Environmental metrics by consumer organizations, who should enrich the Base metrics for a more comprehensive input to risk assessment. Exploit Maturity values include Attacked, Proof-of-Concept and Unreported. Defines CVSS-B, CVSS-BT, CVSS-BE and CVSS-BTE nomenclature and a qualitative rating scale (None, Low, Medium, High, Critical)."
+
+first-epss:
+  title: "Exploit Prediction Scoring System (EPSS)"
+  author: "FIRST EPSS Special Interest Group"
+  org: "FIRST.Org, Inc."
+  date: "not printed (site copyright 2015-2026)"
+  url: "https://www.first.org/epss/"
+  accessed: "2026-12-01"
+  note: "Describes EPSS as a data-driven machine-learning model estimating the probability that a published CVE will be exploited in the wild in the next 30 days, published daily as a probability with percentiles for every CVE, and maintained by the EPSS Special Interest Group at FIRST."
+
+first-epss-using:
+  title: "Using EPSS"
+  author: "FIRST EPSS Special Interest Group"
+  org: "FIRST.Org, Inc."
+  date: "not printed (site copyright 2015-2026)"
+  url: "https://www.first.org/epss/using-epss.html"
+  accessed: "2026-12-01"
+  note: "Says an EPSS score is a calibrated probability that exploitation activity will be observed, not a severity score and not a complete risk score; EPSS has no visibility into an organization's asset inventory or compensating controls. Advises against multiplying an EPSS score by an ordinal such as CVSS to produce a risk score; says a vulnerability on the KEV list should be treated as actively exploited regardless of EPSS score, that confirmed recent exploitation evidence takes precedence over the score, and that setting thresholds is a localized effort."
+
+cisa-bod-22-01:
+  title: "BOD 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities"
+  author: "Cybersecurity and Infrastructure Security Agency (CISA)"
+  org: "CISA, U.S. Department of Homeland Security"
+  date: "issued 2021-11-03 (date from CISA's press release in search results; the directive page prints no issue date)"
+  url: "https://www.cisa.gov/binding-operational-directive-22-01"
+  accessed: "2026-12-01"
+  note: "Binding operational directive for US federal civilian executive branch agencies (national security systems excluded). Defines Known Exploited Vulnerabilities as a subset of CVEs used to compromise systems in the real world, listed when there is a CVE ID, clear remediation guidance and reliable evidence of exploitation in the wild. Requires agencies to remediate within two weeks, or within six months for CVE IDs assigned before 2021, with timelines adjustable for grave risk. Recommends that organizations use the KEV catalog together with a vulnerability scoring framework."
+
+owasp-vulnerable-dependency-cs:
+  title: "Vulnerable Dependency Management Cheat Sheet"
+  author: "not printed (page footer credits 'Cheat Sheets Series Team')"
+  org: "OWASP Cheat Sheet Series"
+  date: "not printed"
+  url: "https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html"
+  accessed: "2026-12-01"
+  note: "Says a dependency puts the application's security posture partly in the dependency's hands and recommends automated dependency analysis from the start of a project. For a transitive dependency, action is taken on the direct dependency, because acting on a transitive dependency can affect the application's stability. Five cases: patched version released (update and run automated tests in a test environment before production); fix delayed (apply a workaround, or disable or isolate the function, and identify reachable calls to affected functions and the conditions required to exploit the vulnerability); no fix coming (own patch, last resort); provider unaware (case 2 or 3); fix cannot be adopted (backport). Describes risk acceptance as a decision for a senior risk owner."
+
+owasp-top10-2025-a03:
+  title: "A03:2025 Software Supply Chain Failures"
+  author: "OWASP Top 10 project"
+  org: "OWASP Foundation"
+  date: "2025"
+  url: "https://top10.owasp.org/2025/A03_2025-Software_Supply_Chain_Failures/"
+  accessed: "2026-12-01"
+  note: "Lists conditions that leave software vulnerable, including not tracking component versions (including nested dependencies), not scanning regularly, not fixing or upgrading dependencies in a risk-based, timely fashion and not testing the compatibility of updated libraries. Prevention includes an SBOM, tracking transitive dependencies, continuously monitoring CVE and other vulnerability sources, obtaining components only from official sources over secure links, preferring signed packages, choosing versions deliberately and upgrading only when there is need, monitoring for unmaintained components that do not create security patches for older versions (migrate or virtually patch), and staged or canary rollouts rather than deploying updates to all systems simultaneously."
+
+xp-rules-spike:
+  title: "Create a Spike Solution"
+  author: "Don Wells"
+  org: "extremeprogramming.org (Extreme Programming: A gentle introduction)"
+  date: "not printed (copyright 1999)"
+  url: "http://www.extremeprogramming.org/rules/spike.html"
+  accessed: "2026-12-01"
+  note: "XP rule page. Says a spike solution is a very simple program to explore potential solutions, built to address only the problem under examination and ignore all other concerns; most spikes are not good enough to keep, so expect to throw it away; the goal is reducing the risk of a technical problem or increasing the reliability of a user story's estimate; suggests putting a pair of developers on a threatening technical difficulty for a week or two. Does not mention SAFe, decision records or AI."
+
+xp-rules:
+  title: "The Rules of Extreme Programming"
+  author: "Don Wells"
+  org: "extremeprogramming.org (Extreme Programming: A gentle introduction)"
+  date: "not printed (copyright 1999)"
+  url: "http://www.extremeprogramming.org/rules.html"
+  accessed: "2026-12-01"
+  note: "Lists the rules of Extreme Programming, including 'Create spike solutions to reduce risk', each linked to its own rule page. Browser title reads 'XP Home'; the heading is as given."
+
+fowler-xp-bliki:
+  title: "Extreme Programming"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2013-07-11"
+  url: "https://martinfowler.com/bliki/ExtremeProgramming.html"
+  accessed: "2026-12-01"
+  note: "Says Extreme Programming (XP) is a software development methodology developed primarily by Kent Beck, and calls Beck's 'white book' the definitive description of XP. Does not mention spikes."
+
+safe-spikes:
+  title: "Spikes"
+  author: "not printed"
+  org: "Scaled Agile, Inc."
+  date: "not printed"
+  url: "https://framework.scaledagile.com/spikes/"
+  accessed: "2026-12-01"
+  note: "Extended SAFe Guidance article. Says spikes are a type of SAFe Enabler Story, defined initially in Extreme Programming, representing activities such as exploration, architecture, infrastructure, research, design and prototyping, with the purpose of gaining the knowledge necessary to reduce the risk of a technical approach; Agile Teams conduct small experiments before implementation when faced with a question, risk or uncertainty; spikes help estimate features and capabilities, determine the viability of epics, research a new technology or domain, and gain confidence in an approach; they may involve a small program, research activity or test; like other stories they are estimated, implemented and demonstrated. The 'Technical and Functional Spikes' section shows no readable text; no timebox or disposal of spike code is stated."
+
+safe-enablers:
+  title: "Enablers"
+  author: "not printed"
+  org: "Scaled Agile, Inc."
+  date: "last updated 2025-02-24 (as printed)"
+  url: "https://framework.scaledagile.com/enablers/"
+  accessed: "2026-12-01"
+  note: "Defines enablers as backlog items that extend the architectural runway of the solution under development or improve the performance of the development value stream; names exploration, architecture, infrastructure and compliance enablers, exploration enablers supporting research, prototyping and other actions needed to understand customer needs; says enablers are managed in the appropriate backlog as epics, capabilities, features or stories and treated similarly to customer-facing backlog items. Does not mention spikes."
+
+tw-radar-genai-ui-prototyping:
+  title: "Self-serve UI prototyping with GenAI"
+  author: "Thoughtworks"
+  org: "Thoughtworks Technology Radar"
+  date: "2025-11-05 (Trial)"
+  url: "https://www.thoughtworks.com/radar/techniques/self-serve-ui-prototyping-with-genai"
+  accessed: "2026-12-01"
+  note: "Radar technique in the Trial ring: generative-AI tools let product managers generate interactive, user-testable prototypes from text prompts; used alongside user research it accelerates discovery; these 'throwaway' prototypes trade polish for rapid learning; higher fidelity can lead to misplaced focus on small details or unrealistic expectations about production effort; teams should not let the tools replace the research process. About UI prototypes, not technical spikes or coding agents."
+
+sato-wider-windheuser-cd4ml:
+  title: "Continuous Delivery for Machine Learning"
+  author: "Danilo Sato, Arif Wider, Christoph Windheuser"
+  org: "martinfowler.com"
+  date: "2019-09-19"
+  url: "https://martinfowler.com/articles/cd4ml.html"
+  accessed: "2026-12-01"
+  note: "Defines CD4ML as a software engineering approach in which a cross-functional team produces machine learning applications based on code, data and models in small and safe increments that can be reproduced and reliably released at any time. Says ML applications change along three axes (code, model, data), that artefacts must be versioned and that release should be reliable and reproducible. Names four kinds of testing (validating data, component integration, model quality, model bias and fairness), uses metrics as a simple quality gate through threshold tests or ratcheting, and suggests manual stages for promoting a model. Lists what to monitor in production (model inputs, outputs, interpretability outputs, outputs and decisions, user action and rewards, fairness), says many datasets are temporal and that the application's final decision should be captured because acting on predictions can bias later data. Does not use the word drift or give threshold values."
+
+sculley-hidden-debt:
+  title: "Hidden Technical Debt in Machine Learning Systems"
+  author: "D. Sculley, Gary Holt, Daniel Golovin, Eugene Davydov, Todd Phillips, Dietmar Ebner, Vinay Chaudhary, Michael Young, Jean-François Crespo, Dan Dennison"
+  org: "Advances in Neural Information Processing Systems 28 (NIPS 2015)"
+  date: "2015"
+  url: "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+  accessed: "2026-12-01"
+  note: "Argues that real-world ML systems commonly incur large ongoing maintenance costs, framed as technical debt, and names ML-specific risk factors: boundary erosion, entanglement, hidden feedback loops, undeclared consumers, data dependencies, configuration issues, changes in the external world and system-level anti-patterns. Says ML systems have all the maintenance problems of traditional code plus ML-specific issues, and that this debt may be hard to detect because it exists at the system level rather than the code level; states the CACE principle (Changing Anything Changes Everything); says data dependencies cost more than code dependencies and suggests versioned copies of unstable signals; warns that fixed thresholds can become invalid in dynamic systems and that unit and end-to-end tests are not sufficient in a changing world, so live monitoring is critical. Figure 1: only a small fraction of real-world ML systems is the ML code. Full text read from the proceedings PDF."
+
+breck-ml-test-score:
+  title: "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction"
+  author: "Eric Breck, Shanqing Cai, Eric Nielsen, Michael Salib, D. Sculley"
+  org: "Proceedings of IEEE Big Data 2017"
+  date: "2017"
+  url: "https://research.google/pubs/pub46555/"
+  accessed: "2026-12-01"
+  note: "Presents 28 tests and monitoring needs for production ML in four groups of seven: tests for features and data, for model development, for ML infrastructure, and monitoring tests. Items include feature expectations captured in a schema, reproducible training, model quality validated before serving, model quality sufficient on all important data slices, canary testing before production serving, quick and safe rollback, data invariants holding in training and serving inputs, training and serving features computing the same values, models not too stale, and no regression in prediction quality on served data. Scores half a point for a documented manual test and a full point for repeated automated testing; the final score is the minimum across the four groups. Says testing is hard because a model's behaviour is hard to specify in advance. Read from the PDF linked on the publication page (https://storage.googleapis.com/gweb-research2023-media/pubtools/4156.pdf); the IEEE proceedings version was not read."
+
+mitchell-model-cards:
+  title: "Model Cards for Model Reporting"
+  author: "Margaret Mitchell, Simone Wu, Andrew Zaldivar, Parker Barnes, Lucy Vasserman, Ben Hutchinson, Elena Spitzer, Inioluwa Deborah Raji, Timnit Gebru"
+  org: "FAT* '19: Conference on Fairness, Accountability, and Transparency (ACM); arXiv:1810.03993"
+  date: "2019-01-14 (arXiv v2); conference 2019-01-29 to 31; DOI 10.1145/3287560.3287596"
+  url: "https://arxiv.org/abs/1810.03993"
+  accessed: "2026-12-01"
+  note: "Proposes model cards: short (one to two page) records that accompany released trained models, reporting benchmarked evaluation across relevant groups and describing the intended use context and evaluation procedures. Figure 1 sections, in order: Model Details, Intended Use, Factors, Metrics, Evaluation Data, Training Data, Quantitative Analyses, Ethical Considerations, Caveats and Recommendations; notes that training data details may not be possible to provide in practice. Describes model cards as complements to Datasheets for Datasets. Read from arXiv v2."
+
+lu-concept-drift-review:
+  title: "Learning under Concept Drift: A Review"
+  author: "Jie Lu, Anjin Liu, Fan Dong, Feng Gu, Joao Gama, Guangquan Zhang"
+  org: "IEEE Transactions on Knowledge and Data Engineering (DOI 10.1109/TKDE.2018.2876857); arXiv:2004.05785"
+  date: "arXiv v1 2020-04-13 (journal volume and year not printed on the copy read)"
+  url: "https://arxiv.org/abs/2004.05785"
+  accessed: "2026-12-01"
+  note: "Defines concept drift as unforeseeable changes in the underlying distribution of streaming data over time, formally a change in the joint distribution P(X, y) between one time and the next. Distinguishes three sources: a change in P(X) only (also called virtual drift), a change in P(y|X) only (also called actual drift, which moves the decision boundary and lowers accuracy), and both. Says learning in a concept drift environment gives poor results if drift is not addressed, and frames the field as drift detection, understanding and adaptation. Read from arXiv v1."
+
+fowler-sacrificial-architecture:
+  title: "Sacrificial Architecture"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2014-10-20"
+  url: "https://martinfowler.com/bliki/SacrificialArchitecture.html"
+  accessed: "2026-12-01"
+  note: "Says often the best code you can write now is code you will discard in a couple of years; early in a system's life you are less sure of what it really needs to do; suggests building the first version of a feature of unclear value sacrificially to get feedback on whether it is a good idea; says modularity helps when replacing a system; and says knowing the architecture is sacrificial does not mean abandoning the internal quality of the software. Does not discuss testing."
+
+fowler-yagni:
+  title: "Yagni"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2015-05-26"
+  url: "https://martinfowler.com/bliki/Yagni.html"
+  accessed: "2026-12-01"
+  note: "Describes YAGNI: a capability presumed to be needed in future should not be built now. Defines a presumptive feature as code supporting a feature not yet made available for use, and names the cost of building it and the risk that it is not needed or is built wrongly. Says YAGNI applies only to capabilities supporting a presumptive feature and does not apply to effort to make the software easier to modify, naming refactoring, self-testing code and continuous delivery."
+
+shank-walking-skeleton:
+  title: "Start with a Walking Skeleton"
+  author: "Clint Shank"
+  org: "In 97 Things Every Software Architect Should Know, ed. Richard Monson-Haefel (O'Reilly Media), chapter 60"
+  date: "2009"
+  url: "https://www.oreilly.com/library/view/97-things-every/9780596800611/ch60.html"
+  accessed: "2026-12-01"
+  note: "Only the free preview was readable. Credits the term to Alistair Cockburn ('what Alistair Cockburn calls a walking skeleton'), describes it as a minimal, end-to-end implementation of the system that links together all the main architectural components, and says changing an architecture gets harder and more expensive as it ages and grows. The rest of the chapter was not read."
+
+fowler-strangler-fig:
+  title: "Strangler Fig"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2024-08-22"
+  url: "https://martinfowler.com/bliki/StranglerFigApplication.html"
+  accessed: "2026-12-01"
+  note: "Describes a strangler fig application as gradually drawing behaviour out of its host legacy application, starting with small additions alongside the legacy code base. Says replacing a system in one go has failed most of the time in the author's experience and that he and his colleagues prefer a gradual process of modernisation; that replacing a serious system takes a long time; that much existing behaviour is not wanted; that smaller pieces carry less risk and deliver value earlier; and that transitional architecture, code that goes away once modernisation is complete, is worth its cost. A footnote records the original title 'Strangler Application', later 'Strangler Fig Application'. Links Patterns of Legacy Displacement."
+
+cartwright-legacy-displacement:
+  title: "Patterns of Legacy Displacement"
+  author: "Ian Cartwright, Rob Horn and James Lewis"
+  org: "martinfowler.com"
+  date: "2024-03-05 (first published 2021-07-20; revision adds Event Interception)"
+  url: "https://martinfowler.com/articles/patterns-legacy-displacement/"
+  accessed: "2026-12-01"
+  note: "Names four activities for displacing legacy systems: understand the outcomes, break the problem into smaller parts (finding the right seams in the current business and technical architecture), successfully deliver the parts, and change the organisation to sustain it; names parallel run, fork on ingress and diversion of flow as delivery strategies; groups its patterns under understanding, breaking up, delivery and ongoing organisational change, including Revert to Source (identify the originating source of data and integrate to that) and Stop the World cutover (suspend normal business activities while cutting over). Says retirement of the legacy often does not happen and describes a value-of-risk-mitigation versus cost-of-transitional-architecture trade-off."
+
+cartwright-transitional-architecture:
+  title: "Transitional Architecture"
+  author: "Ian Cartwright, Rob Horn and James Lewis"
+  org: "martinfowler.com (Patterns of Legacy Displacement)"
+  date: "2022-03-28"
+  url: "https://martinfowler.com/articles/patterns-legacy-displacement/transitional-architecture.html"
+  accessed: "2026-12-01"
+  note: "Software elements installed to ease the displacement of a legacy system that is to be removed; says legacy and new systems have to operate simultaneously, that gradual replacement delivers benefits early and avoids big-bang risk, and that using a transitional architecture includes removing it when no longer needed, since leftover components complicate later maintenance. Names an anti-corruption layer among the patterns for creating seams."
+
+cartwright-legacy-mimic:
+  title: "Legacy Mimic"
+  author: "Ian Cartwright, Rob Horn and James Lewis"
+  org: "martinfowler.com (Patterns of Legacy Displacement)"
+  date: "2022-01-12"
+  url: "https://martinfowler.com/articles/patterns-legacy-displacement/legacy-mimic.html"
+  accessed: "2026-12-01"
+  note: "A new system interacts with the legacy system so that the old system is not aware of any changes; distinguishes service-providing mimics (a new implementation behind a legacy interface) and service-consuming mimics (using existing interfaces of systems not yet replaced); mimics may replicate data into legacy stores matching their schema and semantics; mimics are transitional and do not endure, unlike an anti-corruption layer kept for an external partner system."
+
+cartwright-feature-parity:
+  title: "Feature Parity"
+  author: "Ian Cartwright, Rob Horn and James Lewis"
+  org: "martinfowler.com (Patterns of Legacy Displacement)"
+  date: "2021-07-27"
+  url: "https://martinfowler.com/articles/patterns-legacy-displacement/feature-parity.html"
+  accessed: "2026-12-01"
+  note: "Replicating the existing functionality of a legacy system on a new stack; the authors do not generally recommend it, except for highly optimised power-user interfaces and behaviour based on well-known specifications. Says archaeology is often needed to understand what a system does, workarounds for past bugs and limitations become must-have requirements, effort is greatly underestimated, and a proxy can record interactions with the old system for replay against the new. Gives an example of an effort still doing the as-is requirements process several years later."
+
+tw-parallel-run-reconciliation:
+  title: "Parallel run with reconciliation"
+  author: "Thoughtworks"
+  org: "Thoughtworks Technology Radar"
+  date: "2020-10-28 (Trial; not on the current Radar edition)"
+  url: "https://www.thoughtworks.com/radar/techniques/parallel-run-with-reconciliation"
+  accessed: "2026-12-01"
+  note: "Technique for replacing legacy code at scale: execute the same production flow through old and new code, return the legacy response and compare the results to gain confidence in the new code; also used to compare cross-functional results such as response time."
+
+refactoring-com:
+  title: "Refactoring"
+  author: "Martin Fowler"
+  org: "refactoring.com"
+  date: "not printed"
+  url: "https://refactoring.com/"
+  accessed: "2026-12-01"
+  note: "Defines refactoring as a disciplined technique for restructuring an existing body of code, altering its internal structure without changing its external behavior; its heart is a series of small behavior preserving transformations; each refactoring is small, so less likely to go wrong; the system is kept fully working after each refactoring. Without tool support, the author relies on small steps and frequent testing to detect mistakes."
+
+fowler-definition-of-refactoring:
+  title: "Definition Of Refactoring"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2004-09-01"
+  url: "https://martinfowler.com/bliki/DefinitionOfRefactoring.html"
+  accessed: "2026-12-01"
+  note: "Gives the noun definition (a change made to the internal structure of software to make it easier to understand and cheaper to modify without changing its observable behavior) and the verb definition (to restructure software by applying a series of refactorings without changing its observable behavior), from the Refactoring book. Says nothing about tests."
+
+fowler-refactoring-malapropism:
+  title: "Refactoring Malapropism"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2004-01-03"
+  url: "https://martinfowler.com/bliki/RefactoringMalapropism.html"
+  accessed: "2026-12-01"
+  note: "Says refactoring is a specific technique for restructuring code as a series of small, behavior-preserving transformations; restructuring is any rearrangement of parts of a whole, and just moving code around should be called restructuring; a system broken for a couple of days while being 'refactored' is not being refactored in this sense."
+
+fowler-refactoring-boundary:
+  title: "Refactoring Boundary"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2004-09-01"
+  url: "https://martinfowler.com/bliki/RefactoringBoundary.html"
+  accessed: "2026-12-01"
+  note: "Notes that 'without changing its observable behavior' begs the question what observable behavior is, and that it essentially means the software still does what it did before, with many ways to interpret that. Does not discuss tests."
+
+fowler-refactoring-ch4:
+  title: "Chapter 4. Building Tests"
+  author: "Martin Fowler"
+  org: "O'Reilly Media, Refactoring: Improving the Design of Existing Code (Addison-Wesley Professional, 2018), chapter preview"
+  date: "2018-11"
+  url: "https://oreilly.com/library/view/refactoring-improving-the/9780134757681/ch04.xhtml"
+  accessed: "2026-12-01"
+  note: "Readable preview only: says refactoring is a valuable tool but cannot come alone, and that to do refactoring properly the author needs a solid suite of tests to spot his inevitable mistakes. The rest of the chapter is behind a login and is not relied on."
+
+cunningham-wycash-1992:
+  title: "The WyCash Portfolio Management System"
+  author: "Ward Cunningham"
+  org: "OOPSLA '92 experience report, copy on c2.com"
+  date: "1992-03-26 (as printed); addendum 2009"
+  url: "https://c2.com/doc/oopsla92.html"
+  accessed: "2026-12-01"
+  note: "Experience report on a financial application built in Smalltalk. Says shipping first time code is like going into debt; a little debt speeds development so long as it is paid back promptly with a rewrite; the danger occurs when the debt is not repaid, and every minute spent on not-quite-right code counts as interest on that debt; entire engineering organizations can be brought to a stand-still under the debt load of an unconsolidated implementation. Calls the failure to consolidate a serious pitfall. Does not use the phrase 'technical debt'."
+
+fowler-technical-debt:
+  title: "Technical Debt"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2019-05-21"
+  url: "https://martinfowler.com/bliki/TechnicalDebt.html"
+  accessed: "2026-12-01"
+  note: "Describes technical debt as a metaphor coined by Ward Cunningham for dealing with cruft (deficiencies in internal quality that make a system harder to modify and extend) like a financial debt: the extra effort to add features is the interest, cleaning up cruft is paying off the principal. Says thinking of interest versus principal can help decide which cruft to tackle, that the usual best route is to pay the principal off gradually, and that, as far as the author can tell, Cunningham first introduced the concept in an experience report for OOPSLA 1992. Points to the Technical Debt Quadrant. Does not mention refactoring in its body."
+
+fowler-technical-debt-quadrant:
+  title: "Technical Debt Quadrant"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2009-10-14"
+  url: "https://martinfowler.com/bliki/TechnicalDebtQuadrant.html"
+  accessed: "2026-12-01"
+  note: "Divides debt into reckless/prudent and deliberate/inadvertent, which implies a quadrant; says the useful distinction is between prudent and reckless debt, not between debt and non-debt; in the prudent deliberate case the team knows it is taking on a debt; even the best teams will have debt to deal with as a project goes on. The four cell labels appear only in an image."
+
+sre-workbook-configuration-design:
+  title: "Configuration Design and Best Practices"
+  author: "Štěpán Davidovič, with Niall Richard Murphy, Christophe Kalt and Betsy Beyer"
+  org: "Google, The Site Reliability Workbook (O'Reilly Media), chapter 14; sre.google"
+  date: "chapter footer: Copyright © 2018 Google, Inc."
+  url: "https://sre.google/workbook/configuration-design/"
+  accessed: "2026-12-01"
+  note: "Says changing a single configuration option can have dramatic changes on functionality, giving the example of one bad firewall rule locking operators out of their own system; that configuration often lives in an untested or even untestable environment; that configuration changes may need to be made under significant pressure; that versioning configuration allows going back in time and the ability to roll back decreases incident duration; that configuration must be hermetic to roll forward and back; and that a safe configuration change needs three properties: gradual deployment avoiding an all-or-nothing change, the ability to roll back, and automatic rollback (or at least the ability to stop progress) if the change leads to loss of operator control. Concludes that trivial configuration changes can impact a production system in dramatic ways."
+
+sre-workbook-configuration-specifics:
+  title: "Configuration Specifics"
+  author: "Dave Cunningham and Misha Brukman, with Christophe Kalt and Betsy Beyer"
+  org: "Google, The Site Reliability Workbook (O'Reilly Media), chapter 15; sre.google"
+  date: "chapter footer: Copyright © 2018 Google, Inc."
+  url: "https://sre.google/workbook/configuration-specifics/"
+  accessed: "2026-12-01"
+  note: "Recommends storing configuration in version control, which brings the ability to code review configuration changes; recommends linting configuration, validating generated configuration data immediately after configuration execution, and pre-commit hooks to keep checked-in configuration high quality; and says that when implementing 'configuration as code' it recommends following the discipline and processes that aid software engineering generally."
+
+fowler-infrastructure-as-code:
+  title: "Infrastructure As Code"
+  author: "Martin Fowler"
+  org: "martinfowler.com (bliki)"
+  date: "2016-03-01"
+  url: "https://martinfowler.com/bliki/InfrastructureAsCode.html"
+  accessed: "2026-12-01"
+  note: "Defines infrastructure as code as defining computing and network infrastructure through source code, which can be kept in source control for auditability and reproducible builds, tested and delivered continuously. Lists practices taken from Kief Morris's book, including definition files (no one logs into a server to make on-the-fly adjustments; changes are made only while developing the code that acts as the lasting definition), versioning everything, continuously testing (tests find errors in infrastructure configuration; deployment pipelines can be set up for infrastructure code), and small changes rather than batches (the bigger the update, the more likely it contains an error and the harder that error is to detect)."
+
+morris-iac-2e:
+  title: "Infrastructure as Code, 2nd Edition"
+  author: "Kief Morris"
+  org: "O'Reilly Media"
+  date: "2020-12"
+  url: "https://www.oreilly.com/library/view/infrastructure-as-code/9781098114664/"
+  accessed: "2026-12-01"
+  note: "Publisher page and free preview only; the book text was not readable. Chapter headings name three core practices, the first being define everything as code; the others concern continuous testing and delivery, and building small, simple pieces that can change independently. Chapter 4 lists a section 'Manage Your Code in a Version Control System'. Nothing is stated about what those sections say."
+
+humble-cd-configuration-management:
+  title: "Configuration Management"
+  author: "Jez Humble"
+  org: "continuousdelivery.com"
+  date: "not printed"
+  url: "https://continuousdelivery.com/foundations/configuration-management/"
+  accessed: "2026-12-01"
+  note: "Says everything required to perform the delivery processes it describes should be version controlled, including source code, test and deployment scripts, and infrastructure and application configuration information; that any environment should be provisioned in a fully automated fashion and environments reproduced from the same configuration are identical, while noting perfect reproducibility is impossible for systems with state; and that containers do not remove the need for comprehensive use of version control and the deployment pipeline."
+
+dora-version-control:
+  title: "Capabilities: Version control"
+  author: "DORA (DevOps Research and Assessment)"
+  org: "Google, published on dora.dev (tab title 'DORA | Capabilities: Version control')"
+  date: "last updated 2026-01-12 (as printed)"
+  url: "https://dora.dev/capabilities/version-control/"
+  accessed: "2026-12-01"
+  note: "Says teams need to use version control for infrastructure and application configuration information, asks how easily teams can reconfigure applications and systems from version control, and recommends creating production-like test environments using only scripts and configuration information from version control. Does not say that every configuration change must go through version control."
+
+nist-ir-8259r1:
+  title: "Foundational Cybersecurity Activities for IoT Product Manufacturers"
+  author: "Michael Fagan, Katerina Megas, Barbara Cuthill, Jeffrey Marron, Brad Hoehn"
+  org: "National Institute of Standards and Technology (NIST), NIST IR 8259 Rev. 1"
+  date: "2026-04-20"
+  url: "https://csrc.nist.gov/pubs/ir/8259/r1/final"
+  accessed: "2026-12-01"
+  note: "Supersedes NIST IR 8259 (2020), withdrawn 2026-04-20. Defines IoT products as digital equipment or systems that sense or actuate on the physical world while connected or connectable to the Internet; an IoT product may be a single IoT device or include additional product components (1.1). Says software update capabilities require ongoing development and effort and manufacturers need to consider how long they can realistically support them (3.3); names a rollback capability to a secure state and an anti-rollback capability for specific types of security updates (3.5); IoT products may remain in service much longer than software or other digital components are supported, and post-market software updates are critical to keeping them in service longer (4.1); communicating product support and lifespan expectations helps customers plan their cybersecurity risk mitigations (4.3.2). DOI 10.6028/NIST.IR.8259r1."
+
+nist-ir-8259a:
+  title: "IoT Device Cybersecurity Capability Core Baseline"
+  author: "Michael Fagan, Katerina Megas, Karen Scarfone, Matthew Smith"
+  org: "National Institute of Standards and Technology (NIST), NISTIR 8259A"
+  date: "2020-05"
+  url: "https://csrc.nist.gov/pubs/ir/8259/a/final"
+  accessed: "2026-12-01"
+  note: "Defines a core baseline of device cybersecurity capabilities: device identification, device configuration, data protection, logical access to interfaces, software update and cybersecurity state awareness. Software Update: the device's software can be updated by authorized entities only using a secure and configurable approach; common elements include updating by remote or local means, the ability to verify and authenticate any update before installing it, and the ability for authorized entities to roll back updated software to a previous version. No withdrawal notice on the landing page (listed as a part of IR 8259 Rev. 1). DOI 10.6028/NIST.IR.8259A."
+
+nist-800-193:
+  title: "Platform Firmware Resiliency Guidelines"
+  author: "Andrew Regenscheid"
+  org: "National Institute of Standards and Technology (NIST), Special Publication 800-193"
+  date: "2018-05"
+  url: "https://csrc.nist.gov/pubs/sp/800/193/final"
+  accessed: "2026-12-01"
+  note: "Guidelines for the resiliency of platform firmware and data, the platform being a collection of fundamental hardware and firmware components needed to boot and operate a system; a successful attack on platform firmware could render a system inoperable, perhaps permanently, or require reprogramming by the original manufacturer (Abstract). Three guiding principles: protection, detection and recovery (3.1). An authenticated update uses digital signatures, and the signature of a new or recovery image is verified before the update completes (3.5.1, 4.2.1.1); updates to an earlier authentic version can be prevented when unauthorized (4.2.1.3); recovery verifies image integrity and authenticity, should be capable of recovering to last known good critical data and shall be capable of recovering critical data to factory defaults (4.4). No withdrawal notice on the landing page. DOI 10.6028/NIST.SP.800-193."
+
+ietf-rfc-9019:
+  title: "A Firmware Update Architecture for Internet of Things"
+  author: "B. Moran, H. Tschofenig, D. Brown, M. Meriac"
+  org: "Internet Engineering Task Force (IETF), RFC 9019 (Informational)"
+  date: "2021-04"
+  url: "https://www.rfc-editor.org/rfc/rfc9019.html"
+  accessed: "2026-12-01"
+  note: "The SUIT architecture, published for informational purposes (not Standards Track): a reliable and secure firmware update approach for devices with resource constraints, treating firmware, software and image as interchangeable terms (2.1). The firmware image is authenticated and integrity protected and attempts to flash a modified or untrusted image must be prevented; robust installation requires proper testing and recovery strategies (1); updates should be obtainable even after a product is discontinued (1). Roles: author, device operator and status tracker (2.2-2.3, 3). The manifest is protected against modification and provides information about the author (2.1); a device verifies the signature covering the manifest before accepting an update (7); a device must not be tricked into installing an old but valid manifest and firmware (6); devices must not fail on power or network interruption during an update (3) and need a recovery strategy if the update fails, the bootloader selecting other valid firmware or obtaining new valid firmware (4, 4.1); the bootloader itself is not updated because a failed bootloader update poses a reliability risk (4.1). Does not discuss staged rollout."
+
+ietf-rfc-9124:
+  title: "A Manifest Information Model for Firmware Updates in Internet of Things (IoT) Devices"
+  author: "B. Moran, H. Tschofenig, H. Birkholz"
+  org: "Internet Engineering Task Force (IETF), RFC 9124 (Informational)"
+  date: "2022-01"
+  url: "https://www.rfc-editor.org/rfc/rfc9124.html"
+  accessed: "2026-12-01"
+  note: "Describes the manifest as a concise and machine-processable metadata document that describes the firmware image(s) and offers appropriate protection (1), and lists its information elements, including a monotonic sequence number (3.2), payload digests (3.13) and a signature (3.15). REQ.SEC.SEQUENCE: devices must reject manifests with sequence numbers smaller than any onboard sequence number; this is not a firmware version field. Threats include an old but valid manifest and image sent to a device, and a device that has been offline for a long time and runs an old firmware version (THREAT.IMG.EXPIRED.OFFLINE, 4.2.2)."
+
+ieee-hil-simulation:
+  title: "Hardware-in-the-loop simulation"
+  author: "IEEE"
+  org: "IEEE Technology Navigator"
+  date: "not printed (page copyright 2026)"
+  url: "https://technav.ieee.org/topic/hardware-in-the-loop-simulation/"
+  accessed: "2026-12-01"
+  note: "Topic page describing hardware-in-the-loop simulation as a testing method in which real embedded hardware is connected to a real-time computer that simulates the physical environment the hardware acts on; the simulation generates the hardware's inputs and responds to its outputs, letting engineers test dangerous or impractical conditions and inject faults on a bench. No byline and no cited source for the description."
+
+swe-google-dependency-management:
+  title: "Dependency Management"
+  author: "Titus Winters (chapter author; edited by Lisa Carey)"
+  org: "Software Engineering at Google (Titus Winters, Tom Manshreck and Hyrum Wright, curators), chapter 21; free online edition on abseil.io, CC BY-NC-ND 4.0"
+  date: "2020-03"
+  url: "https://abseil.io/resources/swe-book/html/ch21.html"
+  accessed: "2026-12-01"
+  note: "Defines dependency management as the management of networks of libraries, packages and dependencies that we don't control, focused on problems that arise when changes are being made outside of one's organisation. TL;DRs: a dependency is a contract in which both providers and consumers have some rights; SemVer is a lossy-compression shorthand estimate of how risky a human thinks a change is; testing and CI provide actual evidence of whether a new set of versions work together; providing a dependency isn't free ('throw it over the wall and forget' can cost you reputation). Says source control problems are easier and cheaper to deal with than dependency-management ones; that most dependency-management problems stop being problems when you can see exactly how your code is being used; that dependency management adds complexity in both time and scale; describes the diamond dependency problem; suggests projects publish clear statements of intent on compatibility, usage and breaking changes. Gives no deprecation period."
+
+swe-google-deprecation:
+  title: "Deprecation"
+  author: "Hyrum Wright (chapter author; edited by Tom Manshreck)"
+  org: "Software Engineering at Google (Titus Winters, Tom Manshreck and Hyrum Wright, curators), chapter 15; free online edition on abseil.io, CC BY-NC-ND 4.0"
+  date: "2020-03"
+  url: "https://abseil.io/resources/swe-book/html/ch15.html"
+  accessed: "2026-12-01"
+  note: "Defines deprecation as the process of orderly migration away from and eventual removal of obsolete systems, from the premise that code is a liability, not an asset. Says removing things is often more difficult than building them, and that deprecation can be planned as systems are first built. Distinguishes advisory deprecation (no deadline, not high priority, often lacks enforcement) from compulsory deprecation (usually a removal deadline and an enforcement mechanism). Says a deprecation warning needs actionability and relevance (it surfaces when a user actually performs the indicated action) and warns of alert fatigue; says the more users a system has, the higher the probability they use it in unexpected and unforeseen ways. Sets no general deprecation period."

@@ -521,7 +521,7 @@ def routes() -> str:
     rows = [
         ("Understand", "What changes when agents do more of the delivery work, and the words for it.",
          [("glossary.html#ai-sdlc", "What the AI SDLC is", False), ("harness-engineering.html", "Harness engineering", False),
-          *pages("lifecycle-levels", "traceability-spine"),
+          *pages("lifecycle-levels", "traceability-spine", "risk-tier"),
           ("glossary.html", "Terminology and sources", False)]),
         ("Build the kit", "The engineering environment the agent works in: rules, checks, skills and evidence.",
          [("engineering-kit.html", "The Engineering Kit", False), ("rule-registry.html", "Rule registry", False),

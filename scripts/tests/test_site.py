@@ -118,6 +118,31 @@ class Generated(unittest.TestCase):
         for title in build_map.ENABLEMENT:
             self.assertNotIn(title.upper(), links, "column titles stay plain labels")
 
+    def test_every_context_chip_is_linked_to_its_page(self):
+        # Band 1 was plain labels (two chips opened catalog rows) until 1.9.0; now every chip, and
+        # "risk tier" in the band note, opens the page whose map_box names it. A page with two boxes
+        # names both, joined by " · "; a parenthesis after the label describes where it sits.
+        spec = importlib.util.spec_from_file_location("build_map", CONTENT / "diagrams/map/build_map.py")
+        build_map = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(build_map)
+        links = yaml.safe_load((CONTENT / "diagrams/map/links.yml").read_text(encoding="utf-8"))
+        boxes = {}
+        for page in (CONTENT / "pages/context").glob("*.md"):
+            meta = yaml.safe_load(page.read_text(encoding="utf-8").split("---")[1])
+            box = re.sub(r"\s*\(.*\)$", "", meta["map_box"])
+            for part in [box] if box in links else box.split(" · "):  # "Migration · rollback" is one chip
+                boxes[part] = f"{meta['id']}.html"
+        svg = build_map.page_map(links)
+        band1 = svg[svg.index("1 · CONTEXT"):svg.index("2 · LIFECYCLE")]
+        chips = [html.unescape(label) for label in re.findall(r'<a class="maplink" href="[^"]+" aria-label="([^"]+)"', band1)]
+        self.assertEqual(set(chips), set(boxes))
+        for box, target in boxes.items():
+            self.assertIn(box, build_map.LINKED, box)
+            self.assertEqual(links[box].split("#")[0], target, box)
+            self.assertNotIn("workflow-catalog", links[box], "chips open their pages, which link the catalog")
+        for title in ("PROJECT TYPE", "PRODUCT TYPE", "FLOW"):
+            self.assertNotIn(title, links, "column titles stay plain labels")
+
     def test_routing_row_has_the_five_purposes(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
         routes = re.search(r'<nav class="routes"[^>]*>(.*?)</nav>', home, re.S).group(1)

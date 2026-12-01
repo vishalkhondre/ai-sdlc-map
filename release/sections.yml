@@ -30,3 +30,7 @@
 "1.8":
   section: "Enablement: the agent runtime and tools, people and roles, and the operating model"
   pages: [index.html, coding-agents-and-models.html, tool-access-and-isolation.html, sdd-frameworks.html, ci-runner-and-change-host.html, product-owner-and-manager.html, architect-role.html, qa-role.html, engineer-role.html, platform-team.html, automation-bias-and-deskilling.html, scrum-and-kanban-teams.html, cadence-and-demo.html, work-tracking-and-knowledge-base.html, separation-of-duties-and-approval.html]
+
+"1.9":
+  section: "Context: the risk tier, project types, product types and flows"
+  pages: [index.html, risk-tier.html, greenfield.html, brownfield.html, modernisation-and-migration.html, web-and-cloud-apps.html, embedded-and-connected-products.html, data-and-ml-models.html, platforms-and-shared-libraries.html, full-feature-flow.html, bug-fix-and-hotfix.html, trivial-and-config-changes.html, spike-and-research.html, refactor-and-tech-debt.html, dependency-and-cve-fix.html, migration-and-rollback.html]

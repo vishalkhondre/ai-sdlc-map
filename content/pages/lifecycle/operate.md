@@ -6,8 +6,8 @@ map_box: Operate
 title: Operate
 summary: The phase in which released software runs in production and is kept in service, where it is monitored, its incidents are handled and reviewed, vulnerabilities and usage are answered, and lessons travel back to earlier work.
 key_terms: [feedback-path, steering-loop, harness, software-factory, evidence-handoff, rule-registry, workflow, three-roles, harness-evaluation, export-example]
-sources: [sre-book-monitoring, sre-book-being-on-call, sre-book-managing-incidents, google-sre-postmortem, nist-800-61r3, nist-ssdf, dora-monitoring-observability, dora-customer-feedback, dora-metrics, dora-2025-announcement, google-agentic-sre, ahmed-incident-llm, chen-rcacopilot, bockeler-harness, safe-inspect-and-adapt, safe-framework]
-related: [harness-engineering, software-factory, workflows, evidence-schema, rule-registry, validators, specification, deploy, release, inspect-and-adapt, traceability-spine, incident-feedback]
+sources: [sre-book-monitoring, sre-book-being-on-call, sre-book-managing-incidents, google-sre-postmortem, nist-800-61r3, nist-ssdf, dora-monitoring-observability, dora-customer-feedback, dora-metrics, dora-2025-announcement, google-agentic-sre, ahmed-incident-llm, chen-rcacopilot, bockeler-harness, safe-inspect-and-adapt, safe-framework, istqb-hotfix]
+related: [harness-engineering, software-factory, workflows, evidence-schema, rule-registry, validators, specification, deploy, release, inspect-and-adapt, traceability-spine, incident-feedback, bug-fix-and-hotfix, migration-and-rollback]
 review_record: content/reviews/1.5.0-lifecycle.md
 ---
 
@@ -268,6 +268,11 @@ are divided between titles belongs to the operating model in the enablement band
 - [Workflow catalog](workflow-catalog.html#W28): incident-to-development feedback, with
   [W27](workflow-catalog.html#W27), [W29](workflow-catalog.html#W29),
   [W30](workflow-catalog.html#W30) and [W31](workflow-catalog.html#W31).
+- [Bug fix and hotfix](bug-fix-and-hotfix.html) and [Migration and rollback](migration-and-rollback.html):
+  the flow that corrects a defect, with its expedited form, the hotfix (in the ISTQB glossary, a
+  release that fixes critical defects without waiting for a planned one[^istqb-hotfix]); and the flow
+  that moves data or a schema under a running system, whose reversal is not the same as
+  redeploying the previous code.
 - Terminology: [feedback path](glossary.html#feedback-path),
   [evidence hand-off](glossary.html#evidence-handoff) and
   [three roles](glossary.html#three-roles).
