@@ -6,7 +6,7 @@ map_box: "Spec-driven development (SDD) frameworks"
 title: Spec-driven development frameworks
 summary: What a spec-driven development framework supplies to a team working with coding agents, how it differs from the practice it packages, where its documents meet this site's templates and identifiers, and what practitioners reported about the category's limits in 2025.
 key_terms: [ai-sdlc, spec-driven-development, spec-commitment, harness, delivery-template, specification-readiness, rule-registry, traceability-spine]
-sources: [spec-kit, bockeler-sdd, tw-radar-sdd, liu-sdd-2025, bockeler-harness, istqb-acceptance-criteria]
+sources: [spec-kit, bockeler-sdd, tw-radar-sdd, liu-sdd-2025, bockeler-harness, istqb-acceptance-criteria, scrum-guide-2020]
 related: [specification, spec-readiness, delivery-templates, rule-registry, definition-of-ready-and-done, traceability-spine, harness-engineering, skills-and-evals, product-owner-and-manager, coding-agents-and-models]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -90,7 +90,7 @@ are working notes or lasting records.
 
 The framework's prompts, context files and templates sit inside the harness, which Böckeler defines
 as everything in a coding agent except the model[^bockeler-harness]. No public source describes how a
-framework connects to a rule registry, a readiness decision or a chain of identifiers. The
+framework connects to a readiness decision or a chain of identifiers. The
 meeting points below come from this site's own pages, and the handling of each is this site's
 recommended practice.
 
@@ -129,8 +129,8 @@ page of this site only, it is recommended practice.
 
 ## Where it sits on the map
 
-The box "Spec-driven development (SDD) frameworks" sits in the enablement band, which covers what
-makes delivery possible, in its "Agent runtime & tools" column, beside the boxes for coding agents
+The box "Spec-driven development (SDD) frameworks" sits in the enablement band, which holds the
+tools, people and the operating model that agent-assisted delivery relies on, in its "Agent runtime & tools" column, beside the boxes for coding agents
 and model providers, for tool access and isolation, and for the CI runner and change host. Its output
 is used in the lifecycle band's [Specification](specification.html) phase and judged at the
 [specification readiness](spec-readiness.html) decision, against the readiness criteria described
@@ -174,18 +174,18 @@ those trials found, not fixed properties of every framework.
   used.
 - [Specification readiness](spec-readiness.html): the decision on whether planning can start from a
   specification.
-- [Definition of Ready](definition-of-ready-and-done.html#definition-of-ready): the readiness
-  criteria a team applies.
+- [Definition of Ready and Definition of Done](definition-of-ready-and-done.html#definition-of-ready): the readiness
+  criteria a team applies[^scrum-guide-2020].
 - [Delivery templates](delivery-templates.html): the fixed outlines for specifications, plans and
   other delivery documents.
-- [Rule registry](rule-registry.html): the single list of rules that framework context files refer
-  to.
+- [Rule registry](rule-registry.html): the single list of the rules a team relies on, each with a
+  stable identifier, how it is enforced and an owner.
 - [Traceability spine](traceability-spine.html): the chain of identifiers from requirement to
   incident.
 - [Harness engineering](harness-engineering.html): the environment around the agent that a framework
   becomes part of.
 - [Skills with evals](skills-and-evals.html): packaged agent instructions and their tests.
-- [Product ownership with agents](product-owner-and-manager.html): the product roles whose answers
+- [Product owner and product manager](product-owner-and-manager.html): the product roles whose answers
   enter a specification.
 - [Coding agents and model providers](coding-agents-and-models.html): the agents these frameworks are
   used with.

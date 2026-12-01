@@ -401,3 +401,13 @@ as one edition pull request after the library sweep and reviews. Rules out: a pa
 per metric family in this map.
 Applied in 1.7.1: the library check found the FinOps part close to the library, so the page covers
 DORA, SRE and SPACE only and cost is left to the Metrics & KPIs Map. The column keeps a second box that opens the page's hand-off section, so the page has two entry points on the map. The author confirms both in the 1.7.1 pull request and can ask for a FinOps section to be planned again.
+
+## D-039 · Edition 1.8.0 deletes one paragraph of the SAFe reference model page
+Proposed 2026-12-01 by the maintainer; the author confirms or overturns it in the 1.8.0 pull request
+(D-029 pre-push read). The enablement plan (open question 6, approved in D-036) left
+`safe-reference-model` unedited. The 1.8.0 relabel ("Scrum / Kanban teams on a train",
+"Planning-cycle cadence, integrated demo, Inspect & Adapt") made its paragraph on SAFe words in the
+enablement band untrue, so that paragraph is deleted and nothing is added; Lifecycle levels' matching
+paragraph is reworded to the new labels. Also in 1.8.0: the sweep removed the planned SDD meeting
+points with the rule registry and the readiness decision, so the SDD frameworks page covers the
+delivery templates and identifiers only. Rules out: keeping a false sentence to honour the plan.

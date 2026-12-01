@@ -6,7 +6,7 @@ map_box: "Engineers"
 title: Engineers
 summary: What the Scrum Guide makes Developers accountable for, what DORA's research and published studies of developers using AI assistants report about their work, with each study's design and population, and which questions that evidence leaves open.
 key_terms: [ai-sdlc, definition-of-done]
-sources: [scrum-guide-2020, dora-2024-report, dora-2025-report, dora-2025-announcement, dora-gen-ai-impact, dora-trust-in-ai, liang-ai-assistants-survey-2024, becker-early-2025-ai-2025, perry-2023, morris-humans-agents-loops]
+sources: [scrum-guide-2020, dora-2024-report, dora-2025-announcement, dora-gen-ai-impact, dora-trust-in-ai, liang-ai-assistants-survey-2024, becker-early-2025-ai-2025, perry-2023, morris-humans-agents-loops, bockeler-harness, parasuraman-manzey-2010]
 related: [workflows, software-factory, develop-build-qa, pull-request-verification, definition-of-ready-and-done, harness-engineering, skills-and-evals, measurement, qa-role, architect-role, automation-bias-and-deskilling]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -28,7 +28,7 @@ Research on organisations finds that AI adoption changes delivery outcomes, and 
 better. DORA's 2024 research reports that AI adoption negatively impacts software delivery stability
 and throughput, and reminds teams that fundamentals such as small batch sizes and robust testing remain
 crucial[^dora-2024-report]. The announcement of
-that report says AI adoption now has a positive relationship with software delivery throughput and
+DORA's 2025 report says AI adoption now has a positive relationship with software delivery throughput and
 product performance and a continuing negative relationship with stability, and that without robust
 control systems, such as strong automated testing, mature version control practices and fast feedback
 loops, an increase in change volume leads to instability[^dora-2025-announcement].
@@ -113,7 +113,7 @@ practitioner's argument, not a finding. How this site expects people to keep the
 agents draft is set out under
 [the people's part in shared delivery](software-factory.html#people-keep-the-decisions), and how
 recurring corrections become checks under
-[shaping the agent's environment](harness-engineering.html#the-steering-loop-and-the-feedback-path).
+[shaping the agent's environment](harness-engineering.html#the-steering-loop-and-the-feedback-path)[^bockeler-harness].
 
 This page draws two readings from the sources, and presents both as recommended practice rather than
 findings. The Definition of Done stays the bar for any change, however it was produced, because the
@@ -124,7 +124,8 @@ time[^becker-early-2025-ai-2025].
 
 ## Where it sits on the map
 
-The box "Engineers" sits in the enablement band, which covers what makes delivery possible, in its
+The box "Engineers" sits in the enablement band, which holds the tools, people and the operating
+model that agent-assisted delivery relies on, in its
 "People & roles" column. The work it describes is done in the lifecycle band, chiefly in the
 [Develop, Build and QA](develop-build-qa.html) phase, and is judged in
 [Pull-request verification](pull-request-verification.html). The core band describes how a unit of
@@ -147,31 +148,31 @@ are measured is covered in the assurance band, on [measuring delivery](measureme
 
 ## Related
 
-- [Units of delivery](workflows.html): how one delivery decision divides work between an agent,
+- [Workflows](workflows.html): how one delivery decision divides work between an agent,
   automated checks and named people.
-- [Where people keep the decisions](software-factory.html#people-keep-the-decisions): decisions that
+- [Software factory](software-factory.html#people-keep-the-decisions): decisions that
   stay with people as delivery scales.
 - [Develop, Build and QA](develop-build-qa.html) and
-  [Checking a pull request](pull-request-verification.html): the phase and the check where engineers'
-  work is done and judged.
-- [Readiness and completion](definition-of-ready-and-done.html): the quality bar at story, increment
-  and release.
-- [Shaping the agent's environment](harness-engineering.html): how recurring corrections become
+  [Pull-request verification](pull-request-verification.html): the phase and the check where
+  engineers' work is done and judged.
+- [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): the quality bar
+  at story, increment and release.
+- [Harness engineering](harness-engineering.html): how recurring corrections become
   checks.
-- [Packaged agent instructions](skills-and-evals.html): instructions for agents and their tests.
-- [Measuring delivery](measurement.html): delivery and developer-experience frameworks.
+- [Skills with evals](skills-and-evals.html): instructions for agents and their tests.
+- [Measurement](measurement.html): delivery and developer-experience frameworks.
 - [Testers and QA](qa-role.html) and [Architects](architect-role.html): the roles beside engineers in
   testing and in architecture decisions.
-- [Over-reliance on automation in review](automation-bias-and-deskilling.html): what research reports
-  about reviewing automated output and losing skill under automation.
+- [Automation bias and deskilling](automation-bias-and-deskilling.html): what research reports
+  about reviewing automated output and losing skill under automation[^parasuraman-manzey-2010].
 - Terminology: [Definition of Done](glossary.html#definition-of-done).
 
 ## Sources
 
 - The Developers accountability, the Sprint Backlog and the Definition of Done: Ken Schwaber and Jeff
   Sutherland, The 2020 Scrum Guide[^scrum-guide-2020].
-- Delivery outcomes of AI adoption: DORA's 2024 and 2025 research and the 2025 report's
-  announcement[^dora-2024-report][^dora-2025-report][^dora-2025-announcement].
+- Delivery outcomes of AI adoption: DORA's 2024 research and the announcement of its 2025
+  report[^dora-2024-report][^dora-2025-announcement].
 - Developers' experience and trust: DORA's *Impact of Generative AI in Software Development* and its
   article on fostering developers' trust[^dora-gen-ai-impact][^dora-trust-in-ai].
 - Studies of developers using AI assistants: Liang, Yang and Myers' survey (ICSE

@@ -365,7 +365,7 @@ def page_map(links: dict[str, str] | None = None) -> str:
     s.append(credit(60, fy + 100, "Inspect & Adapt: SAFe term (Scaled Agile, Inc.) · "
                     "Definition of Done: after the Scrum Guide (Schwaber and Sutherland) · Platform team: after Team Topologies (Skelton and Pais)",
                     ["safe-inspect-and-adapt", "scrum-guide-2020", "team-topologies-key-concepts"]))
-    s.append(credit(60, fy + 118, "Separation of duties: NIST SP 800-53 (AC-5) · Automation bias: after Parasuraman and Manzey (Human Factors, 2010)",
+    s.append(credit(60, fy + 118, "Separation of duties: NIST SP 800-53 (AC-5) · Automation bias: as reviewed by Parasuraman and Manzey (Human Factors, 2010)",
                     ["nist-800-53", "parasuraman-manzey-2010"]))
     s.append(t(1540, fy + 64, "Detail: the adoption-path companion diagram.  The AI SDLC Map · vishalkhondre.github.io/ai-sdlc-map", 12, FAINT, anchor="end"))
     s.append("</svg>")

@@ -6,7 +6,7 @@ map_box: "CI runner and change host, bound by thin adapters"
 title: CI runner and change host
 summary: The two tools where automated enforcement takes effect, the CI runner that executes builds and checks in isolated runs and the change host that holds each change behind protected branches, required checks and review, what SLSA, NIST and DORA ask of each, and why a team verifies that they enforce what it declares.
 key_terms: [ai-sdlc, adapter, validator, gate, hermetic-build, could-not-run]
-sources: [dora-continuous-integration, slsa-terminology, slsa-source-requirements, slsa-build-requirements, slsa-build-track-basics, slsa-assessing-build-platforms, reproducible-builds-definition, sre-book-release-engineering, fowler-ci, owasp-cicd-security-cs, nist-ssdf, nist-rmf-assess-step, cockburn-hexagonal, bockeler-sensors]
+sources: [dora-continuous-integration, slsa-terminology, slsa-source-requirements, slsa-build-requirements, slsa-build-track-basics, slsa-assessing-build-platforms, reproducible-builds-definition, sre-book-release-engineering, fowler-ci, owasp-cicd-security-cs, nist-ssdf, nist-rmf-assess-step, cockburn-hexagonal, bockeler-sensors, nist-800-53, team-topologies-key-concepts]
 related: [adapters, validators, engineering-kit, check-results-and-decisions, evidence-schema, pull-request-verification, develop-build-qa, change-controls-and-standards, deploy, tool-access-and-isolation, platform-team, separation-of-duties-and-approval]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -68,14 +68,14 @@ significant changes to existing build platforms[^slsa-build-track-basics].
 
 From L2, every build step runs on a hosted build platform, on shared or dedicated
 infrastructure[^slsa-build-requirements]. SLSA makes the platform, not the team using it, responsible
-for isolating builds from one another, "even within the same tenant project". At L3 the build steps
+for isolating builds from one another, "even between builds within the same tenant project". At L3 the build steps
 run in an isolated environment, "free of unintended external influence", and the requirements, in
 SLSA's order, are these[^slsa-build-requirements]:
 
 - a build cannot reach the platform's own secrets, such as the provenance signing key;
 - two builds that overlap in time cannot influence each other;
-- one build cannot persist in or influence the environment of a later build;
-- each build gets an ephemeral build environment, provisioned for it alone;
+- one build cannot persist in or influence the environment of a later build, so each build gets an
+  ephemeral build environment, provisioned for it alone;
 - a build cannot inject false entries into a cache that another build uses, and the output is
   identical whether or not the cache is used;
 - the platform opens no service that allows remote influence on a build unless every such interaction
@@ -89,8 +89,8 @@ covered on the [Evidence schema](evidence-schema.html) page.
 
 ### Reproducible and hermetic builds
 
-The three words are often used together, but they mean different things, and SLSA requires only one
-of them. Its L3 requirements ask for isolation and ephemeral environments; they do not ask for a
+The three words isolated, reproducible and hermetic are often used together, but they mean
+different things, and SLSA requires only one of them, isolation. Its L3 requirements ask for isolation and ephemeral environments; they do not ask for a
 reproducible build, and the nearest requirement is that the output is the same with or without the
 cache[^slsa-build-requirements]. SLSA also says isolation "is not to be confused with 'Hermetic'",
 which roughly means a build with no network access, and that requiring it would take substantial
@@ -149,9 +149,9 @@ practice this site recommends. Who may approve a change, including one an agent 
 under [who approves a change an agent wrote](change-controls-and-standards.html#separation-of-duties-when-an-agent-writes-the-change).
 
 OWASP's CI/CD Security Cheat Sheet gives the same direction as configuration items. For source
-control, in its order: require pull requests to be reviewed before merging and make sure the review
-cannot be bypassed; use protected branches; require commits to be signed; and avoid auto-merge
-rules[^owasp-cicd-security-cs]. For the pipeline and its execution environment, it asks for builds in
+control, in its order: avoid auto-merge rules; require pull requests to be reviewed before merging
+and make sure the review cannot be bypassed; use protected branches; and require commits to be
+signed[^owasp-cicd-security-cs]. For the pipeline and its execution environment, it asks for builds in
 appropriately isolated nodes and for the pipeline configuration code to be under version control. It
 also says identities used within the pipeline get only the minimum permissions their job needs, and
 that "access must be justified, not assumed"[^owasp-cicd-security-cs]. How credentials reach a run
@@ -213,8 +213,8 @@ and host configuration as code that is changed through review, like the kit itse
 
 ## Where it sits on the map
 
-The box "CI runner and change host, bound by thin adapters" sits in the enablement band, which covers
-what makes delivery possible, in its "Agent runtime & tools" column. The column's other boxes cover
+The box "CI runner and change host, bound by thin adapters" sits in the enablement band, which holds
+the tools, people and the operating model that agent-assisted delivery relies on, in its "Agent runtime & tools" column. The column's other boxes cover
 coding agents and model providers, spec-driven frameworks, and
 [tool access and isolation](tool-access-and-isolation.html). On one side is the core band: the
 [Engineering Kit](engineering-kit.html) and its [adapters](adapters.html) leave the choice and
@@ -269,9 +269,9 @@ that could not run ([check results and decisions](check-results-and-decisions.ht
 - [Change controls and standards](change-controls-and-standards.html): who approves a change.
 - [Tool access and isolation](tool-access-and-isolation.html): how credentials and permissions reach
   an agent's run.
-- [Teams that run shared tooling](platform-team.html) and
-  [Change approval controls](separation-of-duties-and-approval.html): the team type that offers such
-  tools to delivery teams, and the public controls on who may approve and make a change.
+- [Platform team](platform-team.html)[^team-topologies-key-concepts] and
+  [Separation of duties and change approval](separation-of-duties-and-approval.html): the team type that offers such
+  tools to delivery teams, and the public controls on who may approve and make a change[^nist-800-53].
 - Terminology: [adapter](glossary.html#adapter), [validator](glossary.html#validator),
   [deterministic gate](glossary.html#gate), [hermetic build](glossary.html#hermetic-build) and
   [could_not_run](glossary.html#could-not-run).

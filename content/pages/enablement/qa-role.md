@@ -6,7 +6,7 @@ map_box: "Testers and QA"
 title: Testers and QA
 summary: The testing roles ISTQB describes, the work that runs from the test basis to test cases, the whole-team approach to quality, independence of testing, and the test oracle problem, which decides how far tests and code written by an agent can be trusted.
 key_terms: [ai-sdlc, test-oracle, acceptance-criteria, testability, independent-basis, risk-tier, regression-testing, harness-evaluation]
-sources: [istqb-tester, istqb-test-manager, istqb-ctfl-4, istqb-test-basis, istqb-test-analysis, istqb-test-design, istqb-testability, istqb-acceptance-criteria, istqb-independence-of-testing, istqb-test-oracle, istqb-agile-tester-2014, crispin-gregory-agile-testing, barr-oracle-problem, fowler-specification-by-example, adzic-sbe, beck-tdd-by-example, beck-canon-tdd, jia-harman-mutation, inozemtseva-holmes-coverage, fowler-test-coverage, infoq-explore-it, metr-reward-hacking]
+sources: [istqb-tester, istqb-test-manager, istqb-ctfl-4, istqb-test-basis, istqb-test-analysis, istqb-test-design, istqb-testability, istqb-acceptance-criteria, istqb-independence-of-testing, istqb-test-oracle, istqb-agile-tester-2014, crispin-gregory-agile-testing, barr-oracle-problem, fowler-specification-by-example, adzic-sbe, beck-tdd-by-example, beck-canon-tdd, jia-harman-mutation, inozemtseva-holmes-coverage, fowler-test-coverage, infoq-explore-it, metr-reward-hacking, scrum-guide-2020, parasuraman-manzey-2010, bockeler-sensors]
 related: [develop-build-qa, pull-request-verification, definition-of-ready-and-done, spec-readiness, skills-and-evals, validators, workflows, engineer-role, architect-role, automation-bias-and-deskilling]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -197,8 +197,8 @@ with people, because it is where behaviour that nobody wrote down as a criterion
 
 ## Where it sits on the map
 
-The box "Testers and QA" sits in the enablement band, which covers what makes the work possible, in
-its "People & roles" column. The work it describes is used in the lifecycle band: the tester's
+The box "Testers and QA" sits in the enablement band, which holds the tools, people and the
+operating model that agent-assisted delivery relies on, in its "People & roles" column. The work it describes is used in the lifecycle band: the tester's
 review of a specification feeds [Specification readiness](spec-readiness.html), test design and
 execution happen in [Develop, Build and QA](develop-build-qa.html), and test results are among the
 inputs to [Pull-request verification](pull-request-verification.html). In the core band, the
@@ -228,17 +228,17 @@ inputs to [Pull-request verification](pull-request-verification.html). In the co
 - [Develop, Build and QA](develop-build-qa.html): the phases in which tests are written and run.
 - [Pull-request verification](pull-request-verification.html): the decision that reads test results
   for one revision.
-- [Definition of Ready and Done](definition-of-ready-and-done.html): readiness and done criteria, and
-  how agents change them.
+- [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): readiness and done criteria, and
+  how agents change them[^scrum-guide-2020].
 - [Specification readiness](spec-readiness.html): the decision a tester's review of the
   specification feeds.
 - [Skills with evals](skills-and-evals.html): scenario evaluations for the kit's skills.
-- [Deterministic checks the kit runs](validators.html) and [Workflows](workflows.html): checks and
-  how a run divides work between agents, checks and people.
+- [Validators](validators.html) and [Workflows](workflows.html): checks and
+  how a run divides work between agents, checks and people[^bockeler-sensors].
 - [Engineers](engineer-role.html) and [Architects](architect-role.html): the roles that write the
   code under test and record the decisions it must keep.
-- [Over-reliance on automation in review](automation-bias-and-deskilling.html): research on trusting
-  automated output, and how much of it reaches the review of an agent's work.
+- [Automation bias and deskilling](automation-bias-and-deskilling.html): research on trusting
+  automated output, and how much of it reaches the review of an agent's work[^parasuraman-manzey-2010].
 - Terminology: [Test oracle](glossary.html#test-oracle),
   [Independent basis for verification](glossary.html#independent-basis),
   [Acceptance criteria](glossary.html#acceptance-criteria) and

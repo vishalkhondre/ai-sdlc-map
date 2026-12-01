@@ -1396,7 +1396,7 @@ bockeler-sdd:
   date: "2025-10-15"
   url: "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html"
   accessed: "2026-12-01"
-  note: "Defines three degrees of commitment to a specification: spec-first, spec-anchored and spec-as-source, and describes three spec-driven tools. The title names three products; site prose names none. Describes a spec as a structured, behaviour-oriented natural-language artefact (or set of artefacts) that guides coding agents, a term still loosely defined. Says the examined tools share sequenced workflow steps, templates and prompts instantiated in the workspace (one by a script), a persistent memory bank of rules files and product and codebase descriptions, checklists interpreted by AI, and a command-line setup; finds the approaches all spec-first with maintenance often vague. Reports one fixed workflow being heavy for a small bug, verbose generated markdown tedious to review, agents not following all instructions (duplicating existing classes, over-applying a rule), unclear functional vs technical separation, an unclear target user, scepticism about heavy up-front specification with small iterative steps, and a parallel with model-driven development (inflexibility and non-determinism for spec-as-source)."
+  note: "Defines three degrees of commitment to a specification: spec-first, spec-anchored and spec-as-source, and describes three spec-driven tools. Describes a spec as a structured, behaviour-oriented natural-language artefact (or set of artefacts) that guides coding agents, a term still loosely defined. Says the examined tools share sequenced workflow steps, templates and prompts instantiated in the workspace (one by a script), a persistent memory bank of rules files and product and codebase descriptions, checklists interpreted by AI, and a command-line setup; finds the approaches all spec-first with maintenance often vague. Reports one fixed workflow being heavy for a small bug, verbose generated markdown tedious to review, agents not following all instructions (duplicating existing classes, over-applying a rule), unclear functional vs technical separation, an unclear target user, scepticism about heavy up-front specification with small iterative steps, and a parallel with model-driven development (inflexibility and non-determinism for spec-as-source)."
 
 spec-kit-sdd:
   title: "Specification-Driven Development (SDD)"
@@ -1985,7 +1985,7 @@ yu-habituation-2026:
   date: "v1 21 Jun 2026"
   url: "https://arxiv.org/pdf/2606.22721"
   accessed: "2026-11-28"
-  note: "Preprint (arXiv:2606.22721v1); no venue printed. The PDF was read; the abstract page was not. Studies 11,429 reviews by 400 repeat reviewers of agent-authored pull requests in public repositories (repositories with at least 100 stars). Reports that approval of agent-authored pull requests rose over seven months while inline comment volume fell and review latency rose, and reads the combination as most consistent with habituation under workload; the authors say causality cannot be established. The abstract names commercial coding agents; site prose names none (GR-3.3). Observational data from public repositories only."
+  note: "Preprint (arXiv:2606.22721v1); no venue printed. The PDF was read; the abstract page was not. Studies 11,429 reviews by 400 repeat reviewers of agent-authored pull requests in public repositories (repositories with at least 100 stars). Reports that approval of agent-authored pull requests rose over seven months while inline comment volume fell and review latency rose, and reads the combination as most consistent with habituation under workload; the authors say causality cannot be established. Observational data from public repositories only."
 
 istqb-risk-level:
   title: "risk level"
@@ -2288,7 +2288,7 @@ istqb-test-manager:
   date: "term version 2 (no page date printed)"
   url: "https://glossary.istqb.org/en_US/term/test-manager"
   accessed: "2026-12-01"
-  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/test-manager). Defines a test manager as the person responsible for managing test activities, test resources, and evaluating the test object. The record names no single source document. The record carries a top-level current: false with the en_US entry current; re-check before release."
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/test-manager). Defines a test manager as the person responsible for managing test activities, test resources, and evaluating the test object. The record names no single source document. The record carries a top-level current: false with the en_US entry current."
 
 istqb-test-basis:
   title: "test basis"
@@ -2306,7 +2306,7 @@ istqb-test-analysis:
   date: "term version 2 (no page date printed)"
   url: "https://glossary.istqb.org/en_US/term/test-analysis"
   accessed: "2026-12-01"
-  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/test-analysis). Defines test analysis as the activity that identifies test conditions by analyzing the test basis. The record names no source. The record carries a top-level current: false with the en_US entry current; re-check before release."
+  note: "Text read from the glossary's own API (https://api.glossary.istqb.org/v1/terms/test-analysis). Defines test analysis as the activity that identifies test conditions by analyzing the test basis. The record names no source. The record carries a top-level current: false with the en_US entry current."
 
 istqb-test-design:
   title: "test design"
@@ -2387,7 +2387,7 @@ inozemtseva-holmes-coverage:
   date: "2014-05/06 (ICSE '14, 31 May to 7 June 2014)"
   url: "https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf"
   accessed: "2026-12-01"
-  note: "Author's copy. Generates 31,000 test suites for five large open-source Java systems and measures effectiveness by mutants killed; finds a low to moderate correlation between coverage and effectiveness when suite size is controlled for, finds that stronger coverage types add little, and concludes coverage should not be used as a quality target. The site cites it with its population and does not name the five systems (GR-3.3)."
+  note: "Author's copy. Generates 31,000 test suites for five large open-source Java systems and measures effectiveness by mutants killed; finds a low to moderate correlation between coverage and effectiveness when suite size is controlled for, finds that stronger coverage types add little, and concludes coverage should not be used as a quality target."
 
 fowler-test-coverage:
   title: "Test Coverage"
@@ -2460,7 +2460,7 @@ becker-early-2025-ai-2025:
   date: "v1 12 Jul 2025; v2 25 Jul 2025"
   url: "https://arxiv.org/abs/2507.09089"
   accessed: "2026-12-01"
-  note: "Preprint; no venue printed. Randomised controlled trial: 16 developers with moderate AI experience completed 246 tasks in mature open-source projects (on average 5 years' prior experience on them), each task randomly assigned to allow or disallow early-2025 AI tools. Allowing AI increased completion time by 19%; developers forecast a 24% reduction beforehand and estimated a 20% reduction afterwards. The authors say experimental artifacts cannot be entirely ruled out. The abstract names commercial tools; site prose names none (GR-3.3)."
+  note: "Preprint; no venue printed. Randomised controlled trial: 16 developers with moderate AI experience completed 246 tasks in mature open-source projects (on average 5 years' prior experience on them), each task randomly assigned to allow or disallow early-2025 AI tools. Allowing AI increased completion time by 19%; developers forecast a 24% reduction beforehand and estimated a 20% reduction afterwards. The authors say experimental artifacts cannot be entirely ruled out."
 
 bacchelli-bird-2013:
   title: "Expectations, Outcomes, and Challenges of Modern Code Review"
@@ -2478,7 +2478,7 @@ sadowski-code-review-2018:
   date: "2018-05"
   url: "https://research.google/pubs/modern-code-review-a-case-study-at-google/"
   accessed: "2026-12-01"
-  note: "Paper read from https://storage.googleapis.com/gweb-research2023-media/pubtools/4476.pdf; DOI 10.1145/3183519.3183525 as printed. Uses 12 interviews, a survey of 44 respondents and logs of about 9 million reviewed changes. Says the foremost reason for introducing review at Google was code understandability, with education and knowledge transfer; finding bugs was not the foremost reason. Log data (January 2014 to July 2016) show a lighter-weight process based on a single reviewer, quick iterations and small changes. Distinct from sadowski-cacm-2018 and sadowski-tricorder."
+  note: "Paper read from https://storage.googleapis.com/gweb-research2023-media/pubtools/4476.pdf; DOI 10.1145/3183519.3183525 as printed. Uses 12 interviews, a survey of 44 respondents and logs of about 9 million reviewed changes. Says the foremost reason for introducing review at Google was code understandability, with education and knowledge transfer; finding bugs was not the foremost reason. Log data (January 2014 to July 2016) show a lighter-weight process based on a single reviewer, quick iterations and small changes."
 
 casner-2014:
   title: "The Retention of Manual Flying Skills in the Automated Cockpit"
@@ -2487,7 +2487,7 @@ casner-2014:
   date: "2014-12"
   url: "https://doi.org/10.1177/0018720814535628"
   accessed: "2026-12-01"
-  note: "Publisher page not read; text read from an open copy (https://gwern.net/doc/technology/2014-casner.pdf). 16 airline pilots (7 captains, 9 first officers) flying Boeing 747-400s for U.S. carriers flew routine and non-routine scenarios in a simulator at NASA Ames (page names the aircraft only as one wide-body airliner type, GR-3.3). Instrument scanning and manual control skills were mostly intact, with some rustiness; cognitive skills needed for manual flying, such as tracking position, deciding next steps and diagnosing failures, showed more frequent and significant problems. Concludes that retention of cognitive skills may depend on how actively pilots remain engaged; pilots reporting more task-unrelated thought had more difficulty with an unreliable-airspeed event."
+  note: "Publisher page not read; text read from an open copy (https://gwern.net/doc/technology/2014-casner.pdf). 16 airline pilots (7 captains, 9 first officers) flying one wide-body airliner type for U.S. carriers flew routine and non-routine scenarios in a simulator at NASA Ames. Instrument scanning and manual control skills were mostly intact, with some rustiness; cognitive skills needed for manual flying, such as tracking position, deciding next steps and diagnosing failures, showed more frequent and significant problems. Concludes that retention of cognitive skills may depend on how actively pilots remain engaged; pilots reporting more task-unrelated thought had more difficulty with an unreliable-airspeed event."
 
 kanban-guide-2025:
   title: "The Kanban Guide"
@@ -2514,7 +2514,7 @@ safe-cadence-synchronize:
   date: "last update 2022-11-22 (as printed on the scaledagileframework.com copy)"
   url: "https://framework.scaledagile.com/apply-cadence-synchronize-with-cross-domain-planning"
   accessed: "2026-12-01"
-  note: "SAFe Lean-Agile principle page. Defines cadence as 'a rhythmic pattern of events that provides the steady heartbeat of the development process' and says it 'makes routine everything that can be routine'; defines synchronization as allowing 'multiple solution perspectives to be understood, resolved, and integrated at the same time'. Says the combination helps Agile teams proceed confidently despite inherent uncertainty, that cadence-based planning limits variability to a single interval, and that periodic cross-domain planning (for example, PI Planning) lets business and technical aspects be evaluated together. Opens with a Reinertsen epigraph ('Cadence and synchronization limit the accumulation of variance', The Principles of Product Development Flow) and thanks Reinertsen's principles of product development flow. Gives no durations. The benefit tables are in a figure not readable as text."
+  note: "SAFe Lean-Agile principle page. Defines cadence as 'a rhythmic pattern of events that provides the steady heartbeat of the development process' and says it 'makes routine everything that can be routine'; defines synchronization as allowing 'multiple solution perspectives to be understood, resolved, and integrated at the same time'. Says the combination helps Agile teams proceed confidently despite inherent uncertainty, that cadence-based planning limits variability to a single interval, and that periodic cross-domain planning (for example, PI Planning) lets business and technical aspects be evaluated together. Opens with a Reinertsen epigraph ('Cadence and synchronization limit the accumulation of variance', The Principles of Product Development Flow) and credits Reinertsen's principles of product development flow with explaining why cadence and synchronization matter. Gives no durations. The quoted wording was read on the scaledagileframework.com copy (https://scaledagileframework.com/apply-cadence-synchronize-with-cross-domain-planning/). The benefit tables are in a figure not readable as text."
 
 swe-book-documentation:
   title: "Documentation"
@@ -2541,7 +2541,7 @@ tw-radar-sdd:
   date: "2025-11-05 (published; Assess), as printed; not on the current edition"
   url: "https://www.thoughtworks.com/radar/techniques/spec-driven-development"
   accessed: "2026-12-01"
-  note: "Radar technique in the Assess ring describing spec-driven development as an emerging approach to AI-assisted coding workflows whose definitions are still evolving, generally starting with a structured functional specification broken into smaller pieces, solutions and tasks, in a process such as requirements, design and task creation. Notes the workflows remain elaborate and opinionated, behaviour varies by task size and type, some tools generate lengthy spec files that are hard to review, the audience for generated documents is sometimes unclear, one tool keeps a set of principles that must always be followed, some add orchestration and configurable prompts, and suggests handcrafting detailed rules for AI ultimately doesn't scale. The blip names three products; site prose names none. Volume number not printed in the blip text."
+  note: "Radar technique in the Assess ring describing spec-driven development as an emerging approach to AI-assisted coding workflows whose definitions are still evolving, generally starting with a structured functional specification broken into smaller pieces, solutions and tasks, in a process such as requirements, design and task creation. Notes the workflows remain elaborate and opinionated, behaviour varies by task size and type, some tools generate lengthy spec files that are hard to review, the audience for generated documents is sometimes unclear, one tool keeps a set of principles that must always be followed, some add orchestration and configurable prompts, and suggests handcrafting detailed rules for AI ultimately doesn't scale. Volume number not printed in the blip text."
 
 liu-sdd-2025:
   title: "Spec-driven development: Unpacking one of 2025's key new AI-assisted engineering practices"
@@ -2550,7 +2550,7 @@ liu-sdd-2025:
   date: "2025-12-04"
   url: "https://www.thoughtworks.com/insights/blog/agile-engineering-practices/spec-driven-development-unpacking-2025-new-engineering-practices"
   accessed: "2026-12-01"
-  note: "Describes SDD as using well-crafted requirement specifications as prompts, separating design from implementation, with agent-produced Markdown plans reviewed by humans iteratively before code generation. Says a spec defines external behaviour (input/output mappings, preconditions and postconditions, invariants, interface and integration contracts) in domain language with Given/When/Then scenarios. Limits: generation from spec is not deterministic, complicating upgrades and maintenance; spec drift and hallucination are hard to avoid so deterministic CI/CD remains necessary; over-formalised specs can slow feedback; there is no systematic way yet to evaluate specs; whether spec or code is the lasting artefact is unresolved. Names several products; site prose names none."
+  note: "Describes SDD as using well-crafted requirement specifications as prompts, separating design from implementation, with agent-produced Markdown plans reviewed by humans iteratively before code generation. Says a spec defines external behaviour (input/output mappings, preconditions and postconditions, invariants, interface and integration contracts) in domain language with Given/When/Then scenarios. Limits: generation from spec is not deterministic, complicating upgrades and maintenance; spec drift and hallucination are hard to avoid so deterministic CI/CD remains necessary; over-formalised specs can slow feedback; there is no systematic way yet to evaluate specs; whether spec or code is the lasting artefact is unresolved."
 
 mcp-architecture:
   title: "Architecture"
@@ -2586,7 +2586,7 @@ mcp-security-best-practices:
   date: "2026-07-28 (documentation version; no page date printed)"
   url: "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices"
   accessed: "2026-12-01"
-  note: "Security considerations complementing the MCP authorization specification: confused deputy, token passthrough (forbidden; risks include circumventing security controls, losing accountability and audit trail, and breaking trust boundaries), SSRF, state handle hijacking, local MCP server compromise, OAuth URL validation, stdio transport in proxy scenarios, and scope minimization. For local servers: warn that servers run with the client's privileges; clients SHOULD run server commands in a sandboxed environment with minimal default privileges and restricted file system, network and other system access, with explicit user grants for more; local servers SHOULD use stdio or restrict HTTP transport access. Proxies spawning servers as child processes sandbox or containerise them, restrict file system access, log stdio usage and require further authorization for dangerous commands. Recommends a minimal initial scope set with incremental elevation, warns against wildcard or omnibus scopes, and lists treating claimed token scopes as sufficient without server-side authorization logic as a common mistake. Names one egress proxy product as an example; site prose names none."
+  note: "Security considerations complementing the MCP authorization specification: confused deputy, token passthrough (forbidden; risks include circumventing security controls, losing accountability and audit trail, and breaking trust boundaries), SSRF, state handle hijacking, local MCP server compromise, OAuth URL validation, stdio transport in proxy scenarios, and scope minimization. For local servers: warn that servers run with the client's privileges; clients SHOULD run server commands in a sandboxed environment with minimal default privileges and restricted file system, network and other system access, with explicit user grants for more; local servers SHOULD use stdio or restrict HTTP transport access. Proxies spawning servers as child processes sandbox or containerise them, restrict file system access, log stdio usage and require further authorization for dangerous commands. Recommends a minimal initial scope set with incremental elevation, warns against wildcard or omnibus scopes, and lists treating claimed token scopes as sufficient without server-side authorization logic as a common mistake."
 
 owasp-ai-agent-security-cs:
   title: "AI Agent Security Cheat Sheet"
@@ -2666,7 +2666,7 @@ bockeler-autonomous-agents:
   date: "2025-06-04"
   url: "https://martinfowler.com/articles/exploring-gen-ai/autonomous-agents-codex-example.html"
   accessed: "2026-12-01"
-  note: "Distinguishes supervised coding agents (interactive chat agents driven and steered by a developer, creating code locally in the IDE) from autonomous background coding agents (headless agents sent to work through a whole task in an environment spun up for that agent, usually resulting in a pull request; some also runnable locally). Walks through one run: the agent reads the instruction file and README, searches the code, states short step summaries, edits code and tests and reviews its own diff, runs a formatter and tests (which failed to run for lack of dependencies in an offline environment), commits and writes a pull request description, in which the author later found two regression-test failures. The title names a product; site prose names none (GR-3.3)."
+  note: "Distinguishes supervised coding agents (interactive chat agents driven and steered by a developer, creating code locally in the IDE) from autonomous background coding agents (headless agents sent to work through a whole task in an environment spun up for that agent, usually resulting in a pull request; some also runnable locally). Walks through one run: the agent reads the instruction file and README, searches the code, states short step summaries, edits code and tests and reviews its own diff, runs a formatter and tests (which failed to run for lack of dependencies in an offline environment), commits and writes a pull request description, in which the author later found two regression-test failures."
 
 tw-radar-se-agents:
   title: "Software engineering agents"
@@ -2675,7 +2675,7 @@ tw-radar-se-agents:
   date: "2025-04 (Trial; Assess in 2024-10; no longer on the current Radar)"
   url: "https://www.thoughtworks.com/radar/tools/software-engineering-agents"
   accessed: "2026-12-01"
-  note: "Read at the regional mirror https://www.thoughtworks.com/en-es/radar/tools/software-engineering-agents. Says the industry still lacks a shared definition of the term agent; focuses on supervised agentic modes within the IDE, where developers direct implementation through chat and the tool edits code across several files, executes commands, runs tests and responds to IDE feedback; contrasts this with traditional coding assistants such as auto-suggestions. The 2024-10 entry describes agents that turn an issue-tracker item into a plan and code changes and open pull requests for human review. Names products; site prose names none (GR-3.3)."
+  note: "Read at the regional mirror https://www.thoughtworks.com/en-es/radar/tools/software-engineering-agents. Says the industry still lacks a shared definition of the term agent; focuses on supervised agentic modes within the IDE, where developers direct implementation through chat and the tool edits code across several files, executes commands, runs tests and responds to IDE feedback; contrasts this with traditional coding assistants such as auto-suggestions. The 2024-10 entry describes agents that turn an issue-tracker item into a plan and code changes and open pull requests for human review."
 
 tw-radar-self-hosted-llms:
   title: "Self-hosted LLMs"
@@ -2684,7 +2684,7 @@ tw-radar-self-hosted-llms:
   date: "2023-09-27 (Assess; first published 2023-04-26; no longer on the current Radar)"
   url: "https://www.thoughtworks.com/radar/techniques/self-hosted-llms"
   accessed: "2026-12-01"
-  note: "Read at https://www.thoughtworks.com/en-us/radar/techniques/self-hosted-llms. Says organisations self-host LLMs often due to security or privacy concerns or a need to run models on edge devices, that this offers better control in fine-tuning, that LLMs generally require significant GPU infrastructure, and recommends carefully assessing organisational capabilities and the cost of running them. Names products; site prose names none (GR-3.3)."
+  note: "Read at https://www.thoughtworks.com/en-us/radar/techniques/self-hosted-llms. Says organisations self-host LLMs often due to security or privacy concerns or a need to run models on edge devices, that this offers better control in fine-tuning, that LLMs generally require significant GPU infrastructure, and recommends carefully assessing organisational capabilities and the cost of running them."
 
 ntia-open-model-weights:
   title: "Dual-Use Foundation Models with Widely Available Model Weights"
@@ -2711,7 +2711,7 @@ jain-harness-cost:
   date: "2026-10-13"
   url: "https://martinfowler.com/articles/are-harnesses-worth-the-cost.html"
   accessed: "2026-12-01"
-  note: "Practitioner experiment, not peer-reviewed: coding agents built the same service with and without a behavioural harness, judged by acceptance tests the agents never saw; the author states its limits (10 paired runs per model on 1 greenfield Java service, low reasoning effort, one detailed brief). Concludes that a behavioural harness might be a practical way to get dependable results from cost-optimised models, that model capability changes when and how often sensors run, not whether an independent verification gate is needed, and that checks can enforce only the expectations humans encode. Names models and gives costs; the site uses neither."
+  note: "Practitioner experiment, not peer-reviewed: coding agents built the same service with and without a behavioural harness, judged by acceptance tests the agents never saw; the author states its limits (10 paired runs per model on 1 greenfield Java service, low reasoning effort, one detailed brief). Concludes that a behavioural harness might be a practical way to get dependable results from cost-optimised models, that model capability changes when and how often sensors run, not whether an independent verification gate is needed, and that checks can enforce only the expectations humans encode."
 
 gumbley-ryan-supply-chain:
   title: "Coding Assistants Threaten the Software Supply Chain"
@@ -2756,7 +2756,7 @@ owasp-cicd-security-cs:
   date: "not printed"
   url: "https://cheatsheetseries.owasp.org/cheatsheets/CI_CD_Security_Cheat_Sheet.html"
   accessed: "2026-12-01"
-  note: "Says one should never blindly rely on default vendor settings, regardless of the tools in use. Secure SCM configuration includes requiring pull requests to be reviewed before merging so that the review cannot be bypassed, leveraging protected branches, requiring signed commits and avoiding auto-merge rules. Pipeline and execution environment guidance includes performing builds in appropriately isolated nodes and keeping pipeline configuration code under version control. Says identities used within the pipeline get only the minimum permissions their job needs, and that access must be justified, not assumed. Names specific code hosts as examples; the site does not repeat them."
+  note: "Says one should never blindly rely on default vendor settings, regardless of the tools in use. Secure SCM configuration includes requiring pull requests to be reviewed before merging so that the review cannot be bypassed, leveraging protected branches, requiring signed commits and avoiding auto-merge rules. Pipeline and execution environment guidance includes performing builds in appropriately isolated nodes and keeping pipeline configuration code under version control. Says identities used within the pipeline get only the minimum permissions their job needs, and that access must be justified, not assumed."
 
 reproducible-builds-definition:
   title: "Definitions"

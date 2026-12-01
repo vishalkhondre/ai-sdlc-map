@@ -6,7 +6,7 @@ map_box: "Coding agents and agentic IDEs; model providers"
 title: Coding agents and model providers
 summary: What a coding agent does and where it runs, what a model provider supplies through hosted or self-hosted models, what published agent benchmarks test and what they cannot show, and the questions public guidance raises before a team adopts either.
 key_terms: [ai-sdlc, coding-agent, harness, harness-engineering, ai-use-policy]
-sources: [fowler-agentic-engineering, swe-agent, tw-radar-se-agents, bockeler-harness, bockeler-autonomous-agents, ntia-open-model-weights, dora-2025-report, dora-ai-capabilities-intro, nist-ai-600-1, nist-ai-rmf, gumbley-ryan-supply-chain, tw-radar-self-hosted-llms, jimenez-swe-bench, yao-tau-bench, jain-harness-cost, morris-humans-agents-loops]
+sources: [fowler-agentic-engineering, swe-agent, tw-radar-se-agents, bockeler-harness, bockeler-autonomous-agents, ntia-open-model-weights, dora-2025-report, dora-ai-capabilities-intro, nist-ai-600-1, nist-ai-rmf, gumbley-ryan-supply-chain, tw-radar-self-hosted-llms, jimenez-swe-bench, yao-tau-bench, jain-harness-cost, morris-humans-agents-loops, spec-kit, team-topologies-key-concepts]
 related: [harness-engineering, adapters, tool-access-and-isolation, agent-permissions, ai-use-policy, skills-and-evals, sdd-frameworks, workflows, develop-build-qa, measurement, platform-team, ci-runner-and-change-host]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -195,8 +195,8 @@ How the harness is designed and improved is on
 
 ## Where it sits on the map
 
-The box "Coding agents and agentic IDEs; model providers" sits in the enablement band, which covers what
-makes delivery possible, in its "Agent runtime & tools" column. The column's other boxes cover
+The box "Coding agents and agentic IDEs; model providers" sits in the enablement band, which holds the
+tools, people and the operating model that agent-assisted delivery relies on, in its "Agent runtime & tools" column. The column's other boxes cover
 [tool access and isolation](tool-access-and-isolation.html),
 [spec-driven frameworks](sdd-frameworks.html), and the continuous-integration runner and change host. In the core
 band, the page on
@@ -243,17 +243,18 @@ covered.
   it at run time.
 - [Adapters](adapters.html): the thin binding between the kit's checks and each tool, including the
   place the agent works.
-- [Agent permissions](agent-permissions.html): granting, reviewing and removing an agent's access.
+- [Agent permissions and access review](agent-permissions.html): granting, reviewing and removing an agent's access.
 - [AI use policy](ai-use-policy.html): which data may be sent to which provider, and the questions on
   generated code.
 - [Skills with evals](skills-and-evals.html): packaged instructions for agents and the tests that check
   them.
-- [Spec-driven frameworks](sdd-frameworks.html): another tool category in the same column.
-- [Units of delivery](workflows.html) and [Develop, Build and QA](develop-build-qa.html): where agents
+- [Spec-driven development frameworks](sdd-frameworks.html): another tool category in the same
+  column[^spec-kit].
+- [Workflows](workflows.html) and [Develop, Build and QA](develop-build-qa.html): where agents
   do their work.
-- [Measuring delivery](measurement.html): delivery frameworks, and where cost metrics are covered.
-- [Teams that run shared tooling](platform-team.html): the team type that offers tooling to delivery
-  teams as an internal product.
+- [Measurement](measurement.html): delivery frameworks, and where cost metrics are covered.
+- [Platform team](platform-team.html): the team type that offers tooling to delivery
+  teams as an internal product[^team-topologies-key-concepts].
 - [CI runner and change host](ci-runner-and-change-host.html): where an agent's change is built,
   checked and held for review.
 - Terminology: [harness](glossary.html#harness) and

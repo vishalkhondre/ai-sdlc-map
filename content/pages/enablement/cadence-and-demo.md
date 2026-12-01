@@ -6,7 +6,7 @@ map_box: "Planning-cycle cadence, integrated demo, Inspect & Adapt"
 title: Cadence and the integrated demo
 summary: What cadence and synchronisation mean in SAFe, how the Scrum Guide and the Kanban Guide treat the rhythm of work, how a team's Sprint Review differs from SAFe's System Demo, and what the sources leave to each organisation about how often a checkpoint above team level runs.
 key_terms: [ai-sdlc, planning-interval, pi-planning, system-demo, inspect-and-adapt, definition-of-done]
-sources: [safe-cadence-synchronize, safe-framework, safe-iterations, safe-pi-planning, safe-system-demo, safe-glossary, safe-inspect-and-adapt, safe-team-kanban, scrum-guide-2020, kanban-guide-2025]
+sources: [safe-cadence-synchronize, safe-framework, safe-iterations, safe-pi-planning, safe-system-demo, safe-glossary, safe-inspect-and-adapt, safe-team-kanban, scrum-guide-2020, kanban-guide-2025, oasis-soa-rm]
 related: [inspect-and-adapt, safe-reference-model, lifecycle-levels, release-readiness, definition-of-ready-and-done, scrum-and-kanban-teams]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -34,8 +34,8 @@ Agile teams proceed confidently despite the inherent uncertainty", and cadence "
 everything that can be routine".[^safe-cadence-synchronize] SAFe adds that cadence-based planning
 "limits variability to a single interval". Its principle page opens with a line from Don Reinertsen's
 *The Principles of Product Development Flow*, "Cadence and synchronization limit the accumulation of
-variance", and thanks Reinertsen for his principles of product development
-flow.[^safe-cadence-synchronize] This page credits Reinertsen as SAFe quotes him and does not
+variance", and credits Reinertsen's principles of product development flow with
+explaining why cadence and synchronisation matter.[^safe-cadence-synchronize] This page credits Reinertsen as SAFe quotes him and does not
 cite the book itself.
 
 The Scrum Guide gives its own reason in one phrase: Sprints are "fixed length events of one month or
@@ -75,7 +75,7 @@ and "A new Sprint starts immediately after the conclusion of the previous Sprint
 The Guide sets an upper bound only. The Sprint is the container for the Guide's other events,
 including the Sprint Review and the Sprint Retrospective.[^scrum-guide-2020]
 
-The Kanban Guide by Daniel Vacanti and John Coleman fixes no cadence. It describes reviewing the
+The Kanban Guide by John Coleman and Daniel Vacanti fixes no cadence. It describes reviewing the
 active items regularly as "a common practice" for Kanban system members, and says "This review can
 occur continuously, at regular intervals, or through a combination of both." Reviewing the system's
 Definition of Workflow, its members' explicit shared statement of how work flows, "from time to time"
@@ -126,18 +126,20 @@ checkpoint above team level beyond SAFe's starting point, so the choice is the o
 
 On fitting team cadences, SAFe's answer is synchronisation: every team on a train shares one
 iteration and PI cadence,[^safe-iterations] SAFe Team Kanban teams included,[^safe-team-kanban] so the
-end of a PI is also the end of every team's iteration. As recommended practice, which no public
-source states, this site places a checkpoint above team level at the end of a planning cycle and
-directly after the integrated demo, so that it reviews what the demo has just shown, the same order
-SAFe uses for its own event.[^safe-inspect-and-adapt] What the checkpoint inspects, who decides and
+end of a PI is also the end of every team's iteration. As recommended practice, this site places a
+checkpoint above team level at the end of a planning cycle and directly after the integrated demo,
+so that it reviews what the demo has just shown. SAFe orders its own Inspect and Adapt the same way,
+with the PI System Demo as its first part;[^safe-inspect-and-adapt] no public source states the
+placement as general practice beyond SAFe. What the checkpoint inspects, who decides and
 what it may change are on the [checkpoint's own page](inspect-and-adapt.html).
 
 ## Where it sits on the map
 
 The box "Planning-cycle cadence, integrated demo, Inspect & Adapt" sits in the enablement band, which
-covers what makes delivery possible, under its operating model. The first two parts of the label
-open this page at [Cadence](#cadence) and [Demo](#demo); the third opens the lifecycle band's
-[Inspect and Adapt](inspect-and-adapt.html) page. The lifecycle band draws the same rhythm at the
+holds the tools, people and the operating model that agent-assisted delivery relies on, under its
+operating model. The box opens this page, which covers [Cadence](#cadence) and [Demo](#demo);
+Inspect & Adapt has its own page in the lifecycle band,
+[Inspect and Adapt](inspect-and-adapt.html). The lifecycle band draws the same rhythm at the
 train level, where a planning cycle and an integrated demo appear (see
 [Train](lifecycle-levels.html#train)), and draws the Inspect & Adapt line beneath the phase spine. On
 the other side, the release decision that the demo lines up with loosely is
@@ -162,13 +164,13 @@ shown is the [Definition of Done](definition-of-ready-and-done.html#definition-o
 
 - [Inspect and Adapt](inspect-and-adapt.html): the checkpoint this page's timing question serves,
   what it inspects and what it may change.
-- [How SAFe's events line up with this site](safe-reference-model.html#events-and-cadence): SAFe's
-  events set against the pages of this site.
-- [Portfolio, train and team](lifecycle-levels.html): the three levels at which planning cycles,
+- [SAFe reference model](safe-reference-model.html#events-and-cadence): SAFe's
+  events set against the pages of this site[^oasis-soa-rm].
+- [Lifecycle levels: portfolio, train and team](lifecycle-levels.html): the three levels at which planning cycles,
   iterations and demos sit.
 - [Release readiness](release-readiness.html): the release decision the integrated demo lines up with
   loosely.
-- [Definition of Ready and Done](definition-of-ready-and-done.html): the quality bar that decides what
+- [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): the quality bar that decides what
   a review may show.
 - [Scrum and Kanban teams on a train](scrum-and-kanban-teams.html): the teams whose iterations and
   flow of work the cadence spans.
@@ -185,6 +187,6 @@ shown is the [Definition of Done](definition-of-ready-and-done.html#definition-o
   Glossary[^safe-glossary], all from Scaled Agile, Inc.
 - The Sprint, the Sprint Review, the Sprint Retrospective and the Definition of Done: the 2020 Scrum
   Guide by Ken Schwaber and Jeff Sutherland[^scrum-guide-2020].
-- Cadence in a Kanban system: the Kanban Guide by Daniel Vacanti and John Coleman[^kanban-guide-2025].
-- This site's recommended practice, which no public source states: holding a checkpoint above team
+- Cadence in a Kanban system: the Kanban Guide by John Coleman and Daniel Vacanti[^kanban-guide-2025].
+- This site's recommended practice, which no public source states as general practice: holding a checkpoint above team
   level at the end of a planning cycle, directly after the integrated demo.

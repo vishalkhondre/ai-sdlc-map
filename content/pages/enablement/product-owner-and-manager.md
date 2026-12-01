@@ -6,7 +6,7 @@ map_box: "Product owner and product manager"
 title: Product owner and product manager
 summary: The Product Owner accountability as the 2020 Scrum Guide states it and product management as SAFe and product-management writers describe it, side by side and each credited, with where the two meet, where they differ, and where the role appears when agents write backlog items and specifications.
 key_terms: [ai-sdlc, product-owner, agile-release-train, definition-of-done, specification-readiness, definition-of-ready, export-example]
-sources: [scrum-guide-2020, safe-product-owner, safe-product-management, safe-art, safe5-product-owner, safe-cdp, istqb-acceptance-criteria, svpg-four-big-risks, svpg-pm-vs-po, scrumorg-po-vs-pm, safe-ai-native-teams]
+sources: [scrum-guide-2020, safe-product-owner, safe-product-management, safe-art, safe5-product-owner, safe-cdp, istqb-acceptance-criteria, svpg-four-big-risks, svpg-pm-vs-po, scrumorg-po-vs-pm, safe-ai-native-teams, spec-kit, oasis-soa-rm, nist-800-53]
 related: [specification, spec-readiness, idea, intake-and-triage, definition-of-ready-and-done, lifecycle-levels, safe-reference-model, rule-registry, workflows, software-factory, skills-and-evals, separation-of-duties-and-approval, sdd-frameworks, scrum-and-kanban-teams]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -99,7 +99,7 @@ login, and this page draws nothing from them.
 
 An earlier edition of the framework, SAFe 5, lists accepting stories among the Product Owner's work on
 the team backlog: "The PO works with the team to agree on accepted story completion", with reference to
-acceptance criteria[^istqb-acceptance-criteria], acceptance tests and the Definition of Done[^safe5-product-owner]. The readable
+acceptance criteria, acceptance tests and the Definition of Done[^safe5-product-owner][^istqb-acceptance-criteria]. The readable
 part of the current SAFe page does not repeat it[^safe-product-owner]. The 2020 Scrum Guide has no
 acceptance step at all: an item is done when it meets the
 [Definition of Done](glossary.html#definition-of-done), and the Sprint Review exists "to inspect the
@@ -112,8 +112,8 @@ Product Management "is responsible for leading product strategy, vision, and roa
 ART"[^safe-product-management], the Agile Release Train, which SAFe defines as "a long-lived team of
 Agile teams that incrementally develops, delivers, and often operates one or more solutions in a
 development value stream"[^safe-art]. Product Managers "manage and prioritize the ART backlog,
-collaborate with cross-functional teams, and leverage the continuous delivery pipeline[^safe-cdp] to release value
-in response to market needs". They "get insights from Agile Teams" to "make strategic decisions about
+collaborate with cross-functional teams, and leverage the continuous delivery pipeline to release value
+in response to market needs"; SAFe describes that pipeline on a page of its own[^safe-cdp]. They "get insights from Agile Teams" to "make strategic decisions about
 the product", and "bridge the gap between customer desires, market trends, and organizational
 capabilities"[^safe-product-management].
 
@@ -153,7 +153,7 @@ risk, of no clear owner or of customer needs drifting apart from delivery[^svpg-
 
 None of the sources read for this page divides decision rights between the two titles or sets an
 approval chain between them, and this site sets none. That is for each organisation to define, as the
-controls on [Change approval](separation-of-duties-and-approval.html#what-the-controls-leave-to-the-organisation)
+controls on [Separation of duties and change approval](separation-of-duties-and-approval.html#what-the-controls-leave-to-the-organisation)[^nist-800-53]
 ask of decision rights generally.
 
 ### Backlog items and specifications written by agents
@@ -179,8 +179,8 @@ rule, one of the evaluation cases on [Skills with evals](skills-and-evals.html).
 ## Where it sits on the map
 
 The box "Product owner and product manager" sits in the "People & roles" column of the enablement
-band, band 4, which holds the tools, people and operating model that agent-assisted delivery relies
-on. The role appears in the flow in the lifecycle band: in the [Specification](specification.html#roles)
+band, band 4, which holds the tools, people and the operating model that agent-assisted delivery
+relies on. The role appears in the flow in the lifecycle band: in the [Specification](specification.html#roles)
 phase, whose Roles section names the product owner, and in the
 [Specification readiness](spec-readiness.html) workflow, whose decider is named in catalog row
 [W04](workflow-catalog.html#W04). Before that, the [Idea](idea.html) phase and the
@@ -219,15 +219,15 @@ which an agent proposes and a named person decides.
   the backlog, and the Scrum Guide's sentence on delegation.
 - [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): readiness and
   completion criteria.
-- [Lifecycle levels](lifecycle-levels.html) and [SAFe mapped to this site](safe-reference-model.html): the
-  team, train and portfolio levels.
+- [Lifecycle levels: portfolio, train and team](lifecycle-levels.html) and [SAFe reference model](safe-reference-model.html): the
+  team, train and portfolio levels[^oasis-soa-rm].
 - [Rule registry](rule-registry.html) and [Workflows](workflows.html): rule owners, and the unit in
   which an agent proposes and a person decides.
 - [Software factory](software-factory.html) and [Skills with evals](skills-and-evals.html): the
   running example across workflows and the agent that stops on an open question.
-- [Change approval](separation-of-duties-and-approval.html): why decision
+- [Separation of duties and change approval](separation-of-duties-and-approval.html): why decision
   rights between titles are left to each organisation.
-- [Spec-driven frameworks](sdd-frameworks.html) and
+- [Spec-driven development frameworks](sdd-frameworks.html)[^spec-kit] and
   [Scrum and Kanban teams on a train](scrum-and-kanban-teams.html): toolkits that structure the
   specifications coding agents work from, and the teams and backlogs a product owner works with.
 - Terminology: [Product owner](glossary.html#product-owner),

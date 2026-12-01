@@ -954,8 +954,8 @@
   definition: >-
     In the ISTQB glossary, a source to determine an expected result; "oracle" alone is a synonym.
     Barr, Harman, McMinn, Shahbaz and Yoo call the challenge of telling correct behaviour apart from
-    potentially incorrect behaviour the test oracle problem. A test an agent writes by recording what
-    the code does takes that code as its oracle.
+    potentially incorrect behaviour the test oracle problem. On this site's reading, a test an agent
+    writes by recording what the code does takes that code as its oracle.
   match: ["test oracle", "oracle problem"]
 
 - id: automation-complacency

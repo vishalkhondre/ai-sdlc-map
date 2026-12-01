@@ -6,7 +6,7 @@ map_box: "Work tracking & knowledge base"
 title: Work tracking and knowledge base
 summary: What work tracking and a team knowledge base are for, as the Kanban Guide, the Scrum Guide and published documentation practice describe them, what a coding agent reads from each, and what goes wrong when either falls out of date.
 key_terms: [ai-sdlc, knowledge-base, docs-as-code, rule-registry]
-sources: [kanban-guide-2025, scrum-guide-2020, swe-book-documentation, wtd-docs-as-code, anthropic-context-engineering, bockeler-context]
+sources: [kanban-guide-2025, scrum-guide-2020, swe-book-documentation, wtd-docs-as-code, anthropic-context-engineering, bockeler-context, bockeler-harness]
 related: [traceability-spine, harness-engineering, rule-registry, adapters, intake-and-triage, idea, evidence-schema, scrum-and-kanban-teams, coding-agents-and-models]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -133,8 +133,8 @@ traced back to it is set out on
 
 ## Where it sits on the map
 
-The box "Work tracking & knowledge base" sits in the enablement band, which covers what makes the rest
-of the map possible, in its operating-model column. In the lifecycle band, the identifiers a tracker
+The box "Work tracking & knowledge base" sits in the enablement band, which holds the tools, people
+and the operating model that agent-assisted delivery relies on, in its operating-model column. In the lifecycle band, the identifiers a tracker
 issues are read along [the chain from requirement to incident](traceability-spine.html), and work
 enters the tracker through [Intake and triage](intake-and-triage.html). In the core band, the
 Engineering Kit reaches a team's tracker through one of
@@ -167,10 +167,10 @@ records each workflow run leaves, described under [Evidence schema](evidence-sch
 
 ## Related
 
-- [Linking work from requirement to incident](traceability-spine.html): how work-item identifiers
+- [Traceability spine](traceability-spine.html): how work-item identifiers
   link specifications, changes and incidents.
-- [Designing an agent's context and controls](harness-engineering.html): what an agent reads and
-  what checks its output.
+- [Harness engineering](harness-engineering.html): what an agent reads and
+  what checks its output[^bockeler-harness].
 - [Rule registry](rule-registry.html): where rules are kept, separately from the knowledge base.
 - [Adapters](adapters.html): how the Engineering Kit connects to a team's tracker.
 - [Idea](idea.html) and [Intake and triage](intake-and-triage.html): how work enters the backlog and

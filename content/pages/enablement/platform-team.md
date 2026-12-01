@@ -6,7 +6,7 @@ map_box: "Platform team"
 title: Platform team
 summary: The Team Topologies team type that offers an internal platform as a product to the teams that deliver software, so that they carry less cognitive load, how it works with those teams, and what DORA's research reports about platforms, with its caveats.
 key_terms: [ai-sdlc, platform-team, interaction-mode, engineering-kit]
-sources: [team-topologies-key-concepts, team-topologies-platform-engineering, fowler-team-topologies, cncf-platforms, dora-platform-engineering, team-topologies-tvp, tw-incremental-developer-platform]
+sources: [team-topologies-key-concepts, team-topologies-platform-engineering, fowler-team-topologies, cncf-platforms, dora-platform-engineering, team-topologies-tvp, tw-incremental-developer-platform, bockeler-harness]
 related: [engineering-kit, software-factory, adapters, harness-engineering, workflows, coding-agents-and-models, ci-runner-and-change-host]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -39,7 +39,7 @@ goal[^cncf-platforms]. Where no team owns the shared tooling, each delivery team
 beside its own product, and that is the load the team type exists to take away.
 
 Platform quality also bears on AI tools in delivery. DORA's capability page on platform
-engineering reports, from its 2025 research, that where platform quality is high, the effect of AI
+engineering reports that where platform quality is high, the effect of AI
 adoption on organisational performance becomes strong and positive, and where platform quality is low,
 the effect is negligible[^dora-platform-engineering]. The finding concerns the quality of the platform,
 not the existence of a team with that name, and this page draws no figure from it.
@@ -114,14 +114,14 @@ any single number[^dora-platform-engineering].
 
 ## Where it sits on the map
 
-The box "Platform team" sits in the enablement band, which covers what makes delivery possible, in
-its "People & roles" column. Its counterpart in the core band, the band that does the work, is the
+The box "Platform team" sits in the enablement band, which holds the tools, people and the
+operating model that agent-assisted delivery relies on, in its "People & roles" column. Its counterpart in the core band, the band that does the work, is the
 Engineering Kit box. This site reads the [Engineering Kit](engineering-kit.html) as one product a
 platform team can offer to the teams it serves in X-as-a-Service mode; that reading is the site's own,
 not a claim made by *Team Topologies* or any other source. What the kit holds and how it is versioned is
 set out on that page, and how a project adopts a new release of it is the catalog row
 [W34](workflow-catalog.html#W34) and [Upgrading a project](engineering-kit.html#upgrading-a-project).
-Around the kit sit the [discipline of designing an agent's working environment](harness-engineering.html),
+Around the kit sit the [discipline of designing an agent's working environment](harness-engineering.html)[^bockeler-harness],
 the [bindings from the kit to each team's tools](adapters.html) and the
 [delivery units that draw on the kit](workflows.html).
 
@@ -154,14 +154,17 @@ the [bindings from the kit to each team's tools](adapters.html) and the
   project.
 - [Software factory](software-factory.html): the operating state that shared tooling supports, and
   this site's use of the thinnest viable platform.
-- [Designing an agent's working environment](harness-engineering.html): the discipline that decides
+- [Harness engineering](harness-engineering.html): the discipline that decides
   what shared tooling for coding agents contains.
-- [Binding the kit to a team's tools](adapters.html): how shared tooling stays independent of
+- [Adapters](adapters.html): how shared tooling stays independent of
   particular tools.
-- [Delivery units in the core band](workflows.html): the units of work that draw on shared tooling.
+- [Workflows](workflows.html): the units of work in the core band that draw on shared tooling.
 - [Coding agents and model providers](coding-agents-and-models.html) and
   [CI runner and change host](ci-runner-and-change-host.html): the agent, build and change tools in
   the same band of the map.
+- Terminology: [Platform team](glossary.html#platform-team),
+  [Interaction mode](glossary.html#interaction-mode) and
+  [Engineering Kit](glossary.html#engineering-kit).
 
 ## Sources
 

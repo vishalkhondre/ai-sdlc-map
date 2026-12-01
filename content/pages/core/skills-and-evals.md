@@ -6,7 +6,7 @@ map_box: Engineering Kit · skills with evals
 title: Skills with evals
 summary: A skill is packaged guidance a coding agent loads when a task calls for it; because it shapes behaviour without guaranteeing it, it ships with a record of scenario evaluations rather than on one passing run.
 key_terms: [skill, review-skill, harness-evaluation, llm-as-a-judge, guides-and-sensors, two-kinds-of-machinery, harness, rule-registry, validator, feedback-path, independent-basis, engineering-kit, export-example]
-sources: [bockeler-harness, bockeler-sensors, bockeler-context, anthropic-agent-skills, github-agent-skills, claude-skill-practices, anthropic-agent-evals, agentskills-evaluating, openai-eval-skills, yao-tau-bench, ouyang-nondeterminism, zheng-llm-judge, husain-evals]
+sources: [bockeler-harness, bockeler-sensors, bockeler-context, anthropic-agent-skills, github-agent-skills, claude-skill-practices, anthropic-agent-evals, agentskills-evaluating, openai-eval-skills, yao-tau-bench, ouyang-nondeterminism, zheng-llm-judge, husain-evals, parasuraman-manzey-2010]
 related: [validators, rule-registry, engineering-kit, harness-engineering, evidence-schema, workflows, qa-role, automation-bias-and-deskilling]
 review_record: content/reviews/1.4.0-core.md
 ---
@@ -194,9 +194,9 @@ and a failure in production becomes a new eval case.[^bockeler-harness]
   the two kinds of control.
 - [Evidence schema](evidence-schema.html): the fixed shape of what a run records.
 - [Workflows](workflows.html): where skills and the review skill are used in delivery.
-- [Testers and QA](qa-role.html) and [Over-reliance on automation in review](automation-bias-and-deskilling.html):
+- [Testers and QA](qa-role.html) and [Automation bias and deskilling](automation-bias-and-deskilling.html):
   how far tests written by an agent can be trusted, and what research reports about relying on
-  automated output and losing skill under automation.
+  automated output and losing skill under automation[^parasuraman-manzey-2010].
 - [Terminology](glossary.html#skill) and the [workflow catalog](workflow-catalog.html).
 
 ## Sources

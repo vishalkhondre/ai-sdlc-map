@@ -117,10 +117,10 @@ public repositories. Over seven months, approval rose while inline comments fell
 longer. The authors read this as most consistent with habituation under workload, and state that
 causality cannot be established from their observational data[^yu-habituation-2026]. No
 peer-reviewed study of complacency or automation bias among reviewers of agent-written code was
-found. Connecting the preprint's pattern to Parasuraman and Manzey's effects is the preprint authors'
-reading, not a tested result.
+found. Connecting the preprint's pattern to Parasuraman and Manzey's effects is this page's analogy,
+not a tested result; the preprint does not make that link.
 
-### Findings and recommended practice
+### What the findings cover
 
 The findings on this page are the study results above, each with its population: operators of
 automated aids, airline pilots in a simulator, knowledge workers surveyed about their own thinking,
@@ -129,8 +129,8 @@ tested an intervention in software review.
 
 ## Where it sits on the map
 
-The box "Automation bias and deskilling in review" sits in the enablement band, which covers what
-makes the work possible, in its "People & roles" column. The effects it describes act on people
+The box "Automation bias and deskilling in review" sits in the enablement band, which holds the
+tools, people and the operating model that agent-assisted delivery relies on, in its "People & roles" column. The effects it describes act on people
 elsewhere on the map: the people step of every workflow in the core band, described on
 [Workflows](workflows.html#the-three-roles-agent-checks-and-people); the merge decision in the
 lifecycle band, on [Pull-request verification](pull-request-verification.html) and
@@ -159,13 +159,15 @@ delivery, and the hand-off to metric-level detail, belong to the assurance band'
 - [Pull-request verification](pull-request-verification.html): the merge decision a named reviewer
   takes on an agent's change.
 - [Develop, Build and QA](develop-build-qa.html): the phases that end in that decision.
-- [Pitfalls of running connected workflows](software-factory.html#pitfalls): the short account of
+- [Software factory](software-factory.html#pitfalls): its pitfalls give the short account of
   skill loss in a delivery operation that depends on human judgment.
 - [Skills with evals](skills-and-evals.html): guidance packaged for agents and how it is evaluated.
 - [Testers and QA](qa-role.html) and [Engineers](engineer-role.html): the roles that test and review
   an agent's work.
 - [Measurement](measurement.html): public frameworks for delivery measures, using them without gaming,
   and the hand-off to metric-level detail.
+- Terminology: [automation complacency](glossary.html#automation-complacency),
+  [automation bias](glossary.html#automation-bias) and [skill erosion](glossary.html#skill-erosion).
 
 ## Sources
 

@@ -40,7 +40,8 @@ untrusted unless they come from a trusted server[^mcp-spec][^mcp-tools].
 
 The risk has a public name. OWASP calls it [excessive agency](glossary.html#excessive-agency): the
 vulnerability that enables damaging actions in response to unexpected, ambiguous or manipulated model
-output[^owasp-llm06-2025]. OWASP's root causes and mitigations are set out, as account questions, under
+output[^owasp-llm06-2025]. OWASP's root causes and mitigations are set out, as questions about the
+agent's account, under
 [what shifts with agents](agent-permissions.html#what-shifts-with-agents). OWASP's AI Agent Security
 Cheat Sheet counts tool abuse and privilege escalation, data exfiltration and excessive autonomy among
 the key risks for agents[^owasp-ai-agent-security-cs].
@@ -220,8 +221,8 @@ permission of the agent, and the page on agent permissions keeps the two apart
 
 ## Where it sits on the map
 
-The box "Tool access (MCP), sandboxes, permissions, secrets" sits in the enablement band, which covers
-what makes delivery possible, in its "Agent runtime & tools" column. The column's other boxes cover
+The box "Tool access (MCP), sandboxes, permissions, secrets" sits in the enablement band, which holds
+the tools, people and the operating model that agent-assisted delivery relies on, in its "Agent runtime & tools" column. The column's other boxes cover
 coding agents and model providers, spec-driven frameworks, and the continuous-integration runner and
 change host. In the core band, the page on
 [shaping the agent's environment](harness-engineering.html#computational-and-inferential-controls)
@@ -263,11 +264,11 @@ no more access than their job needs, as set out under
 
 - [Agent permissions and access review](agent-permissions.html): granting, reviewing and removing the
   access an agent's identity holds, and the evidence each step leaves.
-- [Shaping the agent's environment](harness-engineering.html#computational-and-inferential-controls):
+- [Harness engineering](harness-engineering.html#computational-and-inferential-controls):
   least privilege as a control that does not depend on the agent's obedience.
-- [Kit bindings to outside tools](adapters.html#where-it-sits-on-the-map): the machine identity each
+- [Adapters](adapters.html#where-it-sits-on-the-map): the machine identity each
   binding runs under.
-- [Units of delivery](workflows.html#the-three-roles-agent-checks-and-people): how each workflow grants
+- [Workflows](workflows.html#the-three-roles-agent-checks-and-people): how each workflow grants
   its agent only what its task needs.
 - [Evidence schema](evidence-schema.html#who-writes-each-field): which fields an agent's identity may
   write.

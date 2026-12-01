@@ -6,8 +6,8 @@ map_box: "Scrum / Kanban teams on a train"
 title: Scrum and Kanban teams on a train
 summary: What the Scrum Guide and the Kanban Guide each define for a team, how the two differ in how work enters, is limited and changes, how SAFe groups such teams into a train, and where agent-run work meets a team's backlog or board.
 key_terms: [ai-sdlc, product-owner, definition-of-done, agile-release-train, lifecycle-levels]
-sources: [scrum-guide-2020, kanban-guide-2025, safe-art, safe-glossary, safe-team-kanban, safe-iterations, safe-framework]
-related: [lifecycle-levels, safe-reference-model, definition-of-ready-and-done, intake-and-triage, idea, workflows, inspect-and-adapt, product-owner-and-manager, cadence-and-demo, work-tracking-and-knowledge-base]
+sources: [scrum-guide-2020, kanban-guide-2025, safe-art, safe-glossary, safe-team-kanban, safe-iterations, safe-framework, oasis-soa-rm, safe-inspect-and-adapt, nist-800-53]
+related: [lifecycle-levels, safe-reference-model, definition-of-ready-and-done, intake-and-triage, idea, workflows, inspect-and-adapt, product-owner-and-manager, cadence-and-demo, work-tracking-and-knowledge-base, separation-of-duties-and-approval]
 review_record: content/reviews/1.8.0-enablement.md
 ---
 
@@ -154,9 +154,11 @@ Guide makes the Product Owner accountable for that ordering[^scrum-guide-2020].
 
 ## Where it sits on the map
 
-The box "Scrum / Kanban teams on a train" sits in the enablement band, which covers what makes
-delivery possible, in its "Operating model" column. The column's other boxes cover cadence and
-demonstration, work tracking, and decision rights. On the lifecycle band, the box corresponds to the
+The box "Scrum / Kanban teams on a train" sits in the enablement band, which holds the tools,
+people and the operating model that agent-assisted delivery relies on, in its "Operating model"
+column. The column's other boxes are [Cadence and the integrated demo](cadence-and-demo.html),
+[Work tracking and knowledge base](work-tracking-and-knowledge-base.html) and
+[Separation of duties and change approval](separation-of-duties-and-approval.html)[^nist-800-53]. On the lifecycle band, the box corresponds to the
 train and team levels: a team's backlog and board are where team-level decisions are taken, and the
 train is where several teams' work is planned together. Agent-run workflows from the core band act
 on the items held there.
@@ -179,18 +181,21 @@ on the items held there.
 
 ## Related
 
-- [Portfolio, train and team](lifecycle-levels.html): the three altitudes of one lifecycle.
-- [Mapping SAFe to this site](safe-reference-model.html): SAFe's levels and events against the
-  site's lifecycle pages.
-- [Ready and done](definition-of-ready-and-done.html): what an item meets before work starts and when
-  it is finished.
-- [Taking on requests](intake-and-triage.html) and [the first phase](idea.html): how a request
+- [Lifecycle levels: portfolio, train and team](lifecycle-levels.html): the three altitudes of one
+  lifecycle.
+- [SAFe reference model](safe-reference-model.html): SAFe's levels and events against the
+  site's lifecycle pages[^oasis-soa-rm].
+- [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): what an item meets
+  before work starts and when it is finished.
+- [Intake and triage](intake-and-triage.html) and [Idea](idea.html): how a request
   becomes an item on the backlog.
-- [Delivery workflows](workflows.html): how an agent-run decision is defined and who decides in it.
-- [Product ownership with agents](product-owner-and-manager.html): the Product Owner and product
+- [Workflows](workflows.html): how an agent-run decision is defined and who decides in it.
+- [Product owner and product manager](product-owner-and-manager.html): the Product Owner and product
   management roles.
-- [The periodic evidence checkpoint](inspect-and-adapt.html): where delivery evidence is read and the
-  way of working is adjusted.
+- [Inspect and Adapt](inspect-and-adapt.html): the periodic evidence checkpoint, where delivery
+  evidence is read and the way of working is adjusted[^safe-inspect-and-adapt].
+- [Separation of duties and change approval](separation-of-duties-and-approval.html): what the
+  public controls ask about who holds which duties and how changes are approved.
 - [Cadence and the integrated demo](cadence-and-demo.html) and
   [Work tracking and knowledge base](work-tracking-and-knowledge-base.html): the rhythm a team's events
   keep, and where its backlog or board and its shared knowledge are held.

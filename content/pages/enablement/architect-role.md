@@ -5,8 +5,8 @@ band: enablement
 map_box: "Architects"
 title: Architects
 summary: What architecture work is in the literature that describes it, how significant decisions are found, taken and recorded, how architectural characteristics become checks a machine can run, and what changes when coding agents write much of the code.
-key_terms: [ai-sdlc, architecture-decision-record, fitness-function, rule-registry, consumer-driven-contract]
-sources: [fowler-who-needs-architect, fowler-architecture-guide, nygard-adr, fowler-adr-bliki, tw-radar-adr, harmel-law-advice-process, hohpe-architect-elevator-2015, hohpe-architect-elevator-2017, ford-ea-fitness-ch2, thoughtworks-radar-fitness, fitness-function, safe-system-architect, safe-art, robinson-cdc, davidson-decision-records-agents, bockeler-context, anthropic-context-engineering]
+key_terms: [architecture-decision-record, fitness-function, rule-registry, consumer-driven-contract]
+sources: [fowler-who-needs-architect, fowler-architecture-guide, nygard-adr, fowler-adr-bliki, tw-radar-adr, harmel-law-advice-process, hohpe-architect-elevator-2015, hohpe-architect-elevator-2017, ford-ea-fitness-ch2, thoughtworks-radar-fitness, fitness-function, safe-system-architect, safe-art, robinson-cdc, davidson-decision-records-agents, bockeler-context, anthropic-context-engineering, bockeler-harness, bockeler-sensors]
 related: [rule-registry, validators, design, design-conformance, delivery-templates, harness-engineering, engineering-kit, workflows, qa-role, engineer-role]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -84,11 +84,12 @@ division of decisions between architects and others.
 
 ### Riding the elevator
 
-Gregor Hohpe describes the architect as someone who rides an elevator between the engine room, where
-systems are built, and the penthouse, where company strategy is set. Architects translate strategy
-into technical decisions that support it and work closely with technical staff; their value lies
-in travelling the whole way, not in how high they go[^hohpe-architect-elevator-2015]. In his later account, it is the combination of technical acumen
-and organisational skill that makes modern architects valuable[^hohpe-architect-elevator-2017].
+Gregor Hohpe describes the architect as someone who rides an elevator between the board room and
+the engine room. Architects translate company strategy into technical decisions that support it and
+work closely with technical staff; their value is not measured by how high they
+travel[^hohpe-architect-elevator-2015]. In his later account the top floor is the penthouse, where
+strategy is defined, and it is the combination of technical acumen and organisational skill that
+makes modern architects valuable[^hohpe-architect-elevator-2017].
 
 ### Making characteristics checkable
 
@@ -140,8 +141,8 @@ it[^anthropic-context-engineering].
 
 ## Where it sits on the map
 
-The box "Architects" sits in the enablement band, which covers what makes AI-assisted delivery
-possible (tools, people and the operating model), in its "People & roles" column. The role's work
+The box "Architects" sits in the enablement band, which holds the tools, people and the operating
+model that agent-assisted delivery relies on, in its "People & roles" column. The role's work
 is used across the map. In the lifecycle band, it shapes the [Design](design.html) phase and the decision records that the
 [Design conformance](design-conformance.html) workflow checks a plan against. In the core band, a
 recorded decision that can be enforced becomes an entry in the [Rule registry](rule-registry.html)
@@ -177,9 +178,9 @@ and, where a program can test it, a [deterministic check](validators.html) in th
   are written and where a plan is checked against them.
 - [Delivery templates](delivery-templates.html): the template for an architecture decision record.
 - [Rule registry](rule-registry.html): how a recorded decision becomes an identified, enforced rule.
-- [Deterministic checks the kit runs](validators.html), including fitness functions for
-  architecture rules.
-- [Designing the agent's harness](harness-engineering.html): the guidance and checks around a coding agent.
+- [Validators](validators.html): the deterministic checks the kit runs, including fitness functions
+  for architecture rules[^bockeler-sensors].
+- [Harness engineering](harness-engineering.html): the guidance and checks around a coding agent[^bockeler-harness].
 - [Engineering Kit](engineering-kit.html): the package that carries the registry and those checks.
 - [Workflows](workflows.html): how agent tasks are bounded and who decides at each step.
 - [Testers and QA](qa-role.html) and [Engineers](engineer-role.html): the roles that build and test

@@ -6,7 +6,7 @@ map_box: Separation of duties and change approval
 title: Separation of duties and change approval
 summary: What the public controls on separation of duties, on approving changes and on restricting who may make them ask of an organisation, in their own terms, and what they leave the organisation to define for itself.
 key_terms: [ai-sdlc, separation-of-duties, change-control]
-sources: [nist-glossary-separation-of-duty, nist-800-53, nist-glossary-configuration-control, nist-800-128, tuvnord-iso27001-a53]
+sources: [nist-glossary-separation-of-duty, nist-800-53, nist-glossary-configuration-control, nist-800-128, tuvnord-iso27001-a53, safe-inspect-and-adapt]
 related: [change-controls-and-standards, agent-permissions, workflows, rule-registry, check-results-and-decisions, evidence-schema, release-readiness, inspect-and-adapt, operate, tool-access-and-isolation, ci-runner-and-change-host]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -56,9 +56,9 @@ for itself.[^nist-800-53]
 
 The base control has two parts.[^nist-800-53]
 
-- **a.** "Identify and document [Assignment: organization-defined duties of individuals]". The
-  object of the control is the duties of individuals: the organisation decides which duties are in
-  scope, identifies them and writes them down. The statement uses the organisation's own definition,
+- **a.** "Identify and document [Assignment: organization-defined duties of individuals requiring
+  separation]". The object of the control is the duties of individuals that require separation: the
+  organisation decides which duties need to be kept apart, identifies them and writes them down. The statement uses the organisation's own definition,
   not a list that NIST supplies.
 - **b.** "Define system access authorizations to support separation of duties." The separation is
   then carried by what the system allows each person to do. How access is granted to an agent's
@@ -69,8 +69,9 @@ How AC-5 applies when an agent produced the change is set out on
 
 ### ISO/IEC 27001: segregation of duties
 
-ISO/IEC 27001:2022, the ISO and IEC standard for information security management systems, has a
-control on segregation of duties in its Annex A, numbered A.5.3.[^tuvnord-iso27001-a53] The wording of
+ISO/IEC 27001, the ISO and IEC standard for information security management systems, has a
+control on segregation of duties in its Annex A, which a certification body's article numbers
+A.5.3.[^tuvnord-iso27001-a53] The wording of
 the control is published by ISO and is not restated here; the text of the edition an organisation is
 certified against is the authority on what it requires.
 
@@ -120,7 +121,7 @@ information need it.
 Read together, the statements set obligations and leave their content to the
 organisation:[^nist-800-53]
 
-- **AC-5:** which duties of individuals are identified and documented.
+- **AC-5:** which duties of individuals require separation, identified and documented.
 - **CM-3:** which types of change are configuration-controlled, how long records are kept, which
   element oversees change control and when it convenes, and, under CM-3(4), which security and
   privacy representatives sit on it.
@@ -140,7 +141,7 @@ row [W33](workflow-catalog.html#W33) and on
 ## Where it sits on the map
 
 The page covers the box "Separation of duties and change approval" in the Operating model column of
-the enablement band, band 4, which holds the tools, people and operating model that agent-assisted
+the enablement band, band 4, which holds the tools, people and the operating model that agent-assisted
 delivery relies on. Pages in other bands leave decision rights to this box: the core band's
 [Rule registry](rule-registry.html#entering-changing-and-retiring-rules) for who may grant an
 exception, the assurance band's [Check results and decisions](check-results-and-decisions.html) for
@@ -175,12 +176,12 @@ and [Release readiness](release-readiness.html) reads those records rather than 
 ## Related
 
 - Assurance: [Change controls and standards](change-controls-and-standards.html),
-  [Agent permissions](agent-permissions.html) and
+  [Agent permissions and access review](agent-permissions.html) and
   [Check results and decisions](check-results-and-decisions.html).
 - Core: [Workflows](workflows.html#the-three-roles-agent-checks-and-people),
   [Rule registry](rule-registry.html) and [Evidence schema](evidence-schema.html).
-- Lifecycle: [Release readiness](release-readiness.html), [Operate](operate.html) and the
-  [periodic evidence checkpoint](inspect-and-adapt.html).
+- Lifecycle: [Release readiness](release-readiness.html), [Operate](operate.html) and
+  [Inspect and Adapt](inspect-and-adapt.html)[^safe-inspect-and-adapt], the periodic evidence checkpoint.
 - Enablement: [Tool access and isolation](tool-access-and-isolation.html) and
   [CI runner and change host](ci-runner-and-change-host.html): what bounds an agent's access at run
   time, and where required checks and review hold a change.
@@ -197,7 +198,7 @@ and [Release readiness](release-readiness.html) reads those records rather than 
   release 5.2.0.[^nist-800-53] The discussion text NIST publishes with each control is not drawn on.
 - Configuration control and security impact analysis before implementation: the NIST glossary's SP
   800-53 Rev. 5 definition[^nist-glossary-configuration-control] and NIST SP 800-128.[^nist-800-128]
-- The existence and number of the ISO/IEC 27001:2022 Annex A control on segregation of duties: a
+- The existence and number of the ISO/IEC 27001 Annex A control on segregation of duties: a
   certification body's article on that control.[^tuvnord-iso27001-a53] The page does not restate the
   ISO wording.
 - Reading the controls for what they leave to the organisation, and the signs given for each pitfall,
