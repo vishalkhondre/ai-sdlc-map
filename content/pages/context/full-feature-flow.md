@@ -26,7 +26,7 @@ change are each described by how they differ from it.
 
 The nearest public definition comes from the Scaled Agile Framework (SAFe), published by Scaled
 Agile, Inc., which defines a feature as "solution functionality that delivers business value,
-fulfills a stakeholder need", sized for one train to deliver within one planning
+fulfills a stakeholder need", sized for one train (a team of agile teams) to deliver within one planning
 cycle. In SAFe, teams then split features into stories that are implemented, integrated, tested and
 demonstrated[^safe-features], and a feature sits between larger items (epics and capabilities) and
 smaller ones (stories)[^safe-story]. The flow is not limited to behaviour users see. SAFe has

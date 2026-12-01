@@ -98,7 +98,7 @@ discipline "is especially important when using AI coding assistants"[^dora-small
 ## Gates that move
 
 Each item names a kind of gate and where it moves against the
-[full-feature default](full-feature-flow.html#gates-that-move). None is a fixed set that every
+[full feature flow, the default](full-feature-flow.html#gates-that-move). None is a fixed set that every
 greenfield project must pass.
 
 - **Recording existing behaviour drops out.** Characterisation tests record what existing code

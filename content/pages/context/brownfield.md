@@ -24,8 +24,7 @@ parts a change will touch.
 What sets this work apart is that the change has to respect behaviour nobody has stated. Michael
 Feathers puts it this way: "When a system goes into production, in a way, it becomes its own
 specification."[^feathers-characterization-testing] Users also come to rely on behaviour that was never
-promised. Hyrum's law, as Titus Winters states it in *Software Engineering at Google* and named after
-Hyrum Wright, one of the book's curators, holds that with enough users of an interface, every observable behaviour of a system will be depended
+promised. Hyrum's law, as Titus Winters states it in *Software Engineering at Google*, holds that with enough users of an interface, every observable behaviour of a system will be depended
 on by somebody, whatever its contract says[^swe-book-hyrums-law]. Feathers' book *Working Effectively
 with Legacy Code* is about this situation: its publisher describes it as handling legacy code without
 rewriting it all, with tests that keep developers from changing the application

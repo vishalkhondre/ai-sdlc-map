@@ -62,8 +62,7 @@ forget' can cost you reputation"[^swe-google-dependency-management].
 ### Behaviour nobody promised
 
 A declared interface is not the whole of what consumers rely on. The book's first chapter states
-[Hyrum's law](glossary.html#hyrums-law), named after Hyrum Wright, author of the book's chapter on
-deprecation[^swe-google-deprecation]: "With a sufficient number of users
+[Hyrum's law](glossary.html#hyrums-law)[^swe-google-deprecation]: "With a sufficient number of users
 of an API, it does not matter what you promise in the contract: all observable behaviors of your system
 will be depended on by somebody."[^swe-book-hyrums-law] A change that keeps every documented promise can
 therefore still break a consumer that relied on something observable but undocumented.

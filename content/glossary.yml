@@ -1277,8 +1277,7 @@
   source: swe-book-hyrums-law
   also: [swe-google-deprecation]
   definition: >-
-    The observation, stated in Software Engineering at Google and named after Hyrum Wright, author of
-    that book's chapter on deprecation, that with
+    The observation, stated in Software Engineering at Google, that with
     a sufficient number of users of an interface, every observable behaviour of a system is depended on
     by somebody, whatever its contract promises. It explains why a change that keeps every documented
     promise can still break a consumer.

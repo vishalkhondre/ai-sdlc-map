@@ -79,7 +79,7 @@ changes that are implemented outside of the change control process"[^nist-800-12
 The default flow's gates are named by kind on
 [Full feature flow](full-feature-flow.html#gates-that-move); these are the ones that move here.
 
-**For a hotfix, the release itself moves**: it ships outside the planned release[^istqb-hotfix], by
+**For a hotfix, the release itself moves.** It ships outside the planned release[^istqb-hotfix], by
 the path described under What changes.
 
 **A reproducing test moves to the front**, written before the fix[^fowler-selftesting].
