@@ -399,3 +399,5 @@ Google SRE, FinOps, SPACE), which links to the public AI SDLC Metrics & KPIs Map
 shape stands in for the plan pull request D-037 required; the page and map change come to the author
 as one edition pull request after the library sweep and reviews. Rules out: a page per question or
 per metric family in this map.
+Applied in 1.7.1: the library check found the FinOps part close to the library, so the page covers
+DORA, SRE and SPACE only and cost is left to the Metrics & KPIs Map. The column keeps a second box that opens the page's hand-off section, so the page has two entry points on the map. The author confirms both in the 1.7.1 pull request and can ask for a FinOps section to be planned again.

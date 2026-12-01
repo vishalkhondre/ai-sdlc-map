@@ -900,3 +900,30 @@
     mitigations include narrowing the tools and permissions an agent holds and enforcing
     authorisation in downstream systems rather than in the model.
   match: ["excessive agency"]
+
+# Assurance, Measurement (1.7.1)
+
+- id: error-budget
+  term: Error budget
+  attribution: adopted
+  source: sre-book-embracing-risk
+  also: [deployverif-sre-book-slo]
+  definition: >-
+    From Google's Site Reliability Engineering book: the amount of unreliability a service may still
+    spend in a period, read as the gap between its service level objective and the performance
+    actually measured. The budget gives the people building a service and the people running it one shared
+    reason to balance change against reliability; when missed objectives use it up, releases are halted
+    for a time.
+  match: ["error budget", "error budgets"]
+
+
+- id: space-framework
+  term: SPACE framework
+  attribution: adopted
+  source: space-acm-queue
+  definition: >-
+    A framework for understanding developer productivity, published in ACM Queue in 2021 by
+    Nicole Forsgren, Margaret-Anne Storey and colleagues. It names five dimensions: satisfaction
+    and well-being; performance; activity; communication and collaboration; and efficiency and
+    flow. It holds that productivity cannot be captured by any single metric or dimension.
+  match: ["SPACE framework"]

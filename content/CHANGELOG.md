@@ -2,6 +2,16 @@
 
 Content edition history of The AI SDLC Map. Only reader-visible changes to the map, diagrams, catalog, terminology or references bump this version.
 
+## 1.7.1 — 2026-12-01
+
+The Assurance section's Measurement column.
+
+- New page in the assurance band: Measurement, on three public frameworks (DORA's software delivery performance metrics, Google SRE's service levels and error budgets, and SPACE), with a hand-off to the separate AI SDLC Metrics & KPIs Map for metric-level detail.
+- Map: the Measurement column's three bullets are replaced by two, "Public frameworks: DORA, SRE, SPACE" and "Metric detail: the Metrics & KPIs Map", both opening the new page; the column title opens it too.
+- Navigation and search: Measurement joins the Assurance section of the page menu, and release section 1.7 includes it.
+- Terminology: new entries for Error budget and SPACE framework; "error budget" is now linked to the glossary where it appears on other pages.
+- References: new entries for the SRE book's "Embracing Risk" chapter, "The SPACE of Developer Productivity" (ACM Queue, 2021) and the AI SDLC Metrics & KPIs Map.
+
 ## 1.7.0 — 2026-11-28
 
 The Assurance section, part one: what the evidence proves, to whom, and how it is controlled.
