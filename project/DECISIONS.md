@@ -380,3 +380,22 @@ each open question's recommendation is taken as the answer, including the band 1
 "Embedded and connected products" for the firmware/device box, and the full re-derivation of the
 adoption path (whose plan addendum still needs the author's approval before any adoption brief).
 Order: 1.6.2, then Assurance 1.7.0, Enablement 1.8.0, Context 1.9.0, Adoption 2.0.0.
+
+## D-037 · Edition 1.7.0 ships six Assurance pages; Measurement is re-planned
+Decided 2026-12-01 by the author ("Ship 6 pages, re-plan Measurement"), after the Measurement
+column's five pages reached the three-round library sweep cap because the column's set of measure
+families on the published map is itself close to the library. Edition 1.7.0 carries the six pages
+of the evidence, controls and policy columns. The Measurement column is re-derived from public
+sources (for example DORA, SPACE, ISTQB and FinOps) into a new plan with relabels as open questions,
+which the author approves before any page is written; it ships as a later edition. Rules out:
+publishing the held Measurement drafts, or reusing them as the base for the new pages.
+
+## D-038 · Measurement becomes one framework-led page that hands off to the Metrics & KPIs Map
+Decided 2026-12-01 by the author ("One page, hand off to KPIs map"), after the re-derived four-page
+Measurement plan also failed the library check (its question-led grouping matched the library). The
+Measurement column becomes a single box backed by one short page organised by public framework (DORA,
+Google SRE, FinOps, SPACE), which links to the public AI SDLC Metrics & KPIs Map
+(https://vishalkhondre.github.io/ai-sdlc-kpis-map/) for metric-level detail. The author's choice of
+shape stands in for the plan pull request D-037 required; the page and map change come to the author
+as one edition pull request after the library sweep and reviews. Rules out: a page per question or
+per metric family in this map.
