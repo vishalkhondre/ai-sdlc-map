@@ -89,8 +89,8 @@ are working notes or lasting records.
 ### Where a framework's output meets this site's pages
 
 The framework's prompts, context files and templates sit inside the harness, which Böckeler defines
-as everything in a coding agent except the model[^bockeler-harness]. No public source describes how a
-framework connects to a readiness decision or a chain of identifiers. The
+as everything in a coding agent except the model[^bockeler-harness]. No public source read for this page
+describes how a framework's documents connect to a chain of identifiers. The
 meeting points below come from this site's own pages, and the handling of each is this site's
 recommended practice.
 
@@ -175,7 +175,7 @@ those trials found, not fixed properties of every framework.
 - [Specification readiness](spec-readiness.html): the decision on whether planning can start from a
   specification.
 - [Definition of Ready and Definition of Done](definition-of-ready-and-done.html#definition-of-ready): the readiness
-  criteria a team applies[^scrum-guide-2020].
+  criteria a team applies, beside the Definition of Done from the Scrum Guide[^scrum-guide-2020].
 - [Delivery templates](delivery-templates.html): the fixed outlines for specifications, plans and
   other delivery documents.
 - [Rule registry](rule-registry.html): the single list of the rules a team relies on, each with a

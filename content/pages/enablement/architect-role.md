@@ -178,8 +178,8 @@ and, where a program can test it, a [deterministic check](validators.html) in th
   are written and where a plan is checked against them.
 - [Delivery templates](delivery-templates.html): the template for an architecture decision record.
 - [Rule registry](rule-registry.html): how a recorded decision becomes an identified, enforced rule.
-- [Validators](validators.html): the deterministic checks the kit runs, including fitness functions
-  for architecture rules[^bockeler-sensors].
+- [Validators](validators.html): the deterministic checks the kit runs, computational sensors in
+  Böckeler's terms[^bockeler-sensors], including fitness functions for architecture rules.
 - [Harness engineering](harness-engineering.html): the guidance and checks around a coding agent[^bockeler-harness].
 - [Engineering Kit](engineering-kit.html): the package that carries the registry and those checks.
 - [Workflows](workflows.html): how agent tasks are bounded and who decides at each step.

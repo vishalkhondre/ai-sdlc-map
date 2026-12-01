@@ -165,7 +165,7 @@ shown is the [Definition of Done](definition-of-ready-and-done.html#definition-o
 - [Inspect and Adapt](inspect-and-adapt.html): the checkpoint this page's timing question serves,
   what it inspects and what it may change.
 - [SAFe reference model](safe-reference-model.html#events-and-cadence): SAFe's
-  events set against the pages of this site[^oasis-soa-rm].
+  events set against the pages of this site, a reference model in OASIS's sense[^oasis-soa-rm].
 - [Lifecycle levels: portfolio, train and team](lifecycle-levels.html): the three levels at which planning cycles,
   iterations and demos sit.
 - [Release readiness](release-readiness.html): the release decision the integrated demo lines up with

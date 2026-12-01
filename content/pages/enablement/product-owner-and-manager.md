@@ -99,7 +99,7 @@ login, and this page draws nothing from them.
 
 An earlier edition of the framework, SAFe 5, lists accepting stories among the Product Owner's work on
 the team backlog: "The PO works with the team to agree on accepted story completion", with reference to
-acceptance criteria, acceptance tests and the Definition of Done[^safe5-product-owner][^istqb-acceptance-criteria]. The readable
+acceptance criteria[^istqb-acceptance-criteria], acceptance tests and the Definition of Done[^safe5-product-owner]. The readable
 part of the current SAFe page does not repeat it[^safe-product-owner]. The 2020 Scrum Guide has no
 acceptance step at all: an item is done when it meets the
 [Definition of Done](glossary.html#definition-of-done), and the Sprint Review exists "to inspect the
@@ -220,7 +220,7 @@ which an agent proposes and a named person decides.
 - [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): readiness and
   completion criteria.
 - [Lifecycle levels: portfolio, train and team](lifecycle-levels.html) and [SAFe reference model](safe-reference-model.html): the
-  team, train and portfolio levels[^oasis-soa-rm].
+  team, train and portfolio levels, and SAFe set against this site as a reference model in OASIS's sense[^oasis-soa-rm].
 - [Rule registry](rule-registry.html) and [Workflows](workflows.html): rule owners, and the unit in
   which an agent proposes and a person decides.
 - [Software factory](software-factory.html) and [Skills with evals](skills-and-evals.html): the

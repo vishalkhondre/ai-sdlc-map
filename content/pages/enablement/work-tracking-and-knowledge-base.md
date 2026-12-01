@@ -169,8 +169,8 @@ records each workflow run leaves, described under [Evidence schema](evidence-sch
 
 - [Traceability spine](traceability-spine.html): how work-item identifiers
   link specifications, changes and incidents.
-- [Harness engineering](harness-engineering.html): what an agent reads and
-  what checks its output[^bockeler-harness].
+- [Harness engineering](harness-engineering.html): the harness in Böckeler's sense[^bockeler-harness],
+  what an agent reads and what checks its output.
 - [Rule registry](rule-registry.html): where rules are kept, separately from the knowledge base.
 - [Adapters](adapters.html): how the Engineering Kit connects to a team's tracker.
 - [Idea](idea.html) and [Intake and triage](intake-and-triage.html): how work enters the backlog and

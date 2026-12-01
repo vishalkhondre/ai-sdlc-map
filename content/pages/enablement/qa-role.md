@@ -229,16 +229,16 @@ inputs to [Pull-request verification](pull-request-verification.html). In the co
 - [Pull-request verification](pull-request-verification.html): the decision that reads test results
   for one revision.
 - [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): readiness and done criteria, and
-  how agents change them[^scrum-guide-2020].
+  how agents change them, with the Definition of Done from the Scrum Guide[^scrum-guide-2020].
 - [Specification readiness](spec-readiness.html): the decision a tester's review of the
   specification feeds.
 - [Skills with evals](skills-and-evals.html): scenario evaluations for the kit's skills.
-- [Validators](validators.html) and [Workflows](workflows.html): checks and
-  how a run divides work between agents, checks and people[^bockeler-sensors].
+- [Validators](validators.html) and [Workflows](workflows.html): checks, which Böckeler calls computational sensors[^bockeler-sensors], and
+  how a run divides work between agents, checks and people.
 - [Engineers](engineer-role.html) and [Architects](architect-role.html): the roles that write the
   code under test and record the decisions it must keep.
 - [Automation bias and deskilling](automation-bias-and-deskilling.html): research on trusting
-  automated output, and how much of it reaches the review of an agent's work[^parasuraman-manzey-2010].
+  automated output[^parasuraman-manzey-2010], and how much of it reaches the review of an agent's work.
 - Terminology: [Test oracle](glossary.html#test-oracle),
   [Independent basis for verification](glossary.html#independent-basis),
   [Acceptance criteria](glossary.html#acceptance-criteria) and

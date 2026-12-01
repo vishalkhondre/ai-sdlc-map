@@ -6,7 +6,7 @@ map_box: "Engineers"
 title: Engineers
 summary: What the Scrum Guide makes Developers accountable for, what DORA's research and published studies of developers using AI assistants report about their work, with each study's design and population, and which questions that evidence leaves open.
 key_terms: [ai-sdlc, definition-of-done]
-sources: [scrum-guide-2020, dora-2024-report, dora-2025-announcement, dora-gen-ai-impact, dora-trust-in-ai, liang-ai-assistants-survey-2024, becker-early-2025-ai-2025, perry-2023, morris-humans-agents-loops, bockeler-harness, parasuraman-manzey-2010]
+sources: [scrum-guide-2020, dora-2024-report, dora-2025-announcement, dora-gen-ai-impact, dora-trust-in-ai, liang-ai-assistants-survey-2024, becker-early-2025-ai-2025, perry-2023, morris-humans-agents-loops, bockeler-harness, parasuraman-manzey-2010, bainbridge-ironies]
 related: [workflows, software-factory, develop-build-qa, pull-request-verification, definition-of-ready-and-done, harness-engineering, skills-and-evals, measurement, qa-role, architect-role, automation-bias-and-deskilling]
 review_record: content/reviews/1.8.0-enablement.md
 ---
@@ -164,7 +164,7 @@ are measured is covered in the assurance band, on [measuring delivery](measureme
 - [Testers and QA](qa-role.html) and [Architects](architect-role.html): the roles beside engineers in
   testing and in architecture decisions.
 - [Automation bias and deskilling](automation-bias-and-deskilling.html): what research reports
-  about reviewing automated output and losing skill under automation[^parasuraman-manzey-2010].
+  about reviewing automated output[^parasuraman-manzey-2010] and losing skill under automation[^bainbridge-ironies].
 - Terminology: [Definition of Done](glossary.html#definition-of-done).
 
 ## Sources
@@ -179,6 +179,8 @@ are measured is covered in the assurance band, on [measuring delivery](measureme
   2024)[^liang-ai-assistants-survey-2024]; Becker, Rush, Barnes and Rein's randomised controlled trial
   (arXiv preprint, 2025)[^becker-early-2025-ai-2025]; and Perry, Srivastava, Kumar and Boneh's
   user study on security[^perry-2023].
+- Automation bias and loss of skill under automation, credited in Related: Parasuraman and
+  Manzey[^parasuraman-manzey-2010]; Bainbridge[^bainbridge-ironies].
 - Working on the loop, as a practitioner's argument: Kief Morris on
   martinfowler.com[^morris-humans-agents-loops].
 - This site's recommended practice, which no public source states: the Definition of Done as the bar

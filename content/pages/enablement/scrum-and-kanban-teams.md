@@ -158,7 +158,8 @@ The box "Scrum / Kanban teams on a train" sits in the enablement band, which hol
 people and the operating model that agent-assisted delivery relies on, in its "Operating model"
 column. The column's other boxes are [Cadence and the integrated demo](cadence-and-demo.html),
 [Work tracking and knowledge base](work-tracking-and-knowledge-base.html) and
-[Separation of duties and change approval](separation-of-duties-and-approval.html)[^nist-800-53]. On the lifecycle band, the box corresponds to the
+[Separation of duties and change approval](separation-of-duties-and-approval.html), whose
+separation-of-duties control comes from NIST SP 800-53[^nist-800-53]. On the lifecycle band, the box corresponds to the
 train and team levels: a team's backlog and board are where team-level decisions are taken, and the
 train is where several teams' work is planned together. Agent-run workflows from the core band act
 on the items held there.
@@ -184,7 +185,7 @@ on the items held there.
 - [Lifecycle levels: portfolio, train and team](lifecycle-levels.html): the three altitudes of one
   lifecycle.
 - [SAFe reference model](safe-reference-model.html): SAFe's levels and events against the
-  site's lifecycle pages[^oasis-soa-rm].
+  site's lifecycle pages, a reference model in OASIS's sense[^oasis-soa-rm].
 - [Definition of Ready and Definition of Done](definition-of-ready-and-done.html): what an item meets
   before work starts and when it is finished.
 - [Intake and triage](intake-and-triage.html) and [Idea](idea.html): how a request

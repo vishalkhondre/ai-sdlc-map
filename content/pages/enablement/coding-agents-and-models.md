@@ -249,7 +249,7 @@ covered.
 - [Skills with evals](skills-and-evals.html): packaged instructions for agents and the tests that check
   them.
 - [Spec-driven development frameworks](sdd-frameworks.html): another tool category in the same
-  column[^spec-kit].
+  column, for a practice whose name this site credits to an open-source toolkit[^spec-kit].
 - [Workflows](workflows.html) and [Develop, Build and QA](develop-build-qa.html): where agents
   do their work.
 - [Measurement](measurement.html): delivery frameworks, and where cost metrics are covered.
