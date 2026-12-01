@@ -331,9 +331,8 @@ def page_map(links: dict[str, str] | None = None) -> str:
         "AI use policy: data sent to models, IP of generated code",
         "Agent permissions reviewed as privileged access"], "coral"))
     s.append(bullet_col(1120, y0, 420, h, "Measurement", [
-        "Baseline before changing anything",
-        "Flow metrics and DORA delivery metrics",
-        "Cost per change, including tokens and evals"], "coral"))
+        "Public frameworks: DORA, SRE, SPACE",
+        "Metric detail: the Metrics & KPIs Map"], "coral"))
 
     # ---------------- footer: adoption path
     fy = 1056

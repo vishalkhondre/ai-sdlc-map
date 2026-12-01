@@ -2092,3 +2092,34 @@ slsa-source-requirements:
   accessed: "2026-11-28"
   note: "Source-track requirements. Two-party review (Level 4): changes in protected branches must be agreed to by two or more trusted persons prior to submission; 'Final revision approved': the requirement applies to the final revision submitted, and changes made during review must be reviewed as well. Level 2: branch history is continuous, immutable and retained, and the source control system issues source provenance attestations for each new source revision, contemporaneously, as a credible, auditable record of changes. At Level 4 the uploader and reviewer must be two different trusted persons. Defines a trusted person as a human authorised by the organisation to propose and approve changes to the source. Lets an organisation grant a trusted robot a perpetual exception. Does not mention AI."
 
+# Assurance, Measurement (1.7.1)
+
+sre-book-embracing-risk:
+  title: "Embracing Risk"
+  author: "Marc Alvidrez (edited by Kavita Guliani); error budget section by Mark Roth (edited by Carmela Quinito)"
+  org: "Google, Site Reliability Engineering (first edition, O'Reilly Media), chapter 3; sre.google"
+  date: "chapter page footer: Copyright 2017 Google, Inc."
+  url: "https://sre.google/sre-book/embracing-risk/"
+  accessed: "2026-12-01"
+  note: "Describes forming an error budget: the difference between the SLO and measured uptime is the budget of unreliability remaining for the quarter; if SLO violations use up the budget, releases are temporarily halted; slowing or rolling back releases are named as gentler options near exhaustion. Says an error budget gives product development and SRE a common incentive and emphasises joint ownership. Gives no literal formula such as one minus the SLO."
+
+space-acm-queue:
+  title: "The SPACE of Developer Productivity"
+  author: "Nicole Forsgren, Margaret-Anne Storey, Chandra Maddila, Thomas Zimmermann, Brian Houck, and Jenna Butler"
+  org: "ACM Queue, vol. 19, no. 1"
+  date: "2021 (copyright 2021 printed; issue month not printed on the page)"
+  url: "https://queue.acm.org/detail.cfm?id=3454124"
+  accessed: "2026-12-01"
+  note: "Names five dimensions of developer productivity: satisfaction and well-being, performance, activity, communication and collaboration, and efficiency and flow. Says productivity cannot be reduced to a single dimension or metric; recommends capturing several metrics across multiple dimensions, at least three, with at least one perceptual measure such as survey data. Says activity metrics should never be used in isolation to reward or penalise developers, and recommends reporting only anonymised, aggregate results at team or group level."
+
+
+
+ai-sdlc-kpis-map:
+  title: "AI SDLC Metrics & KPIs Map"
+  author: "Vishal Khondre"
+  org: "vishalkhondre.github.io (a public site by this site's author)"
+  date: "not printed on the home page"
+  url: "https://vishalkhondre.github.io/ai-sdlc-kpis-map/"
+  accessed: "2026-12-01"
+  note: "Public reference on measuring software delivery with AI agents. Holds a home page with a map of metrics; a frameworks page ('Frameworks behind the metrics') with sections on DORA and SPACE; metric pages, among them pages titled 'Change failure rate' and 'Failed deployment recovery time'; a 'Delivery flow' page; a 'Developer experience' page; and a page titled 'How to show whether AI is making a difference'. It has no page on service level objectives or error budgets."
+

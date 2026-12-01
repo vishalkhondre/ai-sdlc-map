@@ -60,6 +60,10 @@ Evidence record on every run, fixed schema: "evidence-record.html"
 "SOC 2 change controls; domain standards as they apply": "change-controls-and-standards.html"
 "AI use policy: data sent to models, IP of generated code": "ai-use-policy.html"
 Agent permissions reviewed as privileged access: "agent-permissions.html"
+# Measurement (1.7.1, D-038): one page, which hands off to the Metrics & KPIs Map.
+MEASUREMENT: "measurement.html"
+"Public frameworks: DORA, SRE, SPACE": "measurement.html"
+"Metric detail: the Metrics & KPIs Map": "measurement.html#metric-level-detail"
 
 # Adoption path. "3  Feedback path proven" opens the harness engineering page's steering-loop
 # section, where the feedback path is defined (D-018, confirmed by the author).
