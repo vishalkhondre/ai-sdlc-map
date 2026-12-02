@@ -7,7 +7,7 @@ title: Design conformance
 summary: The workflow that decides, before code is written, whether a planned technical approach is consistent with the architecture decisions, principles and constraints already on record for the system, and leaves a record that verification, release and incident review read later.
 key_terms: [ai-sdlc, workflow, architecture-decision-record, fitness-function, consumer-driven-contract, rule-registry, project-configuration, evidence-record, could-not-run, failure-path, three-roles, export-example]
 sources: [nygard-adr, tw-radar-adr, threat-modeling-manifesto, owasp-threat-modeling-cs, nist-ssdf, bockeler-harness, ford-evolutionary-architectures, fitness-function, thoughtworks-radar-fitness, robinson-cdc, nist-glossary-least-privilege, safe-system-architect, dora-metrics, bockeler-sensors, fowler-contract-test]
-related: [design, spec-readiness, specification, pull-request-verification, release-readiness, incident-feedback, develop-build-qa, workflows, rule-registry, validators, engineering-kit, evidence-schema, harness-engineering]
+related: [design, spec-readiness, specification, pull-request-verification, release-readiness, incident-feedback, develop-build-qa, workflows, rule-registry, validators, engineering-kit, evidence-schema, harness-engineering, risk-tier]
 review_record: content/reviews/1.6.0-lifecycle.md
 ---
 
@@ -237,6 +237,8 @@ changes what the workflow checks.
   readers of the record.
 - [Design](design.html): the phase this workflow closes; [Specification](specification.html) and
   [Develop, Build and QA](develop-build-qa.html): the phases on either side.
+- [Risk tier](risk-tier.html): a risk tier as an organisation's own classification of a change by
+  the likelihood and impact of its failure, and why this site fixes no number of tiers.
 - Core: [Workflows](workflows.html), [Rule registry](rule-registry.html),
   [Validators](validators.html), [Engineering Kit](engineering-kit.html),
   [Evidence schema](evidence-schema.html) and [Harness engineering](harness-engineering.html).

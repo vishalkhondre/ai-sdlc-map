@@ -557,17 +557,19 @@ def routes() -> str:
     rows = [
         ("Understand", "What changes when agents do more of the delivery work, and the words for it.",
          [("glossary.html#ai-sdlc", "What the AI SDLC is", False), ("harness-engineering.html", "Harness engineering", False),
-          *pages("lifecycle-levels", "traceability-spine"),
+          *pages("lifecycle-levels", "traceability-spine", "risk-tier"),
           ("glossary.html", "Terminology and sources", False)]),
         ("Build the kit", "The engineering environment the agent works in: rules, checks, skills and evidence.",
          [("engineering-kit.html", "The Engineering Kit", False), ("rule-registry.html", "Rule registry", False),
           ("validators.html", "Validators", False), ("skills-and-evals.html", "Skills with evals", False),
-          ("evidence-schema.html", "Evidence schema", False), ("adapters.html", "Adapters", False)]),
+          ("evidence-schema.html", "Evidence schema", False), ("adapters.html", "Adapters", False),
+          *pages("tool-access-and-isolation", "ci-runner-and-change-host")]),
         ("Run a workflow", "One delivery decision end to end, with a trigger, checks, a human decision and evidence.",
          [("workflow-catalog.html", f"{len(CATALOG['workflows'])} workflows in the catalog", False), ("workflows.html", "What a workflow is", False),
           *pages("intake-and-triage", "spec-readiness", "design-conformance", "pull-request-verification", "deploy-verification", "release-readiness", "incident-feedback")]),
         ("Lead adoption", "What to build first, what to measure, and when to move on.",
-         [("#adoption", "The adoption path", False), ("software-factory.html", "The software factory", False)]),
+         [("#adoption", "The adoption path", False), ("software-factory.html", "The software factory", False),
+          *pages("separation-of-duties-and-approval", "product-owner-and-manager")]),
         ("Look it up", "Definitions, sources and the catalog as data.",
          [("glossary.html", "Terminology", False), ("references.html", "References", False),
           *pages("evidence-record", "check-results-and-decisions"),
@@ -602,7 +604,7 @@ def render_index() -> str:
 
 <section class="section" id="map">
 <div class="section-inner">
-<div class="section-head"><h2>The map</h2><p>Context sets the risk tier; the lifecycle says where the work runs; the core does the work; enablement makes it possible; assurance proves it. Underlined labels are links to where each is covered. To start by purpose, use the routes below the map.</p></div>
+<div class="section-head"><h2>The map</h2><p>Context informs the risk tier; the lifecycle says where the work runs; the core does the work; enablement makes it possible; assurance proves it. Underlined labels are links to where each is covered. To start by purpose, use the routes below the map.</p></div>
 {figure('ai-sdlc-map', 'The AI SDLC Map: five bands and the adoption path. Underlined labels are links to where each is covered.', None, 'clickable', linked_map())}
 <nav class="routes" aria-label="Start by purpose">{routes()}</nav>
 </div>

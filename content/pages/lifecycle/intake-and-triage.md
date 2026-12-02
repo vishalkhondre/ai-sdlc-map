@@ -7,7 +7,7 @@ title: Intake and triage
 summary: The workflow that decides whether an arriving request, report or lesson is taken on now, as it stands or broken into smaller items, with an agent's first reading offered as input and the decision recorded under a person's name.
 key_terms: [ai-sdlc, workflow, three-roles, risk-tier, evidence-record, evidence-handoff, could-not-run, failure-path, rule-registry, lifecycle-levels, export-example]
 sources: [scrum-guide-2020, intake-istqb-defect-management, dora-customer-feedback, nist-ssdf, dora-wip-limits, dora-ai-capabilities-intro, sre-book-being-on-call, dora-small-batches, dora-metrics]
-related: [idea, spec-readiness, incident-feedback, lifecycle-levels, traceability-spine, operate, workflows, rule-registry, evidence-schema]
+related: [idea, spec-readiness, incident-feedback, lifecycle-levels, traceability-spine, operate, workflows, rule-registry, evidence-schema, risk-tier]
 review_record: content/reviews/1.6.0-lifecycle.md
 ---
 
@@ -214,6 +214,8 @@ team may assign the workflow elsewhere as long as one person owns it.
 - [Traceability spine](traceability-spine.html): the chain from requirement to incident that starts
   with the items admitted here.
 - [Operate](operate.html): where a live incident goes instead of the backlog.
+- [Risk tier](risk-tier.html): a risk tier as an organisation's own classification of a change by
+  the likelihood and impact of its failure, and why this site fixes no number of tiers.
 - Core: [Workflows](workflows.html), [Rule registry](rule-registry.html) and
   [Evidence schema](evidence-schema.html).
 - Workflow catalog rows: [Intake and classification](workflow-catalog.html#W01),

@@ -162,9 +162,11 @@ def main():
                     assert page.locator("#map figure svg").first.get_by_role("link", name=part, exact=True).get_attribute("href") == links[part], part
                 # the seven lifecycle workflow labels open their own pages (1.6.0, D-029)
                 assert page.get_by_role("link", name="intake & triage", exact=True).get_attribute("href") == links["intake & triage"]
-                # a context flow label still opens its catalog row in the detail panel
+                # a context flow label opens its own page (1.9.0, D-036)
                 page.get_by_role("link", name="Spike / research", exact=True).click()
-                page.wait_for_url("**/workflow-catalog.html#W07")
+                page.wait_for_url("**/spike-and-research.html")
+                # a catalog row still opens in the detail panel
+                page.goto(base + "/workflow-catalog.html#W07")
                 page.locator("#wf-detail").wait_for(state="visible")
                 assert "W07" in page.locator("#wf-detail").inner_text()
 

@@ -160,9 +160,32 @@ def bullet_col(x, y, w, h, title, items, color):
     return s
 
 
+# Band 4 · enablement: column title -> bullets. Each bullet is a key in links.yml and the map_box of
+# its page (1.8.0, D-036); tests check every bullet is linked.
+ENABLEMENT: dict[str, list[str]] = {
+    "Agent runtime & tools": [
+        "Coding agents and agentic IDEs; model providers",
+        "Tool access (MCP), sandboxes, permissions, secrets",
+        "Spec-driven development (SDD) frameworks",
+        "CI runner and change host, bound by thin adapters"],
+    "People & roles": [
+        "Product owner and product manager",
+        "Architects",
+        "Testers and QA",
+        "Engineers",
+        "Platform team",
+        "Automation bias and deskilling in review"],
+    "Operating model": [
+        "Scrum / Kanban teams on a train",
+        "Planning-cycle cadence, integrated demo, Inspect & Adapt",
+        "Work tracking & knowledge base",
+        "Separation of duties and change approval"],
+}
+
+
 MAP_DESC = (
     "A one-page map of the AI-assisted software lifecycle in five bands. "
-    "1 Context: project, product and flow type set the risk tier (HIL is hardware-in-the-loop testing, "
+    "1 Context: project, product and flow type together inform each change's risk tier (HIL is hardware-in-the-loop testing, "
     "OTA over-the-air updates, CVE a published vulnerability). "
     "2 Lifecycle: portfolio, train and team levels, phases from idea to operate with the workflow in each, "
     "Definition of Ready (DoR) "
@@ -170,8 +193,8 @@ MAP_DESC = (
     "loops back to change what Specification asks. "
     "3 Core: harness engineering as the discipline, the Engineering Kit as the artefact, workflows as the unit of work, "
     "and the software factory as the operating state that emerges. "
-    "4 Enablement: agent runtime and tools (MCP is the Model Context Protocol), people and roles "
-    "(PO / PM: product owner / product manager), and the operating model (PI is a planning interval). "
+    "4 Enablement: the agent runtime and tools (MCP is the Model Context Protocol), people and roles, "
+    "and the operating model that agent-assisted delivery relies on. "
     "5 Assurance: evidence and traceability, standards and AI governance (templates include ADRs, "
     "architecture decision records), and measurement. "
     "A footer shows the adoption path: deterministic floor, one workflow, a second workflow with hand-off, "
@@ -190,25 +213,32 @@ def page_map(links: dict[str, str] | None = None) -> str:
     LINKS.clear()
     LINKS.update(links or {})
     LINKED.clear()
-    W, H = 1600, 1170
+    W, H = 1600, 1208
     s = [svg_open(W, H, "The AI SDLC Map", MAP_DESC, ["aicpa-soc2", "dora-metrics"]),
          arrow_defs(), f'<rect width="{W}" height="{H}" fill="#fff"/>',
          t(60, 58, "The AI SDLC Map", 34, INK, 700),
-         t(60, 88, "Five bands. Context sets the risk tier; the lifecycle says where; the core does the work; enablement makes it possible; assurance proves it.", 16, MUTE)]
+         t(60, 88, "Five bands. Context informs the risk tier; the lifecycle says where; the core does the work; enablement makes it possible; assurance proves it.", 16, MUTE)]
 
     # ---------------- band 1: context
     y0, h = 110, 150
-    s.append(band_label(y0, h, "1", "CONTEXT", "what kind of work", ["Project, product and flow together set the risk tier a change carries."], "amber"))
+    s.append(band_label(y0, h, "1", "CONTEXT", "what kind of work", [], "amber"))
+    # The band note, split so "risk tier" is its own linked label (1.9.0, D-036): a plain lead-in,
+    # the label with a 24 px hit area, and the full stop as plain text after it.
+    s.append(t(78, y0 + 76, "Together these inform", 12, MUTE))
+    s.append(t(78, y0 + 92, "each change's", 12, MUTE))
+    s.append(linked("risk tier", hit(74, y0 + 96, 56, 24) + t(78, y0 + 108, "risk tier", 12, MUTE)))
+    s.append(t(117, y0 + 108, ".", 12, MUTE))
     s.append(group(250, y0, 300, h, "Project type", "amber"))
     s.append(chip(264, y0 + 38, 132, "Greenfield", "amber"))
     s.append(chip(404, y0 + 38, 132, "Brownfield", "amber"))
     s.append(chip(264, y0 + 76, 272, "Modernisation / migration", "amber"))
-    s.append(t(264, y0 + 132, "brownfield starts with pre-flight analysis", 12, MUTE, italic=True))
+    s.append(t(264, y0 + 126, "existing behaviour is pinned by tests", 12, MUTE, italic=True))
+    s.append(t(264, y0 + 141, "before it changes", 12, MUTE, italic=True))
     s.append(group(566, y0, 330, h, "Product type", "amber"))
-    s.append(chip(580, y0 + 38, 150, "Web / cloud app", "amber"))
-    s.append(chip(738, y0 + 38, 144, "Firmware / device", "amber"))
-    s.append(chip(580, y0 + 76, 150, "Data & ML models", "amber"))
-    s.append(chip(738, y0 + 76, 144, "Platform / shared lib", "amber", size=12))
+    s.append(chip(580, y0 + 38, 128, "Web / cloud app", "amber"))
+    s.append(chip(716, y0 + 38, 166, "Embedded and connected", "amber", size=12))
+    s.append(chip(580, y0 + 76, 128, "Data & ML models", "amber"))
+    s.append(chip(716, y0 + 76, 166, "Platform / shared lib", "amber", size=12))
     s.append(t(580, y0 + 132, "changes which gates make sense (HIL, OTA, drift)", 12, MUTE, italic=True))
     s.append(group(912, y0, 628, h, "Flow", "amber"))
     flows = ["Full feature", "Bug fix", "Hotfix *", "Trivial / config", "Spike / research", "Refactor / tech debt", "Dependency / CVE fix", "Migration · rollback"]
@@ -298,27 +328,14 @@ def page_map(links: dict[str, str] | None = None) -> str:
             s.append(f'<line x1="{x + cw + 3}" y1="{y0 + h / 2}" x2="{x + cw + gap - 4}" y2="{y0 + h / 2}" stroke="{FAINT}" stroke-width="1.6" marker-end="url(#a)"/>')
 
     # ---------------- band 4: enablement
-    y0, h = 648, 176
-    s.append(band_label(y0, h, "4", "ENABLEMENT", "what makes it possible", ["Tools, people and the operating model. The kit enforces policy; it never holds authority."], "teal"))
-    s.append(bullet_col(250, y0, 420, h, "Agent runtime & tools", [
-        "Coding agents and agentic IDEs; model providers",
-        "Tool access (MCP), sandboxes, permissions, secrets",
-        "Spec-driven development (SDD) frameworks",
-        "CI runner and change host, bound by thin adapters"], "teal"))
-    s.append(bullet_col(685, y0, 420, h, "People & roles", [
-        "PO / PM own intent and open decisions",
-        "Architects own rules; QA owns scenarios and evals",
-        "Engineers direct, verify, turn lessons into gates",
-        "Platform team owns the kit",
-        "Watch: review load, skill erosion, adoption"], "teal"))
-    s.append(bullet_col(1120, y0, 420, h, "Operating model", [
-        "Scrum / Kanban teams on an Agile Release Train",
-        "PI cadence, system demo, Inspect & Adapt",
-        "Work tracking & knowledge base",
-        "Decision rights and approvals; policy wins"], "teal"))
+    # Every bullet opens its page (1.8.0); the column titles stay plain labels.
+    y0, h = 648, 196
+    s.append(band_label(y0, h, "4", "ENABLEMENT", "what makes it possible", ["Tools, people and the operating model that agent-assisted delivery relies on."], "teal"))
+    for x, (title, items) in zip((250, 685, 1120), ENABLEMENT.items()):
+        s.append(bullet_col(x, y0, 420, h, title, items, "teal"))
 
     # ---------------- band 5: assurance
-    y0, h = 844, 190
+    y0, h = 864, 190
     s.append(band_label(y0, h, "5", "ASSURANCE", "what must be provable", ["Every workflow run leaves an evidence record. Auditors, release and incident review all read the same one."], "coral"))
     s.append(bullet_col(250, y0, 420, h, "Evidence & traceability", [
         "Evidence record on every run, fixed schema",
@@ -335,7 +352,7 @@ def page_map(links: dict[str, str] | None = None) -> str:
         "Metric detail: the Metrics & KPIs Map"], "coral"))
 
     # ---------------- footer: adoption path
-    fy = 1056
+    fy = 1076
     s.append(t(60, fy + 24, "ADOPTION PATH", 12, MUTE, 700, spacing=0.8))
     steps = ["0  Deterministic floor", "1  One workflow", "2  Second workflow + hand-off", "3  Feedback path proven", "4  Factory emerges"]
     sx = 250
@@ -346,14 +363,17 @@ def page_map(links: dict[str, str] | None = None) -> str:
         if i < 4:
             s.append(f'<line x1="{sx + w + 3}" y1="{fy + 19}" x2="{sx + w + 22}" y2="{fy + 19}" stroke="{FAINT}" stroke-width="1.5" marker-end="url(#a)"/>')
         sx += w + 25
-    s.append(credit(60, fy + 64, "Harness engineering, feedback path and validators: after Böckeler (martinfowler.com)",
-                    ["bockeler-harness", "bockeler-sensors"]))
+    s.append(credit(60, fy + 64, "Harness engineering, feedback path and validators: after Böckeler (martinfowler.com) · "
+                    "Model Context Protocol: modelcontextprotocol.io",
+                    ["bockeler-harness", "bockeler-sensors", "mcp-spec"]))
     s.append(credit(60, fy + 82, "Spec-driven development: after GitHub Spec Kit · Lifecycle terms: SAFe (Scaled Agile, Inc.) · "
                     "Architecture decision records (ADRs): after Nygard · Adapters: after Cockburn (ports and adapters)",
                     ["spec-kit", "safe-framework", "nygard-adr", "cockburn-hexagonal"]))
-    s.append(credit(60, fy + 100, "Agile Release Train (ART), System Demo and Inspect & Adapt: SAFe terms (Scaled Agile, Inc.) · "
-                    "Definition of Done: after the Scrum Guide (Schwaber and Sutherland)",
-                    ["safe-art", "safe-system-demo", "safe-inspect-and-adapt", "scrum-guide-2020"]))
+    s.append(credit(60, fy + 100, "Inspect & Adapt: SAFe term (Scaled Agile, Inc.) · "
+                    "Definition of Done: after the Scrum Guide (Schwaber and Sutherland) · Platform team: after Team Topologies (Skelton and Pais)",
+                    ["safe-inspect-and-adapt", "scrum-guide-2020", "team-topologies-key-concepts"]))
+    s.append(credit(60, fy + 118, "Separation of duties: NIST SP 800-53 (AC-5) · Automation bias: as reviewed by Parasuraman and Manzey (Human Factors, 2010)",
+                    ["nist-800-53", "parasuraman-manzey-2010"]))
     s.append(t(1540, fy + 64, "Detail: the adoption-path companion diagram.  The AI SDLC Map · vishalkhondre.github.io/ai-sdlc-map", 12, FAINT, anchor="end"))
     s.append("</svg>")
     return "\n".join(s)

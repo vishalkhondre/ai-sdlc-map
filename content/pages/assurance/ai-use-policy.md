@@ -7,7 +7,7 @@ title: AI use policy
 summary: The policy an organisation sets for using AI in software delivery, covering which data may be sent to which models and how generated code is checked for provenance and licence, and how that policy becomes rules with owners and evidence in every run's record; it frames legal questions as policy questions and draws no legal conclusion.
 key_terms: [ai-sdlc, ai-use-policy, rule-registry, validator, review-skill, evidence-record, workflow, export-example]
 sources: [nist-ai-rmf, nist-ai-600-1, nist-800-53, nist-ssdf, slsa-provenance, spdx-overview, spdx-ids, lf-generative-ai, incident-owasp-logging, dora-metrics, bockeler-harness, bockeler-sensors]
-related: [agent-permissions, change-controls-and-standards, evidence-record, check-results-and-decisions, rule-registry, evidence-schema, workflows, harness-engineering, incident-feedback, release]
+related: [agent-permissions, change-controls-and-standards, evidence-record, check-results-and-decisions, rule-registry, evidence-schema, workflows, harness-engineering, incident-feedback, release, coding-agents-and-models]
 review_record: content/reviews/1.7.0-assurance.md
 ---
 
@@ -183,6 +183,8 @@ and the agent runtime themselves sit in the enablement band.
 ## Related
 
 - [Agent permissions](agent-permissions.html): what an agent's identity may read and do.
+- [Coding agents and model providers](coding-agents-and-models.html): what agents and providers
+  supply, and the questions to ask before adopting either.
 - [Change controls and standards](change-controls-and-standards.html): external control frameworks
   met through rules, checks and records.
 - [Evidence record](evidence-record.html) and

@@ -7,7 +7,7 @@ title: "Lifecycle levels: portfolio, train and team"
 summary: One delivery lifecycle runs at three altitudes, a portfolio that decides what to fund, a train that decides what to plan and demonstrate, and a team that decides what to build and when it is ready and done, with intent and rules flowing down and evidence and lessons flowing up.
 key_terms: [lifecycle-levels, agile-release-train, planning-interval, wsjf, workflow, software-factory, feedback-path, steering-loop, evidence-handoff, evidence-record, rule-registry, specification-readiness, risk-tier, export-example]
 sources: [safe-portfolio, safe-lpm-discipline, safe-lean-budgets, safe-guardrails, safe-strategic-themes, safe-epic, safe-wsjf, safe-cost-of-delay, safe-art, safe-agile-teams, safe-features, safe-framework, safe-pi-planning, safe-glossary, safe-inspect-and-adapt, safe-story, safe-iteration-planning, safe-iterations, scrum-guide-2020, dora-small-batches, dora-wip-limits, dora-customer-feedback, dora-ai-capabilities-impact, dora-2025-announcement, bockeler-harness, oasis-soa-rm, safe-system-demo]
-related: [safe-reference-model, definition-of-ready-and-done, traceability-spine, inspect-and-adapt, idea, specification, design, develop-build-qa, deploy, release, operate, workflows, software-factory, rule-registry, evidence-schema, harness-engineering, engineering-kit]
+related: [safe-reference-model, definition-of-ready-and-done, traceability-spine, inspect-and-adapt, idea, specification, design, develop-build-qa, deploy, release, operate, workflows, software-factory, rule-registry, evidence-schema, harness-engineering, engineering-kit, scrum-and-kanban-teams, cadence-and-demo]
 review_record: content/reviews/1.5.0-lifecycle.md
 ---
 
@@ -209,10 +209,10 @@ The phase boxes link to their pages: [Idea](idea.html), [Specification](specific
 readiness and done tags to [Definition of Ready and Definition of Done](definition-of-ready-and-done.html)
 and the Inspect & Adapt line to [Inspect and Adapt](inspect-and-adapt.html).
 
-The map's vocabulary is mixed. Band 2 uses the generic labels from this page. The Operating model
-box in the enablement band, band 4, keeps SAFe's own words, such as Scrum or Kanban teams on an
-Agile Release Train and PI cadence, so the [SAFe reference model](safe-reference-model.html) page
-is the place to read one vocabulary against the other. The core band below the lifecycle band holds the
+Band 2 uses the generic labels from this page, and the Operating model column in the enablement
+band, band 4, uses them too: teams on a train and a planning-cycle cadence, with SAFe's name kept for
+Inspect & Adapt. The [SAFe reference model](safe-reference-model.html) page reads SAFe's vocabulary
+against these labels. The core band below the lifecycle band holds the
 workflows, rules and records that the levels share.
 
 ## Pitfalls
@@ -250,6 +250,9 @@ workflows, rules and records that the levels share.
 - [Traceability spine](traceability-spine.html): the link from requirement to incident beneath the
   phases.
 - [Inspect and Adapt](inspect-and-adapt.html): the checkpoint where lessons flow up.
+- [Scrum and Kanban teams on a train](scrum-and-kanban-teams.html) and
+  [Cadence and the integrated demo](cadence-and-demo.html): how teams at the lowest level work, and
+  the rhythm of iterations, demos and checkpoints across them.
 - The phases: [Idea](idea.html), [Specification](specification.html), [Design](design.html),
   [Develop, Build and QA](develop-build-qa.html), [Deploy](deploy.html), [Release](release.html)
   and [Operate](operate.html).

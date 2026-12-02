@@ -385,7 +385,7 @@
   also: [istqb-rbt, iso-29119-1, istqb-risk-level]
   definition: >-
     The level of risk recorded for a change, judged from the impact and likelihood of getting it wrong,
-    which decides which checks a workflow run selects and who is asked to decide, while the workflow's
+    which informs which checks a workflow run selects and who is asked to decide, while the workflow's
     definition stays the same. It applies risk-based testing to delivery. The agent may propose a tier,
     a person confirms it at specification readiness, and it is revisited when what is known about the
     change moves.
@@ -927,3 +927,358 @@
     and well-being; performance; activity; communication and collaboration; and efficiency and
     flow. It holds that productivity cannot be captured by any single metric or dimension.
   match: ["SPACE framework"]
+
+
+# Enablement (1.8.0)
+
+- id: product-owner
+  term: Product Owner
+  attribution: adopted
+  source: scrum-guide-2020
+  also: [safe-product-owner]
+  definition: >-
+    In Scrum, the one person accountable for maximizing the value of the product resulting from the work
+    of the Scrum Team, including effective Product Backlog management: the Product Goal, creating and
+    ordering Product Backlog items, and keeping the backlog transparent (Ken Schwaber and Jeff
+    Sutherland, The 2020 Scrum Guide). The Product Owner may delegate the work and remains accountable.
+    SAFe (Scaled Agile, Inc.) uses the same title for the Agile team member primarily responsible for
+    aligning the team backlog with customer and stakeholder needs, within its wider Product Management
+    function.
+  match: ["Product Owner"]
+
+- id: test-oracle
+  term: Test oracle
+  attribution: adopted
+  source: istqb-test-oracle
+  also: [barr-oracle-problem]
+  definition: >-
+    In the ISTQB glossary, a source to determine an expected result; "oracle" alone is a synonym.
+    Barr, Harman, McMinn, Shahbaz and Yoo call the challenge of telling correct behaviour apart from
+    potentially incorrect behaviour the test oracle problem. On this site's reading, a test an agent
+    writes by recording what the code does takes that code as its oracle.
+  match: ["test oracle", "oracle problem"]
+
+- id: automation-complacency
+  term: Automation complacency
+  attribution: adopted
+  source: parasuraman-manzey-2010
+  definition: >-
+    Poorer monitoring of an automated process, a term from human-factors research. Raja Parasuraman
+    and Dietrich Manzey's 2010 review links it to multiple-task load, when people handle manual tasks
+    while an automated one runs, finds it in novices and experts, and treats it as overlapping with
+    automation bias, with attention central to both.
+  match: ["automation complacency"]
+
+- id: automation-bias
+  term: Automation bias
+  attribution: adopted
+  source: parasuraman-manzey-2010
+  also: [nist-ai-600-1]
+  definition: >-
+    Reliance on an imperfect decision aid that leads to errors, a term from human-factors research
+    reviewed by Raja Parasuraman and Dietrich Manzey in 2010: errors of omission, missing a problem the
+    aid did not flag, and errors of commission, following the aid's advice when it is wrong. Their
+    review reports that it affects individuals and teams and is not prevented by training or
+    instructions. NIST's profile for generative AI lists it among the risks of human-AI configuration.
+  match: ["automation bias"]
+
+- id: knowledge-base
+  term: Knowledge base
+  attribution: common
+  also: [swe-book-documentation]
+  definition: >-
+    The documentation an engineering team writes and maintains for the people who build and use its
+    software, such as reference documentation, design documents, tutorials, conceptual documentation
+    and landing pages. No public source defines the term for a team; the kinds of documentation listed
+    follow the documentation chapter of Software Engineering at Google.
+  match: ["team knowledge base", "knowledge base"]
+
+- id: docs-as-code
+  term: Docs as code
+  attribution: common
+  also: [wtd-docs-as-code, swe-book-documentation]
+  definition: >-
+    Writing and maintaining documentation with the same tools and workflow as code: issue trackers,
+    version control, plain-text markup, code review and automated tests, as Write the Docs describes
+    it. Software Engineering at Google describes the same idea as treating documentation like code.
+  match: ["docs as code"]
+
+- id: model-context-protocol
+  term: Model Context Protocol
+  attribution: adopted
+  source: mcp-spec
+  also: [mcp-architecture]
+  definition: >-
+    An open protocol, published with its own specification, for connecting applications built on
+    large language models to external data sources and tools. Hosts (the applications) run clients,
+    each of which connects to one server; servers offer resources, prompts and tools over JSON-RPC 2.0
+    messages. The specification says the protocol itself cannot enforce security principles, so
+    consent, authorization and access control are left to those who implement it. The map abbreviates
+    it as MCP.
+  match: ["Model Context Protocol"]
+
+- id: sandbox
+  term: Sandbox
+  attribution: common
+  also: [nist-glossary-sandbox]
+  definition: >-
+    A restricted, controlled environment in which software runs with access only to the resources it
+    is authorised to use, so that whatever it does cannot reach the rest of the system. NIST's glossary
+    records this sense from CNSSI 4009-2022. For an agent, the sandbox bounds the processes, files and
+    network its run can reach.
+  match: ["sandbox"]
+
+- id: secret
+  term: Secret
+  attribution: common
+  also: [owasp-secrets-management, nist-glossary-authenticator]
+  definition: >-
+    A credential, such as a password, key or token, that proves an identity to a system and must be
+    kept from anyone not authorised to use it. NIST SP 800-53 calls such a credential an authenticator.
+    Public guidance keeps secrets out of code and images and supplies them at run time.
+
+- id: platform-team
+  term: Platform team
+  attribution: adopted
+  source: team-topologies-key-concepts
+  also: [fowler-team-topologies]
+  definition: >-
+    One of the team types Matthew Skelton and Manuel Pais define in Team Topologies: a team that
+    provides a compelling internal product, offered mostly as a self-service platform, to accelerate
+    delivery by the teams it serves, which Team Topologies calls stream-aligned teams. Its purpose is to
+    reduce the cognitive load those teams carry. Martin Fowler's summary pairs it with the
+    X-as-a-Service interaction mode, with collaboration as a temporary mode while the platform matures.
+  match: ["platform team", "platform teams"]
+
+- id: interaction-mode
+  term: Interaction mode
+  attribution: adopted
+  source: team-topologies-key-concepts
+  also: [fowler-team-topologies]
+  definition: >-
+    Team Topologies' name, from Matthew Skelton and Manuel Pais, for the ways teams work together:
+    collaboration (working together for a defined period to discover new things), X-as-a-Service (one
+    team provides and another consumes something as a service) and facilitating (one team helps and
+    mentors another). The authors expect the relationships between teams to change as goals change.
+  match: ["interaction mode", "interaction modes", "X-as-a-Service"]
+
+
+- id: coding-agent
+  term: Coding agent
+  attribution: common
+  also: [fowler-agentic-engineering, bockeler-autonomous-agents, tw-radar-se-agents]
+  definition: >-
+    A tool that uses a language model to work on a codebase itself: it reads the code, edits files,
+    runs commands and tests, and responds to their results, rather than only suggesting text to a
+    person typing. It can run in an editor under a developer's direction, in a terminal, or as a hosted
+    service that works through a task and returns a pull request. Practitioner writing on
+    martinfowler.com and the Thoughtworks Technology Radar uses the term in this sense; the Radar notes
+    that the industry has no shared definition of "agent".
+
+- id: characterisation-test
+  term: Characterisation test
+  attribution: adopted
+  source: feathers-characterization-testing
+  also: [fowler-legacy-seam, feathers-wewlc-book, panda-regression-tests-nobody-writes]
+  definition: >-
+    A test that records what existing code actually does, rather than what it should do, so that a
+    later change in that behaviour shows up when the test runs. Michael Feathers, who named the
+    technique in Working Effectively with Legacy Code, calls such tests descriptions of what we have
+    rather than statements of correctness. Spelled "characterization" in his writing.
+  match: ["characterisation test", "characterisation tests", "characterization test", "characterization tests"]
+
+- id: seam
+  term: Seam
+  attribution: adopted
+  source: fowler-legacy-seam
+  also: [feathers-wewlc-book]
+  definition: >-
+    In Michael Feathers' words, as quoted by Martin Fowler, a place where you can alter behaviour in a
+    program without editing in that place. Each seam has an enabling point, where the choice between
+    one behaviour or another is made. Feathers coined the term for getting legacy code under test.
+  match: ["seam", "seams"]
+
+- id: risk-level
+  term: Risk level
+  attribution: adopted
+  source: istqb-risk-level
+  also: [istqb-risk-impact, istqb-risk-likelihood]
+  definition: >-
+    In the ISTQB glossary, the measure of a risk defined by its impact (the damage done if the risk
+    becomes an actual outcome) and its likelihood (the probability that it does); also called risk
+    exposure. This site's risk tier summarises risk levels for one change.
+  match: ["risk level"]
+
+- id: risk-based-testing
+  term: Risk-based testing
+  attribution: adopted
+  source: istqb-rbt
+  also: [iso-29119-1]
+  definition: >-
+    In the ISTQB glossary, a test approach in which the management, selection, prioritisation and use
+    of test activities and resources are based on the kinds and levels of risk involved. ISO/IEC/IEEE
+    29119-1 describes it as the recommended approach and the basis for test prioritisation and focus.
+  match: ["risk-based testing"]
+
+- id: hotfix
+  term: Hotfix (unplanned fix release)
+  attribution: adopted
+  source: istqb-hotfix
+  definition: >-
+    In the ISTQB glossary, a software release to fix critical defects without waiting for a planned
+    release. The change is a bug fix; what sets it apart is the expedited path it takes to production.
+  match: ["hotfix release", "hotfix releases"]
+
+- id: parallel-change
+  term: Parallel change (expand and contract)
+  attribution: adopted
+  source: fowler-parallel-change
+  definition: >-
+    Danilo Sato's description on martinfowler.com: a pattern for making a backward-incompatible change
+    to an interface safely in three phases. Expand adds support for the new version beside the old;
+    migrate moves every client to the new version; contract removes the old version once no client
+    uses it. Sato notes that most database refactorings follow the pattern, and that the technique was
+    first documented as a refactoring strategy by Joshua Kerievsky in 2006; he does not say who coined
+    the name.
+  match: ["parallel change"]
+
+- id: cve
+  term: CVE (Common Vulnerabilities and Exposures)
+  attribution: adopted
+  source: cve-cna-rules
+  also: [cve-terminology-archive]
+  definition: >-
+    The CVE Program's system for identifying publicly disclosed cybersecurity vulnerabilities. Each
+    vulnerability receives its own CVE ID, assigned by a CVE Numbering Authority (CNA), an organisation
+    the Program authorises to assign IDs and publish CVE Records. A CVE Record is the descriptive data
+    about the vulnerability: at least one affected product, typically named by supplier, product name and
+    versions, the type or cause of the
+    weakness, a description and a public reference. The Program's rules for CNAs do not require a severity score.
+  match: ["Common Vulnerabilities and Exposures", "CVE Record", "CVE Records"]
+
+- id: spike
+  term: Spike (spike solution)
+  attribution: adopted
+  source: xp-rules-spike
+  also: [xp-rules, fowler-xp-bliki, safe-spikes, safe-glossary]
+  definition: >-
+    In Extreme Programming, the methodology developed primarily by Kent Beck, a spike solution is a
+    very simple program written to explore potential solutions to one problem, ignoring all other
+    concerns, to reduce the risk of a technical problem or make a user story's estimate more reliable;
+    the XP rules site by Don Wells expects most spikes to be thrown away. SAFe uses the word in its own
+    sense, for a type of exploration enabler story that gains the knowledge needed to reduce the risk of
+    a technical approach and is estimated, implemented and demonstrated like other stories.
+  match: ["spike solution", "spike solutions"]
+
+- id: model-card
+  term: Model card
+  attribution: adopted
+  source: mitchell-model-cards
+  definition: >-
+    A short record, which Margaret Mitchell and colleagues describe as one to two pages, that
+    accompanies a released machine-learning model and reports how it was evaluated, including across
+    the groups relevant to its use, and the context it is intended for. The authors present it as a
+    complement to datasheets for datasets.
+  match: ["model card", "model cards"]
+
+- id: concept-drift
+  term: Concept drift
+  attribution: common
+  also: [lu-concept-drift-review, nist-ai-rmf]
+  definition: >-
+    An unforeseeable change over time in the distribution of the data a deployed model receives, as
+    Jie Lu and colleagues define it in their review. When the relationship between inputs and outcomes
+    changes, the model's decision boundary no longer fits and its accuracy falls. NIST's AI Risk
+    Management Framework names data, model and concept drift as reasons an AI system may need more
+    frequent maintenance.
+  match: ["concept drift"]
+
+- id: walking-skeleton
+  term: Walking skeleton
+  attribution: adopted
+  source: shank-walking-skeleton
+  also: [humble-farley-cd]
+  definition: >-
+    A minimal, end-to-end implementation of a new system that links its main architectural
+    components, built before feature work so that the build, deployment and test stages exist from
+    the start. Credited to Alistair Cockburn, as Clint Shank reports; Jez Humble and David Farley make
+    it the first step of building a deployment pipeline on a new project.
+  match: ["walking skeleton", "walking skeletons"]
+
+- id: strangler-fig-application
+  term: Strangler fig application
+  attribution: adopted
+  source: fowler-strangler-fig
+  also: [cartwright-legacy-displacement]
+  definition: >-
+    Martin Fowler's name for replacing a legacy system gradually: a new application grows alongside
+    the old one, starting with small additions, and gradually draws behaviour out of its host legacy
+    application. Fowler first called it a strangler application and later renamed
+    it to stress the metaphor. Ian Cartwright, Rob Horn and James Lewis set out the patterns for doing
+    this in Patterns of Legacy Displacement.
+  match: ["strangler fig application", "strangler fig applications"]
+
+- id: technical-debt
+  term: Technical debt (debt metaphor)
+  attribution: adopted
+  source: cunningham-wycash-1992
+  also: [fowler-technical-debt, fowler-technical-debt-quadrant]
+  definition: >-
+    Deficiencies in a system's internal quality that make it harder to modify and extend, treated like
+    a financial debt: the extra effort they add to later changes is the interest, and cleaning them up
+    pays off the principal. Ward Cunningham introduced the debt metaphor in a 1992 OOPSLA experience
+    report, without the phrase "technical debt"; the description in these terms is Martin Fowler's,
+    whose technical debt quadrant separates prudent from reckless and deliberate from inadvertent debt.
+  match: ["debt metaphor"]
+
+- id: configuration-as-code
+  term: Configuration as code
+  attribution: common
+  also: [sre-workbook-configuration-specifics, fowler-infrastructure-as-code, twelve-factor-config]
+  definition: >-
+    Holding the definitions and settings that configure systems and environments as code in version
+    control, and changing them through the same review, test and delivery practices as application
+    code. The Google SRE workbook uses the term and recommends following the discipline and processes
+    that aid software engineering generally; it extends infrastructure as code, which Martin Fowler
+    describes as defining computing and network infrastructure through source code. Not the same as
+    keeping per-deploy values out of an application's code, which the Twelve-Factor App calls config;
+    the two are complementary.
+  match: ["Configuration as code"]
+
+- id: hardware-in-the-loop-testing
+  term: Hardware-in-the-loop testing
+  attribution: common
+  also: [ieee-hil-simulation]
+  definition: >-
+    Testing in which the real hardware a product's software runs on is connected to a computer that
+    simulates, in real time, the physical surroundings the hardware acts on: the simulation supplies the
+    inputs the hardware would receive and responds to its outputs. It lets conditions that are
+    dangerous or impractical to produce for real, and injected faults, be tried on a bench. Often
+    abbreviated HIL.
+  match: ["hardware-in-the-loop testing"]
+
+- id: firmware-update-manifest
+  term: Firmware update manifest
+  attribution: adopted
+  source: ietf-rfc-9019
+  also: [ietf-rfc-9124]
+  definition: >-
+    In the IETF's SUIT work on firmware updates for Internet of Things devices, the metadata document
+    that travels with an update: concise and machine-processable, it describes the firmware image or
+    images and protects them, and is itself protected against modification and identifies its author.
+    Its elements include a monotonic sequence number, which lets a device refuse an older manifest,
+    payload digests and a signature. RFC 9019 sets out the architecture and RFC 9124 the manifest's
+    information model; both are Informational RFCs.
+  match: ["firmware update manifest"]
+
+- id: hyrums-law
+  term: Hyrum's law
+  attribution: adopted
+  source: swe-book-hyrums-law
+  also: [swe-google-deprecation]
+  definition: >-
+    The observation, stated in Software Engineering at Google, that with
+    a sufficient number of users of an interface, every observable behaviour of a system is depended on
+    by somebody, whatever its contract promises. It explains why a change that keeps every documented
+    promise can still break a consumer.
+  match: ["Hyrum's law"]

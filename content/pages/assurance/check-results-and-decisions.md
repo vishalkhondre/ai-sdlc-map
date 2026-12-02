@@ -7,7 +7,7 @@ title: Check results and decisions
 summary: What passed, failed, skipped and could_not_run are worth to whoever decides whether a revision may merge or a candidate may be released, why only an explicit pass counts in favour, what a risk tier does and does not change, and how an exception sits beside the result it departs from.
 key_terms: [ai-sdlc, could-not-run, evidence-record, rule-registry, risk-tier, export-example]
 sources: [sarif-2-1-0, github-protected-branches, github-status-checks, fowler-ci, nist-800-53, in-toto-attestation, slsa-verifying, nist-ssdf, istqb-rbt, owasp-asvs]
-related: [validators, engineering-kit, evidence-schema, rule-registry, workflows, adapters, pull-request-verification, release-readiness, release, evidence-record, change-controls-and-standards]
+related: [validators, engineering-kit, evidence-schema, rule-registry, workflows, adapters, pull-request-verification, release-readiness, release, evidence-record, change-controls-and-standards, risk-tier]
 review_record: content/reviews/1.7.0-assurance.md
 ---
 
@@ -173,6 +173,8 @@ The pitfalls of how results are produced and recorded are on
 
 ## Related
 
+- [Risk tier](risk-tier.html): a risk tier as an organisation's own classification of a change by
+  the likelihood and impact of its failure, and why this site fixes no number of tiers.
 - Core: [Engineering Kit](engineering-kit.html#the-could_not_run-result) (the four results and who
   each goes back to), [how a check reports its result](validators.html#reporting-the-result),
   [Evidence schema](evidence-schema.html) (expected checks, results and overall status),

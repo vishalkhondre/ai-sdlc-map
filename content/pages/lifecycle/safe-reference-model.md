@@ -255,11 +255,6 @@ the phase pages named in the pipeline table, to
 [Harness engineering](harness-engineering.html)[^bockeler-harness], the [Evidence schema](evidence-schema.html) and the
 [Rule registry](rule-registry.html).
 
-Some labels outside the lifecycle band still carry SAFe's own words. The operating model box in the
-enablement band mentions an Agile Release Train, a PI cadence, a system demo and Inspect and Adapt,
-while the lifecycle band uses the generic labels Portfolio, Train and Team. A reader moving between
-bands therefore meets both vocabularies on the map, and this page is the join between them.
-
 ## Pitfalls
 
 - **Reading the mapping as SAFe's own, or as a requirement.** The joins on this page are this site's

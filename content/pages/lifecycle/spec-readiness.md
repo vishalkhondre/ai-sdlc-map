@@ -7,7 +7,7 @@ title: Specification readiness
 summary: The workflow that decides whether a team can start planning from one revision of a specification, with every open question recorded and either settled or accepted as open by the person accountable for it, and leaves a readiness record.
 key_terms: [ai-sdlc, specification-readiness, definition-of-ready, acceptance-criteria, testability, given-when-then, independent-basis, spec-driven-development, workflow, evidence-record, evidence-handoff, could-not-run, failure-path, harness-evaluation, rule-registry, export-example]
 sources: [scrum-guide-2020, spec-kit-sdd, requirements-ambiguity-llm, istqb-acceptance-criteria, istqb-testability, fowler-given-when-then, nist-ssdf, owasp-asvs, dora-small-batches, agile-alliance-dor, dora-metrics, bockeler-harness, spec-kit, safe-inspect-and-adapt]
-related: [specification, definition-of-ready-and-done, traceability-spine, intake-and-triage, design-conformance, pull-request-verification, incident-feedback, inspect-and-adapt, workflows, skills-and-evals, rule-registry, evidence-schema, engineering-kit]
+related: [specification, definition-of-ready-and-done, traceability-spine, intake-and-triage, design-conformance, pull-request-verification, incident-feedback, inspect-and-adapt, workflows, skills-and-evals, rule-registry, evidence-schema, engineering-kit, risk-tier]
 review_record: content/reviews/1.6.0-lifecycle.md
 ---
 
@@ -263,6 +263,8 @@ checks are required. Who decides in a given run stays as the catalog row sets it
 - [Traceability spine](traceability-spine.html): the chain of identifiers that starts with the
   acceptance criteria.
 - [Inspect and Adapt](inspect-and-adapt.html): the checkpoint that may change what readiness asks.
+- [Risk tier](risk-tier.html): a risk tier as an organisation's own classification of a change by
+  the likelihood and impact of its failure, and why this site fixes no number of tiers.
 - Core: [Workflows](workflows.html), [Skills with evals](skills-and-evals.html),
   [Rule registry](rule-registry.html), [Evidence schema](evidence-schema.html) and
   [Engineering Kit](engineering-kit.html).

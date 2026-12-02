@@ -7,7 +7,7 @@ title: Change controls and standards
 summary: How the change requirements of an outside control framework, and the requirements of a domain standard, are met through the rules a team keeps, the checks that enforce them, the records each run leaves and the decisions that stay with named people, including when an agent wrote the change.
 key_terms: [ai-sdlc, change-control, separation-of-duties, trust-services-criteria, rule-registry, validator, evidence-record, three-roles, export-example]
 sources: [nist-800-128, nist-glossary-configuration-control, nist-800-53, nist-glossary-separation-of-duty, nist-oscal, nist-800-53b, nist-oscal-profile, slsa-source-requirements, dora-streamlining-change-approval, dora-2025-announcement, aicpa-soc2, bockeler-sensors]
-related: [rule-registry, evidence-schema, workflows, software-factory, release, release-readiness, pull-request-verification, develop-build-qa, agent-permissions, evidence-record, check-results-and-decisions, ai-use-policy]
+related: [rule-registry, evidence-schema, workflows, software-factory, release, release-readiness, pull-request-verification, develop-build-qa, agent-permissions, evidence-record, check-results-and-decisions, ai-use-policy, separation-of-duties-and-approval, embedded-and-connected-products, data-and-ml-models]
 review_record: content/reviews/1.7.0-assurance.md
 ---
 
@@ -135,8 +135,10 @@ environments of operation.[^nist-800-53b] An OSCAL profile is the data form of s
 baseline of controls chosen from one or more catalogues, stating whether and where each is
 configured or modified, which a system owner can tailor to one system.[^nist-oscal-profile] Reading
 an overlay or a profile as the model for a domain-specific selection of rules is this site's
-analogy, not something any domain standard states. Which kinds of product bring which standards is a
-matter for the map's context band.
+analogy, not something any domain standard states. The context band's product-type pages,
+[Embedded and connected products](embedded-and-connected-products.html) and
+[Data and ML models](data-and-ml-models.html), describe what changes in delivery for those products;
+neither names the standards that apply.
 
 ### The customer-record export
 
@@ -182,11 +184,17 @@ control ([W32](workflow-catalog.html#W32)) and release readiness
 - Lifecycle: [Release](release.html), [Release readiness](release-readiness.html),
   [Pull-request verification](pull-request-verification.html) and
   [Develop, Build and QA](develop-build-qa.html#roles).
+- Context: [Embedded and connected products](embedded-and-connected-products.html) and
+  [Data and ML models](data-and-ml-models.html): product types whose delivery changes, from
+  updates that must be verified and recoverable on units already in the field to data and model
+  versions released beside code, with evaluation against agreed data deciding release.
 - Core: [Rule registry](rule-registry.html), [Evidence schema](evidence-schema.html) and
   [Workflows](workflows.html).
 - Assurance: [Agent permissions](agent-permissions.html),
   [Check results and decisions](check-results-and-decisions.html),
   [Evidence record](evidence-record.html) and [AI use policy](ai-use-policy.html).
+- [Separation of duties and change approval](separation-of-duties-and-approval.html): the control
+  statements on separation of duties and change approval, read item by item.
 - Workflow catalog rows: change control ([W32](workflow-catalog.html#W32)), release readiness
   ([W25](workflow-catalog.html#W25)) and exception handling ([W33](workflow-catalog.html#W33)).
 - Terminology: [change control](glossary.html#change-control),
