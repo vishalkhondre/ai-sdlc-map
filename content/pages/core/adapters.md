@@ -7,7 +7,7 @@ title: Adapters
 summary: The thin layer that binds an Engineering Kit's core to each tool it runs against, so that its rules, validators and evidence schema depend on no one product.
 key_terms: [adapter, ports-and-adapters, anticorruption-layer, contract-test, consumer-driven-contract, engineering-kit, validator, evidence-record, could-not-run, mechanism-vs-meaning, harness, export-example]
 sources: [cockburn-hexagonal, evans-ddd-reference, bockeler-harness, bockeler-sensors, twelve-factor-backing-services, twelve-factor-parity, mcp-spec, openapi-spec, fitness-function, openai-harness, robinson-cdc, fowler-contract-test, fowler-ci, thoughtworks-pipelines-as-code, junit-assumptions, github-protected-branches, semver, thoughtworks-generic-cloud]
-related: [engineering-kit, validators, evidence-schema, workflows, harness-engineering, rule-registry]
+related: [engineering-kit, validators, evidence-schema, workflows, harness-engineering, rule-registry, ci-runner-and-change-host]
 review_record: content/reviews/1.4.0-core.md
 ---
 
@@ -239,6 +239,8 @@ whether a change may merge or release.
 - [Workflows](workflows.html): the unit of work whose checks and decisions adapters connect to real
   tools.
 - [Harness engineering](harness-engineering.html): the discipline the kit and its adapters serve.
+- [CI runner and change host](ci-runner-and-change-host.html): the two tools where the kit's checks
+  run and where their results hold or admit a change.
 - [Terminology: adapter](glossary.html#adapter) and the
   [workflow catalog](workflow-catalog.html).
 

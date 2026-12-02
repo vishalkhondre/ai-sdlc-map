@@ -1,6 +1,6 @@
 {
   "verdict": "ACCEPT",
-  "source_sha256": "bc1748b368f430316b2d27152ff29bb255734d8298a5b69fad6d4d452cd8a74b",
-  "report": "content/reviews/1.7.1-measurement.md",
-  "report_sha256": "2f666507d3bdfcce6325b59a7f8cf81bf5912399096c9f24240124e9a50523bf"
+  "source_sha256": "3b67aa548ca7a938a56ca26afde56e907f82bc8102d08e7bbe2e7db377254f70",
+  "report": "content/reviews/1.8.0-enablement.md",
+  "report_sha256": "f85ec3144db024c9c9f0eb0101bdb400a1aafe55c6cf4a575ce66bf8cd8edbfc"
 }

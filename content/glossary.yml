@@ -927,3 +927,150 @@
     and well-being; performance; activity; communication and collaboration; and efficiency and
     flow. It holds that productivity cannot be captured by any single metric or dimension.
   match: ["SPACE framework"]
+
+
+# Enablement (1.8.0)
+
+- id: product-owner
+  term: Product Owner
+  attribution: adopted
+  source: scrum-guide-2020
+  also: [safe-product-owner]
+  definition: >-
+    In Scrum, the one person accountable for maximizing the value of the product resulting from the work
+    of the Scrum Team, including effective Product Backlog management: the Product Goal, creating and
+    ordering Product Backlog items, and keeping the backlog transparent (Ken Schwaber and Jeff
+    Sutherland, The 2020 Scrum Guide). The Product Owner may delegate the work and remains accountable.
+    SAFe (Scaled Agile, Inc.) uses the same title for the Agile team member primarily responsible for
+    aligning the team backlog with customer and stakeholder needs, within its wider Product Management
+    function.
+  match: ["Product Owner"]
+
+- id: test-oracle
+  term: Test oracle
+  attribution: adopted
+  source: istqb-test-oracle
+  also: [barr-oracle-problem]
+  definition: >-
+    In the ISTQB glossary, a source to determine an expected result; "oracle" alone is a synonym.
+    Barr, Harman, McMinn, Shahbaz and Yoo call the challenge of telling correct behaviour apart from
+    potentially incorrect behaviour the test oracle problem. On this site's reading, a test an agent
+    writes by recording what the code does takes that code as its oracle.
+  match: ["test oracle", "oracle problem"]
+
+- id: automation-complacency
+  term: Automation complacency
+  attribution: adopted
+  source: parasuraman-manzey-2010
+  definition: >-
+    Poorer monitoring of an automated process, a term from human-factors research. Raja Parasuraman
+    and Dietrich Manzey's 2010 review links it to multiple-task load, when people handle manual tasks
+    while an automated one runs, finds it in novices and experts, and treats it as overlapping with
+    automation bias, with attention central to both.
+  match: ["automation complacency"]
+
+- id: automation-bias
+  term: Automation bias
+  attribution: adopted
+  source: parasuraman-manzey-2010
+  also: [nist-ai-600-1]
+  definition: >-
+    Reliance on an imperfect decision aid that leads to errors, a term from human-factors research
+    reviewed by Raja Parasuraman and Dietrich Manzey in 2010: errors of omission, missing a problem the
+    aid did not flag, and errors of commission, following the aid's advice when it is wrong. Their
+    review reports that it affects individuals and teams and is not prevented by training or
+    instructions. NIST's profile for generative AI lists it among the risks of human-AI configuration.
+  match: ["automation bias"]
+
+- id: knowledge-base
+  term: Knowledge base
+  attribution: common
+  also: [swe-book-documentation]
+  definition: >-
+    The documentation an engineering team writes and maintains for the people who build and use its
+    software, such as reference documentation, design documents, tutorials, conceptual documentation
+    and landing pages. No public source defines the term for a team; the kinds of documentation listed
+    follow the documentation chapter of Software Engineering at Google.
+  match: ["team knowledge base", "knowledge base"]
+
+- id: docs-as-code
+  term: Docs as code
+  attribution: common
+  also: [wtd-docs-as-code, swe-book-documentation]
+  definition: >-
+    Writing and maintaining documentation with the same tools and workflow as code: issue trackers,
+    version control, plain-text markup, code review and automated tests, as Write the Docs describes
+    it. Software Engineering at Google describes the same idea as treating documentation like code.
+  match: ["docs as code"]
+
+- id: model-context-protocol
+  term: Model Context Protocol
+  attribution: adopted
+  source: mcp-spec
+  also: [mcp-architecture]
+  definition: >-
+    An open protocol, published with its own specification, for connecting applications built on
+    large language models to external data sources and tools. Hosts (the applications) run clients,
+    each of which connects to one server; servers offer resources, prompts and tools over JSON-RPC 2.0
+    messages. The specification says the protocol itself cannot enforce security principles, so
+    consent, authorization and access control are left to those who implement it. The map abbreviates
+    it as MCP.
+  match: ["Model Context Protocol"]
+
+- id: sandbox
+  term: Sandbox
+  attribution: common
+  also: [nist-glossary-sandbox]
+  definition: >-
+    A restricted, controlled environment in which software runs with access only to the resources it
+    is authorised to use, so that whatever it does cannot reach the rest of the system. NIST's glossary
+    records this sense from CNSSI 4009-2022. For an agent, the sandbox bounds the processes, files and
+    network its run can reach.
+  match: ["sandbox"]
+
+- id: secret
+  term: Secret
+  attribution: common
+  also: [owasp-secrets-management, nist-glossary-authenticator]
+  definition: >-
+    A credential, such as a password, key or token, that proves an identity to a system and must be
+    kept from anyone not authorised to use it. NIST SP 800-53 calls such a credential an authenticator.
+    Public guidance keeps secrets out of code and images and supplies them at run time.
+
+- id: platform-team
+  term: Platform team
+  attribution: adopted
+  source: team-topologies-key-concepts
+  also: [fowler-team-topologies]
+  definition: >-
+    One of the team types Matthew Skelton and Manuel Pais define in Team Topologies: a team that
+    provides a compelling internal product, offered mostly as a self-service platform, to accelerate
+    delivery by the teams it serves, which Team Topologies calls stream-aligned teams. Its purpose is to
+    reduce the cognitive load those teams carry. Martin Fowler's summary pairs it with the
+    X-as-a-Service interaction mode, with collaboration as a temporary mode while the platform matures.
+  match: ["platform team", "platform teams"]
+
+- id: interaction-mode
+  term: Interaction mode
+  attribution: adopted
+  source: team-topologies-key-concepts
+  also: [fowler-team-topologies]
+  definition: >-
+    Team Topologies' name, from Matthew Skelton and Manuel Pais, for the ways teams work together:
+    collaboration (working together for a defined period to discover new things), X-as-a-Service (one
+    team provides and another consumes something as a service) and facilitating (one team helps and
+    mentors another). The authors expect the relationships between teams to change as goals change.
+  match: ["interaction mode", "interaction modes", "X-as-a-Service"]
+
+
+- id: coding-agent
+  term: Coding agent
+  attribution: common
+  also: [fowler-agentic-engineering, bockeler-autonomous-agents, tw-radar-se-agents]
+  definition: >-
+    A tool that uses a language model to work on a codebase itself: it reads the code, edits files,
+    runs commands and tests, and responds to their results, rather than only suggesting text to a
+    person typing. It can run in an editor under a developer's direction, in a terminal, or as a hosted
+    service that works through a task and returns a pull request. Practitioner writing on
+    martinfowler.com and the Thoughtworks Technology Radar uses the term in this sense; the Radar notes
+    that the industry has no shared definition of "agent".

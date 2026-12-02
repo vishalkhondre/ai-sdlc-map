@@ -7,7 +7,7 @@ title: Agent permissions and access review
 summary: The practice of managing every agent identity as an account with an owner, an approved grant and only the access its task needs, and of applying the controls for privileged accounts wherever an agent's identity holds privileged access, so that what an agent may do is reviewed and evidenced like any other account.
 key_terms: [ai-sdlc, least-privilege, excessive-agency, workflow, three-roles, evidence-record, export-example]
 sources: [nist-800-53, nist-glossary-least-privilege, owasp-llm06-2025, nist-ai-rmf, incident-owasp-logging, bockeler-harness]
-related: [harness-engineering, workflows, evidence-schema, engineering-kit, adapters, deploy, deploy-verification, operate, incident-feedback, release, develop-build-qa, design-conformance]
+related: [harness-engineering, workflows, evidence-schema, engineering-kit, adapters, deploy, deploy-verification, operate, incident-feedback, release, develop-build-qa, design-conformance, tool-access-and-isolation, separation-of-duties-and-approval]
 review_record: content/reviews/1.7.0-assurance.md
 ---
 
@@ -144,6 +144,9 @@ needs an owner, an approved grant, monitoring, review and removal.
   [Workflows](workflows.html#the-three-roles-agent-checks-and-people): least privilege in the harness
   and in each workflow.
 - [Evidence schema](evidence-schema.html): who may write each field of the record.
+- [Tool access and isolation](tool-access-and-isolation.html) and
+  [Separation of duties and change approval](separation-of-duties-and-approval.html): the run-time
+  bounds on what an agent can reach, and the controls on who may approve and make a change.
 - [Engineering Kit](engineering-kit.html#what-an-installation-must-prove) and
   [Adapters](adapters.html): the permissions an installation must prove.
 - Agents near production: [Deploy](deploy.html), [Deploy verification](deploy-verification.html),

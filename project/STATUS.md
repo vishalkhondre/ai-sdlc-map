@@ -49,16 +49,18 @@ Update at the end of every session (see `CLAUDE.md`).
 
 ## Next (in order)
 
-00. **Editions 1.6.2 and 1.7.0 are merged and published (2026-12-01, author's go-ahead).** Edition 1.7.1
-   (Measurement, one page per D-038) is in review with the author as a pull request; the author confirms
-   the FinOps drop and the column's second box recorded under D-038. Next after it: Enablement 1.8.0.
-   Findings for a later fix edition (D-030 pattern, from 1.7.0 sweeps): Core `engineering-kit` (the
-   could_not_run result passage and line 35 on copied files drifting) and `rule-registry` ("Deciding
-   how each rule is enforced") may be near library wording; Core `evidence-schema` states CC8.1 content
-   from secondary sources only (the AICPA document is behind a login). Architect proposal for the
-   author: relabel "Agent permissions reviewed as privileged access" to "Agent identities and
-   permissions reviewed". The old pull request #25 (a 1.5.0 status handover) is left open: it would
-   overwrite this file.
+00. **Edition 1.8.0 (Enablement, 14 pages) is in review with the author as a pull request
+   (2026-12-01).** Library sweep clean per batch, on the final text and on every review-round edit;
+   three reviewers ACCEPT after three rounds (`content/reviews/1.8.0-enablement.md`). The author
+   confirms D-039 (the SAFe reference model paragraph deleted, and the SDD page's narrower meeting
+   points). Editions 1.6.2, 1.7.0 and 1.7.1 are merged and published. Next after 1.8.0: Context 1.9.0,
+   then Adoption 2.0.0 (its addendum needs the author's approval first), per D-036.
+   Follow-ups for a later edition: the `skill-erosion` glossary entry states as fact what the
+   automation-bias page calls an analogy; Core `engineering-kit` (could_not_run passage, copied files
+   drifting) and `rule-registry` may be near library wording; `evidence-schema` states CC8.1 from
+   secondary sources only; optional diagrams for tool access and platform team (plan, Diagrams);
+   relabel proposal "Agent identities and permissions reviewed". The old pull request #25 is left open:
+   it would overwrite this file.
 
 0. **Assurance plan approved (D-033).** Order: the 1.4.x fix edition first (catalog rows and
    published passages listed under the D-030 diagnostic and the 1.6.0 sweep, plus catalog-row links to
@@ -228,3 +230,4 @@ Each open item, with its outcome (GR-5.3).
 | 9 | 2026-11-20 | Merged the Lifecycle plan pull request (PR #19); recorded that GR-6.1 stays as written (D-029 holds the exception); brought the wave tracker and Next to the two-edition plan; started the 1.5.0 source check (its results go in their own pull request) | See Next item 3 |
 | 10 | 2026-11-27 | Restyled the site with the author's locked AI SDLC design system v1.0 (D-031, supersedes D-021): Inter and JetBrains Mono bundled, new tokens in both themes, the diagram palette mapped onto the band colours at build time, and an interaction layer (map hover and band focus, legend, icons, motion, back to the map). Site only: no content change, no edition bump. Pull request open for the author's review, not merged | Author reviews the preview and the pull request |
 | 11 | 2026-11-27 | Overnight, on the author's instruction to complete the map without waiting for him: found that 1.5.0 was merged but STATUS was stale; built edition 1.6.0 (the seven workflow pages) through briefs, public skeletons, library concept diffs, two sweep rounds (five pages had close passages cut and rewritten by fresh authors; design conformance rewritten), the final D2 sweep, and three reviewers in two groups; recorded D-032; proposed the Assurance plan (draft PR #27) | Author: Assurance plan questions, D-032, live review and tags of 1.5.0 and 1.6.0 |
+| 12 | 2026-12-01 | Merged and published 1.6.2, 1.7.0 and 1.7.1 on the author's go-ahead (D-037, D-038); built Enablement 1.8.0: 14 pages in four batches, map links and relabels, back-links; library sweep clean per batch, on the final text and on each review round; three reviewers ACCEPT after three rounds; D-039 | Author: review the 1.8.0 pull request and confirm D-039; then Context 1.9.0 |

@@ -7,7 +7,7 @@ title: Inspect and Adapt
 summary: The periodic checkpoint where the evidence delivery produced, from the traceability spine and from incident feedback, is read together and a workflow is added or tightened as a result.
 key_terms: [inspect-and-adapt, feedback-path, steering-loop, software-factory, could-not-run, failure-path, evidence-handoff, evidence-record, workflow, harness-engineering, export-example]
 sources: [safe-inspect-and-adapt, safe-ia-facilitators-guide, safe-rte, safe-iteration-retrospective, safe-glossary, safe-ai-native-sense-and-respond, safe-framework-home, safe-framework, scrum-guide-2020, agile-manifesto-principles, google-sre-postmortem, nist-800-61r3, google-agentic-sre, dora-2025-announcement, dora-ai-capabilities-impact, bockeler-harness, ahmed-incident-llm, chen-rcacopilot, bockeler-sensors, safe-art, oasis-soa-rm, safe-system-demo, safe-pi-planning]
-related: [traceability-spine, operate, specification, definition-of-ready-and-done, lifecycle-levels, safe-reference-model, harness-engineering, software-factory, workflows]
+related: [traceability-spine, operate, specification, definition-of-ready-and-done, lifecycle-levels, safe-reference-model, harness-engineering, software-factory, workflows, cadence-and-demo]
 review_record: content/reviews/1.5.0-lifecycle.md
 ---
 
@@ -238,6 +238,8 @@ The checkpoint has become a report with no consequences when these signs appear.
 - [Software factory](software-factory.html): the operating state that the feedback path makes
   possible.
 - [Workflows](workflows.html): the unit of work whose owner attends.
+- [Cadence and the integrated demo](cadence-and-demo.html): how often iterations, demos and this
+  checkpoint run, and what the sources leave to each organisation.
 - Workflow catalog rows: incident-to-development feedback ([W28](workflow-catalog.html#W28)),
   incident remediation ([W27](workflow-catalog.html#W27)), specification readiness
   ([W04](workflow-catalog.html#W04)), evaluation rerun ([W35](workflow-catalog.html#W35)), release

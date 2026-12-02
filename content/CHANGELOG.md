@@ -2,6 +2,17 @@
 
 Content edition history of The AI SDLC Map. Only reader-visible changes to the map, diagrams, catalog, terminology or references bump this version.
 
+## 1.8.0 — 2026-12-01
+
+The Enablement section: the tools, people and operating model that agent-assisted delivery relies on.
+
+- Fourteen new pages in the enablement band. Runtime and tools: Coding agents and model providers, Tool access and isolation, CI runner and change host, and Spec-driven development frameworks. People and roles: Product owner and product manager, Architects, Testers and QA, Engineers, Platform team, and Automation bias and deskilling. Operating model: Scrum and Kanban teams on a train, Cadence and the integrated demo, Work tracking and knowledge base, and Separation of duties and change approval.
+- Map: every enablement bullet now opens its page. The people bullets are relabelled to role names, "Architects own rules; QA owns scenarios and evals" becomes two bullets, "Architects" and "Testers and QA", and the review-risk bullet becomes "Automation bias and deskilling in review". The approvals bullet becomes "Separation of duties and change approval". "Scrum / Kanban teams on an Agile Release Train" becomes "Scrum / Kanban teams on a train", and "PI cadence, system demo, Inspect & Adapt" becomes "Planning-cycle cadence, integrated demo, Inspect & Adapt". The band note, the map description and the footer credit lines change to match; the map is slightly taller.
+- Navigation and search: an Enablement section in the page menu, the "Lead adoption" and "Build the kit" routes gain four of the new pages, and release sections gain 1.8.
+- Core, Lifecycle and Assurance pages gain links to the new pages in their Related lists. Lifecycle levels now says that band 4 uses the generic train and cadence labels, and SAFe reference model drops its paragraph on SAFe words in band 4, which the relabel made untrue.
+- Terminology: new entries for the terms these pages introduce, each with its source.
+- References: new entries for the public sources these pages cite, and corrected or added notes on existing entries.
+
 ## 1.7.1 — 2026-12-01
 
 The Assurance section's Measurement column.

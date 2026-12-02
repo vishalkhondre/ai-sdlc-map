@@ -99,6 +99,25 @@ class Generated(unittest.TestCase):
         self.assertEqual(sorted(html.unescape(label) for label in labels), sorted(" ".join(label.split()) for label in links))
         self.assertEqual(home.count('class="maplabel"'), len(links))
 
+    def test_every_enablement_bullet_is_linked_to_its_page(self):
+        # Band 4 was plain labels until 1.8.0; now every bullet opens the page whose map_box it is.
+        spec = importlib.util.spec_from_file_location("build_map", CONTENT / "diagrams/map/build_map.py")
+        build_map = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(build_map)
+        links = yaml.safe_load((CONTENT / "diagrams/map/links.yml").read_text(encoding="utf-8"))
+        bullets = [b for items in build_map.ENABLEMENT.values() for b in items]
+        build_map.page_map(links)
+        boxes = {}
+        for page in (CONTENT / "pages/enablement").glob("*.md"):
+            meta = yaml.safe_load(page.read_text(encoding="utf-8").split("---")[1])
+            boxes[meta["map_box"]] = f"{meta['id']}.html"
+        for bullet in bullets:
+            self.assertIn(bullet, build_map.LINKED, bullet)
+            self.assertEqual(links[bullet], boxes.get(bullet), bullet)
+        self.assertEqual(set(boxes), set(bullets))
+        for title in build_map.ENABLEMENT:
+            self.assertNotIn(title.upper(), links, "column titles stay plain labels")
+
     def test_routing_row_has_the_five_purposes(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
         routes = re.search(r'<nav class="routes"[^>]*>(.*?)</nav>', home, re.S).group(1)
