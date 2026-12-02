@@ -1,0 +1,12 @@
+{
+  "title": "The AI SDLC Map",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "A vendor-neutral reference for the AI SDLC: the software development lifecycle with AI agents doing part of the work in every phase. One map in five bands (context, lifecycle, core, enablement and assurance) and an adoption path, with every source named. Live site: https://vishalkhondre.github.io/ai-sdlc-map/",
+  "creators": [{"name": "Khondre, Vishal"}],
+  "license": "cc-by-4.0",
+  "keywords": ["AI SDLC", "software development lifecycle", "AI coding agents", "software delivery"],
+  "related_identifiers": [
+    {"identifier": "https://vishalkhondre.github.io/ai-sdlc-map/", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
