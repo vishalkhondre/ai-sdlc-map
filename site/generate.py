@@ -467,7 +467,9 @@ def docs_page(page_html: str, page: str) -> str:
 # Shared AI SDLC citation footer (citation line, badges, copyright), as on the Metrics & KPIs Map.
 # doi stays empty until Zenodo issues one; the DOI badge appears only once it is set.
 CITATION = {"author_short": "V. Khondre", "year": 2026, "topic": "AI SDLC",
-            "counter_id": "vishalkhondre.github.io.ai-sdlc-map", "doi": ""}
+            "counter_id": "vishalkhondre.github.io.ai-sdlc-map", "doi": "",
+            "linkedin": "https://www.linkedin.com/in/vishal-khondre-3a5980a/",
+            "github": "https://github.com/vishalkhondre"}
 CC_BY = "https://creativecommons.org/licenses/by/4.0/"
 MIT = "https://opensource.org/licenses/MIT"
 
@@ -492,10 +494,12 @@ def citation_footer() -> str:
     if c["doi"]:
         badges.append(badge("DOI", c["doi"], f'https://doi.org/{c["doi"]}'))
     badges += [badge("content", "CC BY 4.0", CC_BY), badge("code", "MIT", MIT)]
-    return (f'<div class="footer-cite"><p class="footer-ref">{esc(c["author_short"])}, <i>{esc(TITLE)}</i>, '
+    return (f'<div class="footer-cite"><p class="footer-ref"><i>{esc(TITLE)}</i>, '
             f'{c["year"]}. <button class="cite-copy" type="button" data-cite="{esc(ref)}">Copy citation</button></p>'
             f'<ul class="footer-badges" aria-label="About this site">{"".join(badges)}</ul>'
-            f'<p class="footer-small">© {c["year"]} {esc(TOC["author"])}. Content <a href="{CC_BY}" rel="noopener">CC BY 4.0</a>, '
+            f'<p class="footer-small">© {c["year"]} {esc(TOC["author"])} · '
+            f'<a href="{esc(c["linkedin"])}" rel="noopener">LinkedIn</a> · '
+            f'<a href="{esc(c["github"])}" rel="noopener">GitHub</a> · Content <a href="{CC_BY}" rel="noopener">CC BY 4.0</a>, '
             f'code <a href="{MIT}" rel="noopener">MIT</a>.</p></div>')
 
 
@@ -504,7 +508,7 @@ def footer() -> str:
 <div class="footer-inner">
 <div>
 <div class="footer-title">{esc(TITLE)}</div>
-<div class="muted">By <a href="{esc(TOC['author_url'])}" rel="noopener">{esc(TOC['author'])}</a>. Edition {esc(VERSION)}. Prose <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>; site tooling MIT.</div>
+<div class="muted">By <a href="{esc(CITATION['linkedin'])}" rel="noopener">{esc(TOC['author'])}</a>. Edition {esc(VERSION)}. Prose <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>; site tooling MIT.</div>
 </div>
 <div class="footer-links">
 <a href="{rel('index.html#map')}">Map</a>
