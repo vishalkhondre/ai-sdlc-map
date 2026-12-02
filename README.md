@@ -73,3 +73,15 @@ python -m http.server -d site 8000        # then open http://localhost:8000
 ## Licence
 
 Prose, diagrams and data under CC BY 4.0; tooling under MIT. See [`LICENSE`](LICENSE).
+
+## Cite
+
+<p align="center">
+V. Khondre, <em>The AI SDLC Map</em>, 2026.<br><br>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=vishalkhondre.github.io.ai-sdlc-map&left_text=visitors&left_color=%2371717A&right_color=%233F3F46" alt="Visitor count">
+<a href="https://vishalkhondre.github.io/ai-sdlc-map/"><img src="https://img.shields.io/badge/site-live-4C66E6" alt="Site: live"></a>
+<img src="https://img.shields.io/badge/topic-AI%20SDLC-4C66E6" alt="Topic: AI SDLC">
+<a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/content-CC%20BY%204.0-0B4F63" alt="Content: CC BY 4.0"></a>
+<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/code-MIT-0B4F63" alt="Code: MIT"></a>
+<br><sub>© 2026 Vishal Khondre. Content CC BY 4.0, code MIT. GitHub's "Cite this repository" button reads <code>CITATION.cff</code>.</sub>
+</p>

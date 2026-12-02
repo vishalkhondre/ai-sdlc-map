@@ -424,3 +424,20 @@
     rise.forEach(e => io.observe(e));
   }
 })();
+
+/* Shared footer: copy citation, and the visitor counter only on the live site. */
+(function () {
+  var b = document.querySelector('.cite-copy');
+  if (b) b.addEventListener('click', function () {
+    var done = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy citation'; }, 1800); };
+    if (navigator.clipboard) navigator.clipboard.writeText(b.getAttribute('data-cite')).then(function () { done('Copied'); }, function () { done('Copy failed'); });
+    else done('Copy failed');
+  });
+  var c = document.querySelector('.counter-item');
+  if (c && location.hostname === 'vishalkhondre.github.io') {
+    var img = c.querySelector('img');
+    img.referrerPolicy = 'no-referrer';
+    img.src = img.getAttribute('data-src');
+    c.hidden = false;
+  }
+})();

@@ -464,6 +464,41 @@ def docs_page(page_html: str, page: str) -> str:
     return page_html[:m.start()] + body + '<div class="scrim" id="scrim" hidden></div>' + page_html[m.end():]
 
 
+# Shared AI SDLC citation footer (citation line, badges, copyright), as on the Metrics & KPIs Map.
+# doi stays empty until Zenodo issues one; the DOI badge appears only once it is set.
+CITATION = {"author_short": "V. Khondre", "year": 2026, "topic": "AI SDLC",
+            "counter_id": "vishalkhondre.github.io.ai-sdlc-map", "doi": ""}
+CC_BY = "https://creativecommons.org/licenses/by/4.0/"
+MIT = "https://opensource.org/licenses/MIT"
+
+
+def badge(key: str, value: str, href: str = "", dot: bool = False) -> str:
+    mark = '<span class="d"></span>' if dot else ""
+    inner = f'{mark}<span class="k">{esc(key)}</span><span class="v">{esc(value)}</span>'
+    if href:
+        return f'<li><a class="b" href="{esc(href)}" rel="noopener">{inner}</a></li>'
+    return f'<li><span class="b">{inner}</span></li>'
+
+
+def citation_footer() -> str:
+    c = CITATION
+    ref = f'{c["author_short"]}, {TITLE}, {c["year"]}. {TOC["site_url"]}/'
+    # The visitor counter is a third-party image (visitor-badge.laobi.icu). app.js sets its src only
+    # on the live host, so local builds and browser checks make no outside request and add no visits.
+    counter = ("https://visitor-badge.laobi.icu/badge?page_id=" + c["counter_id"]
+               + "&left_text=visitors&left_color=%2371717A&right_color=%233F3F46")
+    badges = [f'<li class="counter-item" hidden><img class="counter" data-src="{esc(counter)}" alt="Visitor count" height="20"></li>',
+              badge("topic", c["topic"]), badge("edition", VERSION), badge("status", "live", dot=True)]
+    if c["doi"]:
+        badges.append(badge("DOI", c["doi"], f'https://doi.org/{c["doi"]}'))
+    badges += [badge("content", "CC BY 4.0", CC_BY), badge("code", "MIT", MIT)]
+    return (f'<div class="footer-cite"><p class="footer-ref">{esc(c["author_short"])}, <i>{esc(TITLE)}</i>, '
+            f'{c["year"]}. <button class="cite-copy" type="button" data-cite="{esc(ref)}">Copy citation</button></p>'
+            f'<ul class="footer-badges" aria-label="About this site">{"".join(badges)}</ul>'
+            f'<p class="footer-small">© {c["year"]} {esc(TOC["author"])}. Content <a href="{CC_BY}" rel="noopener">CC BY 4.0</a>, '
+            f'code <a href="{MIT}" rel="noopener">MIT</a>.</p></div>')
+
+
 def footer() -> str:
     return f"""<footer class="footer">
 <div class="footer-inner">
@@ -480,6 +515,7 @@ def footer() -> str:
 <a href="{rel('llms.txt')}">llms.txt</a>
 </div>
 </div>
+{citation_footer()}
 </footer>
 <div class="lightbox" id="lightbox" hidden><button class="lightbox-close" type="button" aria-label="Close">×</button><div class="lightbox-body"></div></div>
 <div class="search" id="search" hidden><div class="search-box"><input id="search-input" type="search" placeholder="Search terms and workflows…" autocomplete="off"><div id="search-results" class="search-results"></div><div class="search-hint">Type to search terms and workflows. <kbd>Esc</kbd> closes.</div></div></div>

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this map, please cite it as below."
+type: dataset
+title: "The AI SDLC Map"
+authors:
+  - family-names: Khondre
+    given-names: Vishal
+url: "https://vishalkhondre.github.io/ai-sdlc-map/"
+repository-code: "https://github.com/vishalkhondre/ai-sdlc-map"
+license: CC-BY-4.0
+keywords:
+  - AI SDLC
+  - software development lifecycle
+  - AI coding agents
+  - software delivery
+abstract: >-
+  A vendor-neutral reference for the AI SDLC: the software development lifecycle with AI agents
+  doing part of the work in every phase. One map in five bands (context, lifecycle, core,
+  enablement and assurance) and an adoption path, with every source named.
