@@ -98,7 +98,6 @@ def load_templates(root: Path = ROOT) -> tuple[dict[str, list[str]], list[str]]:
 
 def words(text: str) -> int:
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
-    text = re.sub(r"\]\([^)]*\)", "]", text)  # link targets are not prose
     text = re.sub(r"\[\^[a-z0-9\-]+\]", "", text)
     text = re.sub(r"[#>*_`|\-]", " ", text)
     return len(re.findall(r"[A-Za-z0-9][\w'’]*", text))
